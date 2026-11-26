@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>PC・ガジェット価格レビュー（試作）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.75;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 10px;border-radius:999px}
+.nav a:hover{background:var(--chip)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* hero */
+.hero{padding:28px 0 8px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(28px,5.4vw,46px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%, #f3caca 62%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 62%, #5a2b2b 62%)}}
+.lede{font-size:17px;color:var(--muted);max-width:44em;margin:0 0 18px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:20px}
+.meta-row b{color:var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:22px;align-items:stretch}
+.hero-photo{border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2}
+.verdict{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow)}
+.verdict h2{font-size:15px;margin:0;letter-spacing:.06em}
+.verdict .big{font-family:"Shippori Mincho",serif;font-size:21px;line-height:1.5;font-weight:700}
+.verdict p{margin:0;font-size:14px;color:var(--muted)}
+.verdict ul{margin:0;padding-left:1.2em;font-size:14px}
+.verdict ul li{margin:4px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:10px;font-weight:900;font-size:15px;text-decoration:none;border:0;cursor:pointer}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{filter:brightness(1.12)}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0 6px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat .num{font-family:"Shippori Mincho",serif;font-size:clamp(20px,3vw,27px);font-weight:800;line-height:1.2}
+.stat .num small{font-size:13px;font-weight:700}
+.stat .lbl{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5}
+
+/* sections */
+section{padding:38px 0 6px}
+.sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:20px}
+.sec-head h2{font-family:"Shippori Mincho",serif;font-size:clamp(21px,3.4vw,28px);margin:0;font-weight:800}
+.sec-head p{margin:0;font-size:13px;color:var(--muted)}
+
+/* filters */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;cursor:pointer;min-height:40px}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sort-note{font-size:12px;color:var(--muted);margin-left:auto;align-self:center}
+
+/* product cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow)}
+.card.best{border:2px solid var(--red)}
+.card-top{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tag{font-size:11px;font-weight:900;padding:4px 9px;border-radius:999px;background:var(--chip);letter-spacing:.04em}
+.tag.best-tag{background:var(--red);color:#fff}
+.tag.warn{background:var(--amber-bg);color:var(--amber)}
+.tag.ok{background:#e3f2ee;color:var(--teal)}
+@media (prefers-color-scheme: dark){.tag.ok{background:#12312c}}
+.card h3{margin:0;font-size:18px;line-height:1.45}
+.specs{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:13.5px;margin:0}
+.specs dt{color:var(--muted);font-weight:700}
+.specs dd{margin:0}
+.price-row{display:flex;align-items:baseline;gap:10px;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+.price{font-family:"Shippori Mincho",serif;font-size:28px;font-weight:800}
+.price small{font-size:14px}
+.shop{font-size:12px;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin:0}
+.card .btn{width:100%}
+.link-note{font-size:11px;color:var(--muted);text-align:center;margin:-4px 0 0}
+
+/* chart */
+.chart-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.chart-box h3{margin:0 0 4px;font-size:16px}
+.chart-box p{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.bar-row{display:grid;grid-template-columns:170px 1fr 92px;gap:10px;align-items:center;margin:9px 0;font-size:13px}
+.bar-row .name{font-weight:700;line-height:1.4}
+.bar-track{background:var(--surface2);border-radius:6px;height:22px;overflow:hidden}
+.bar-fill{height:100%;border-radius:6px;background:var(--teal)}
+.bar-fill.red{background:var(--red)}
+.bar-fill.gray{background:#9aa3ad}
+.bar-row .val{text-align:right;font-weight:900;font-variant-numeric:tabular-nums}
+
+/* calculator */
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.calc h3{margin:0 0 6px;font-size:17px}
+.calc p{font-size:14px;color:var(--muted);margin:0 0 14px}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:14px}
+.seg button{flex:1;background:var(--surface);border:0;padding:10px 6px;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink);min-height:44px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.calc label{font-size:13px;font-weight:700;display:block;margin:12px 0 4px}
+.calc input[type="number"]{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:16px}
+.calc-result{background:var(--surface2);border-radius:12px;padding:18px}
+.calc-result .total{font-family:"Shippori Mincho",serif;font-size:34px;font-weight:800;line-height:1.2}
+.calc-result .breakdown{font-size:13.5px;color:var(--muted);margin:8px 0}
+.calc-result .judge{font-weight:900;font-size:15px;margin-top:10px}
+.calc-result .judge.bad{color:var(--red)}
+.calc-result .judge.good{color:var(--teal)}
+
+/* articles */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article .cat{font-size:11px;font-weight:900;color:var(--red);letter-spacing:.08em}
+.article h3{margin:0;font-size:16.5px;line-height:1.55}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal)}
+.article .read::after{content:" →"}
+
+/* roles */
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.role{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.role h3{margin:0 0 10px;font-size:16px}
+.role h3 span{color:var(--red)}
+.role ul{list-style:none;margin:0;padding:0}
+.role li{padding:9px 0 9px 30px;position:relative;font-size:14.5px;border-bottom:1px dashed var(--line)}
+.role li:last-child{border-bottom:0}
+.role li::before{content:"✓";position:absolute;left:2px;top:9px;font-weight:900;color:var(--teal)}
+.role li small{display:block;color:var(--muted);font-size:12.5px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.step .no{font-family:"Shippori Mincho",serif;font-size:26px;font-weight:800;color:var(--red)}
+.step h3{margin:4px 0 6px;font-size:15.5px}
+.step p{margin:0;font-size:13.5px;color:var(--muted)}
+
+footer{margin-top:44px;border-top:1px solid var(--line);padding:22px 0 34px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:60em}
+
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:13px 20px;border-radius:12px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:50;max-width:92vw;text-align:center;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr}
+  .roles{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .calc{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:110px 1fr 78px;font-size:12px}
+  .nav{display:none}
+  .sec-head{flex-direction:column;gap:2px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">価格ノート<span>.</span><small>PC・GADGET PRICE NOTE — 試作版</small></div>
+    <nav class="nav" aria-label="カテゴリ">
+      <a href="#compare">ミニPC比較</a>
+      <a href="#calc">ベアボーン計算機</a>
+      <a href="#articles">読みもの</a>
+      <a href="#how">このサイトについて</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</div>
+<div class="disclosure">当サイトは楽天アフィリエイト／バリューコマース等のアフィリエイト広告を利用しています。価格は調査時点のもので、購入前に各販売ページでご確認ください。</div>
+
+<main class="wrap">
+
+  <!-- HERO / FEATURED INVESTIGATION -->
+  <div class="hero">
+    <span class="kicker">特集調査 ｜ ミニPC</span>
+    <h1>DDR5・32GBミニPCに、<em>今は「激安」が存在しない</em>理由</h1>
+    <p class="lede">「5万円台で買えるはず」という感覚で探し始めると、必ず壁にぶつかります。楽天・Amazon・AliExpressまで実際に構成を選んで価格を確認したところ、原因は本体ではなくメモリそのものの高騰でした。釣り表示の見分け方まで含めて、調査の全記録を公開します。</p>
+    <div class="meta-row">
+      <span>調査日：<b>2026年11月19日</b></span>
+      <span>調査対象：<b>楽天市場 / Amazon.co.jp / AliExpress / 秋葉原実売</b></span>
+      <span>条件：<b>DDR5 メモリ32GB構成</b></span>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-photo"><img src="assets/hero-mini.png" alt="デスクに置かれた小型の黒いミニPCとモニター、キーボード、マウス"></div>
+      <aside class="verdict">
+        <h2>結論 — 先に言います</h2>
+        <p class="big">まともに買える32GB構成は、国内・海外を問わず8万円台から。</p>
+        <ul>
+          <li>確認できた最安は楽天の BOSGAME P3 MIX で <b>83,460円</b></li>
+          <li>DDR5 SO-DIMM 32GBは単体で <b>76,980円〜</b> まで高騰</li>
+          <li>数万円台の表示は、ほぼベアボーンか16GB構成の「釣り価格」</li>
+        </ul>
+        <p>メモリの手持ちがない場合、ベアボーン＋別買いは完成品より高くつきます。今すぐ必要でなければ、価格が落ち着くまで待つのも立派な選択肢です。</p>
+        <a class="btn btn-red" href="#compare">価格比較を見る ↓</a>
+      </aside>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="num">83,460<small>円</small></div><div class="lbl">確認できた完成品の最安（楽天・BOSGAME P3 MIX、32GB/1TB・Win11 Pro）</div></div>
+      <div class="stat"><div class="num">76,980<small>円〜</small></div><div class="lbl">DDR5 SO-DIMM 32GB 単体の実売（秋葉原調査ベース）</div></div>
+      <div class="stat"><div class="num">40,931<small>円</small></div><div class="lbl">GMKtec K12 ベアボーン価格。ただしメモリ別買いで合計は約11.8万円に</div></div>
+      <div class="stat"><div class="num">約2.4<small>倍</small></div><div class="lbl">AliExpressの釣り事例：表示83,565円 → 32GB構成を選ぶと200,603円</div></div>
+    </div>
+  </div>
+
+  <!-- COMPARISON -->
+  <section id="compare">
+    <div class="sec-head">
+      <h2>32GB構成・実価格の比較</h2>
+      <p>表示価格ではなく「32GB構成を選んだときの実際の価格」で統一しています</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="絞り込み">
+      <button class="chip-btn" data-filter="all" aria-pressed="true">すべて</button>
+      <button class="chip-btn" data-filter="complete" aria-pressed="false">完成品</button>
+      <button class="chip-btn" data-filter="barebone" aria-pressed="false">ベアボーン作戦</button>
+      <button class="chip-btn" data-filter="caution" aria-pressed="false">要注意・参考</button>
+      <span class="sort-note">価格は2026年11月19日時点の調査結果</span>
+    </div>
+
+    <div class="cards" id="cards">
+      <!-- BOSGAME -->
+      <article class="card best" data-cat="complete">
+        <div class="card-top"><span class="tag best-tag">確認できた最安</span><span class="tag">楽天市場</span><span class="tag warn">非公式ストア</span></div>
+        <h3>BOSGAME P3 MIX</h3>
+        <dl class="specs">
+          <dt>CPU</dt><dd>Ryzen 7 7640HS</dd>
+          <dt>メモリ</dt><dd>32GB（16GB×2）DDR5-5600</dd>
+          <dt>ストレージ</dt><dd>1TB NVMe</dd>
+          <dt>OS</dt><dd>Windows 11 Pro 入り（商品ページで確認済み）</dd>
+        </dl>
+        <p class="note">無名寄りのブランドで、MINISFORUMやGMKtecの公式ストアとは信頼性が別物という割り切りは必要です。その代わり、この価格でOS入り・32GB構成が成立しているのは今回の調査ではこれだけでした。</p>
+        <div class="price-row"><span class="price">83,460<small>円</small></span><span class="shop">楽天市場</span></div>
+        <a class="btn btn-red" href="https://item.rakuten.co.jp/sinuchihonpo/b0fwcc46vk/?variantId=00" target="_blank" rel="noopener sponsored">楽天で価格を確認する</a>
+        <p class="link-note">※ 本番ではこのボタンに運営者の楽天アフィリエイトIDが入ります</p>
+      </article>
+
+      <!-- GMKtec M6 Ultra -->
+      <article class="card" data-cat="complete">
+        <div class="card-top"><span class="tag ok">ブランド公式系</span><span class="tag">Amazon.co.jp</span></div>
+        <h3>GMKtec M6 Ultra（32GB構成）</h3>
+        <dl class="specs">
+          <dt>メモリ</dt><dd>32GB DDR5</dd>
+          <dt>価格の根拠</dt><dd>セール時の報道ベース（92,938円）</dd>
+          <dt>注意</dt><dd>Amazonの現在価格はBotチェックで直接確認できていません</dd>
+        </dl>
+        <p class="note">安心寄りを選ぶならGMKtec系が候補になります。ただし上記はセール時価格ベースなので、購入前に必ず現在の価格と構成（メモリ容量の選択間違いが多発）を再確認してください。</p>
+        <div class="price-row"><span class="price">92,938<small>円〜</small></span><span class="shop">Amazon.co.jp（セール時）</span></div>
+        <button class="btn btn-ghost js-aff" type="button">Amazonで探す（リンク差し替え予定）</button>
+        <p class="link-note">試作版：バリューコマース／楽天リンクに差し替える場所です</p>
+      </article>
+
+      <!-- GMKtec K16 -->
+      <article class="card" data-cat="complete">
+        <div class="card-top"><span class="tag ok">ブランド公式系</span><span class="tag">Amazon.co.jp</span></div>
+        <h3>GMKtec K16（32GB構成）</h3>
+        <dl class="specs">
+          <dt>メモリ</dt><dd>32GB DDR5</dd>
+          <dt>価格の根拠</dt><dd>セール時の報道ベース（94,599円）</dd>
+          <dt>位置づけ</dt><dd>BOSGAMEより約1.1万円高いが、ブランドの安心感で選ぶ層向け</dd>
+        </dl>
+        <p class="note">「最安ではないが、買った後の不安が少ない」枠です。ミニPCは初期不良時の対応で差が出るので、価格差をどう見るかは使い方次第です。</p>
+        <div class="price-row"><span class="price">94,599<small>円〜</small></span><span class="shop">Amazon.co.jp（セール時）</span></div>
+        <button class="btn btn-ghost js-aff" type="button">Amazonで探す（リンク差し替え予定）</button>
+        <p class="link-note">試作版：バリューコマース／楽天リンクに差し替える場所です</p>
+      </article>
+
+      <!-- GenMachine AliExpress -->
+      <article class="card" data-cat="caution">
+        <div class="card-top"><span class="tag warn">AliExpress</span><span class="tag warn">ストア評価は微妙</span></div>
+        <h3>GenMachine Ryzen 7 7940HS（32GB・SSDなし）</h3>
+        <dl class="specs">
+          <dt>CPU</dt><dd>Ryzen 7 7940HS</dd>
+          <dt>メモリ</dt><dd>32GB DDR5</dd>
+          <dt>ストレージ</dt><dd>なし（手持ちNVMe流用が前提）</dd>
+          <dt>ストア</dt><dd>GenMachine Official Store／販売106点・評価4.9、ストア評価94.0%</dd>
+        </dl>
+        <p class="note">AliExpressで32GB構成の実価格を確認できた最安です。ただしレビューにファン騒音の指摘があり、仕様表の数値も鵜呑みにできないタイプ。「安いから海外でいい」とはならない好例です。</p>
+        <div class="price-row"><span class="price">93,154<small>円</small></span><span class="shop">AliExpress・送料無料</span></div>
+        <button class="btn btn-ghost js-aff" type="button">販売ページを見る（リンク差し替え予定）</button>
+        <p class="link-note">海外通販は到着・保証リスクを理解した上でどうぞ</p>
+      </article>
+
+      <!-- K12 barebone -->
+      <article class="card" data-cat="barebone">
+        <div class="card-top"><span class="tag">ベアボーン</span><span class="tag ok">販売実績5,000点超</span></div>
+        <h3>GMKtec K12 ベアボーン ＋ メモリ別買い</h3>
+        <dl class="specs">
+          <dt>本体</dt><dd>40,931円（メモリ・SSDなし）</dd>
+          <dt>追加で必要</dt><dd>DDR5 SO-DIMM 32GB：76,980円〜</dd>
+          <dt>合計</dt><dd>約117,911円〜（完成品より高い）</dd>
+          <dt>成立条件</dt><dd>DDR5メモリの手持ちがある場合のみ</dd>
+        </dl>
+        <p class="note">一見いちばん賢い作戦に見えますが、今のメモリ価格では逆転します。NVMeは手持ちで足りても、メモリがないなら完成品を買う方が安い、というのが今回の調査のいちばん実用的な発見でした。</p>
+        <div class="price-row"><span class="price">40,931<small>円〜</small></span><span class="shop">本体のみ／AliExpress</span></div>
+        <a class="btn btn-ghost" href="#calc">合計いくらになるか計算する ↓</a>
+      </article>
+
+      <!-- Topton -->
+      <article class="card" data-cat="caution">
+        <div class="card-top"><span class="tag warn">AliExpress</span><span class="tag">参考価格</span></div>
+        <h3>Topton Ryzen AI 9 365（32GB LPDDR5・SSD/OSなし）</h3>
+        <dl class="specs">
+          <dt>メモリ</dt><dd>32GB LPDDR5（オンボード）</dd>
+          <dt>ストレージ／OS</dt><dd>なし／なし</dd>
+          <dt>位置づけ</dt><dd>CPUは新しいが、SSDとOSを足すとさらに上がる</dd>
+        </dl>
+        <p class="note">スペックだけ見ると魅力的でも、「なし」が2つ付くと総額は別物になります。比較は必ず「起動できる状態までの合計」でやるのが鉄則です。</p>
+        <div class="price-row"><span class="price">120,743<small>円</small></span><span class="shop">AliExpress</span></div>
+        <button class="btn btn-ghost js-aff" type="button">販売ページを見る（リンク差し替え予定）</button>
+        <p class="link-note">試作版：リンクは本番で差し替えます</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CHART -->
+  <section>
+    <div class="sec-head"><h2>ひと目で分かる価格差</h2><p>32GB構成で揃えた実価格（円）</p></div>
+    <div class="chart-box">
+      <h3>「表示の安さ」と「実際の合計」は、ここまで違います</h3>
+      <p>ベアボーン作戦は本体だけなら最安ですが、メモリを足した瞬間に完成品最安を大きく上回ります。</p>
+      <div class="bar-row"><span class="name">BOSGAME P3 MIX（完成品・最安）</span><div class="bar-track"><div class="bar-fill red" style="width:69%"></div></div><span class="val">83,460円</span></div>
+      <div class="bar-row"><span class="name">GMKtec M6 Ultra（セール時）</span><div class="bar-track"><div class="bar-fill" style="width:77%"></div></div><span class="val">92,938円</span></div>
+      <div class="bar-row"><span class="name">GenMachine 7940HS（SSDなし）</span><div class="bar-track"><div class="bar-fill" style="width:77%"></div></div><span class="val">93,154円</span></div>
+      <div class="bar-row"><span class="name">GMKtec K16（セール時）</span><div class="bar-track"><div class="bar-fill" style="width:79%"></div></div><span class="val">94,599円</span></div>
+      <div class="bar-row"><span class="name">K12ベアボーン＋メモリ新品</span><div class="bar-track"><div class="bar-fill gray" style="width:98%"></div></div><span class="val">約117,911円</span></div>
+      <div class="bar-row"><span class="name">Topton AI 9 365（SSD/OSなし）</span><div class="bar-track"><div class="bar-fill gray" style="width:100%"></div></div><span class="val">120,743円</span></div>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section id="calc">
+    <div class="sec-head"><h2>ベアボーン作戦シミュレーター</h2><p>メモリの手持ちがあるかどうかで、結論が逆転します</p></div>
+    <div class="calc">
+      <div>
+        <h3>あなたの条件で計算する</h3>
+        <p>GMKtec K12ベアボーン（40,931円）を起点に、メモリをどうするかで合計がどう変わるかを確認できます。メモリ価格は今の相場に合わせて書き換えられます。</p>
+        <span style="font-size:13px;font-weight:700">DDR5メモリの手持ち</span>
+        <div class="seg" role="group" aria-label="メモリ手持ち">
+          <button type="button" id="seg-no" aria-pressed="true">なし（新規購入）</button>
+          <button type="button" id="seg-yes" aria-pressed="false">あり（0円）</button>
+        </div>
+        <label for="mem-price">DDR5 SO-DIMM 32GB の価格（円）</label>
+        <input type="number" id="mem-price" value="76980" min="0" step="100">
+        <label for="ssd-price">NVMe SSD の追加費用（円）— 手持ちがあれば0</label>
+        <input type="number" id="ssd-price" value="0" min="0" step="100">
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <div style="font-size:13px;font-weight:700">ベアボーン作戦の合計</div>
+        <div class="total" id="calc-total">117,911円</div>
+        <div class="breakdown" id="calc-breakdown">本体 40,931円 ＋ メモリ 76,980円 ＋ SSD 0円</div>
+        <div style="font-size:13px">完成品最安（BOSGAME P3 MIX）との差：<b id="calc-diff">+34,451円</b></div>
+        <div class="judge bad" id="calc-judge">この条件では完成品の方が安いです。ベアボーン作戦は不成立。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section id="articles">
+    <div class="sec-head"><h2>読みもの — 実体験ベースの記事</h2><p>量産記事にはない「実際に買って、調べて、失敗しかけた」記録です</p></div>
+    <div class="articles">
+      <article class="article">
+        <img src="assets/nest.jpg" alt="玄関先に取り付けられた白いGoogle Nest Doorbellを指で押す様子">
+        <div class="article-in">
+          <span class="cat">スマートホーム ｜ 実録</span>
+          <h3>Nest Doorbell（第3世代）のカバーをAliExpressで買った話 — 875円・送料無料で無事届くまで</h3>
+          <p>日本では手に入りにくいドアベル用のシリコンカバー（ホワイト）を実際に注文し、2026年11月19日に到着を確認。注文から到着までの日数と、品物の状態を正直に記録します。</p>
+          <a class="read" href="#articles" onclick="return demoLink(event)">記事を読む</a>
+        </div>
+      </article>
+      <article class="article">
+        <img src="assets/ddr5.jpg" alt="DDR5メモリモジュールのチップと金色の端子部分のクローズアップ">
+        <div class="article-in">
+          <span class="cat">メモリ相場 ｜ 解説</span>
+          <h3>DDR5 SO-DIMM 32GBが1枚77,000円の時代 — ミニPC選びで先に見るべきは本体じゃない</h3>
+          <p>秋葉原の実売でも32GBが76,980円〜。メモリ高騰局面では「本体の安さ」より先にメモリ込みの総額で考える必要があります。価格が落ち着くサインの見方もまとめました。</p>
+          <a class="read" href="#articles" onclick="return demoLink(event)">記事を読む</a>
+        </div>
+      </article>
+      <article class="article">
+        <img src="assets/mini2.jpg" alt="明るいデスクの上に置かれた小型デスクトップPCとモニター、観葉植物">
+        <div class="article-in">
+          <span class="cat">通販の見分け方 ｜ ガイド</span>
+          <h3>表示価格は「いちばん安い構成」の値段 — AliExpressの釣り価格を見抜く3つのチェック</h3>
+          <p>表示83,565円→構成を選ぶと200,603円、という実例をもとに、①構成選択後の価格 ②出品者が公式ストアか ③販売実績とストア評価、の確認手順を解説します。</p>
+          <a class="read" href="#articles" onclick="return demoLink(event)">記事を読む</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <div class="sec-head"><h2>このサイトの運営分担</h2><p>試作版の想定運用です — 作業の重い部分は仕組み側が持ちます</p></div>
+    <div class="roles">
+      <div class="role">
+        <h3>運営者（あなた）の仕事 — <span>判断だけ</span></h3>
+        <ul>
+          <li>実際に買った・使ったものの感想を一言出す<small>体験談の素材が、このサイトのいちばんの差別化になります</small></li>
+          <li>公開前に記事を最終チェックする<small>価格とリンク先の確認は仕組み側で先に済ませます</small></li>
+          <li>アフィリエイトIDを一度だけ差し替える<small>楽天アフィリエイト／バリューコマースのアカウントは取得済みが前提</small></li>
+        </ul>
+      </div>
+      <div class="role">
+        <h3>仕組み側の仕事 — <span>量と継続</span></h3>
+        <ul>
+          <li>価格調査と比較表の更新<small>今回のミニPC調査のように、構成を選んだ実価格まで確認します</small></li>
+          <li>記事の下書きとサイトの組み立て<small>キーワード調査から公開用レイアウトまで</small></li>
+          <li>セール時期に合わせた価格の再確認<small>例：11月27日からのブラックフライデーで値動きを追う</small></li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="height:16px"></div>
+    <div class="steps">
+      <div class="step"><div class="no">01</div><h3>試作で感触を見る（今ここ）</h3><p>お金をかけずに、トップ＋比較表＋記事サンプル3本の形を確認します。気に入らなければジャンルごと作り直せます。</p></div>
+      <div class="step"><div class="no">02</div><h3>リンクを本番IDに差し替える</h3><p>楽天アフィリエイトとバリューコマース（Yahoo!ショッピング等）のリンクを、運営者のIDで発行し直して差し替えます。</p></div>
+      <div class="step"><div class="no">03</div><h3>公開して記事を積む</h3><p>収益が出るまでには時間がかかるタイプの資産です。なお副業収入が発生し始めたら、会社の副業申請の要否は改めて確認してください。</p></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>価格について：</b>このページの価格・在庫情報は2026年11月19日の調査時点のスナップショットです。Amazon.co.jpの一部価格はセール時の報道ベースで、直接確認できていない旨を各カードに明記しています。購入前に必ず販売ページで最新の価格と構成をご確認ください。</p>
+    <p><b>広告について：</b>「楽天で価格を確認する」等のボタンはアフィリエイトリンク（試作版では1件のみ実リンク、他は差し替え予定のダミー）です。リンク経由の購入で運営者に報酬が発生する場合がありますが、読者の負担額は変わりません。</p>
+    <p>価格ノート（試作） — PC・ガジェット価格レビュー ｜ 調査メモをもとに作成したプロトタイプです。</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show')},3200);
+  }
+  window.demoLink=function(e){e.preventDefault();showToast('試作版のため、記事の個別ページは未作成です。本番ではここに全文が入ります。');return false;};
+  document.querySelectorAll('.js-aff').forEach(function(b){
+    b.addEventListener('click',function(){showToast('試作版のダミーボタンです。本番では楽天／バリューコマースのリンクが入ります。');});
+  });
+
+  // filters
+  var chips=document.querySelectorAll('.chip-btn');
+  var cards=document.querySelectorAll('#cards .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        card.style.display=(f==='all'||card.getAttribute('data-cat')===f)?'':'none';
+      });
+    });
+  });
+
+  // calculator
+  var BAREBONE=40931, COMPLETE=83460;
+  var segNo=document.getElementById('seg-no'), segYes=document.getElementById('seg-yes');
+  var memInput=document.getElementById('mem-price'), ssdInput=document.getElementById('ssd-price');
+  var totalEl=document.getElementById('calc-total'), brEl=document.getElementById('calc-breakdown'),
+      diffEl=document.getElementById('calc-diff'), judgeEl=document.getElementById('calc-judge');
+  var hasMem=false;
+  function fmt(n){return n.toLocaleString('ja-JP')+'円';}
+  function calc(){
+    var mem=hasMem?0:Math.max(0,parseInt(memInput.value,10)||0);
+    var ssd=Math.max(0,parseInt(ssdInput.value,10)||0);
+    memInput.disabled=hasMem;
+    var total=BAREBONE+mem+ssd;
+    totalEl.textContent=fmt(total);
+    brEl.textContent='本体 '+fmt(BAREBONE)+' ＋ メモリ '+(hasMem?'手持ち（0円）':fmt(mem))+' ＋ SSD '+fmt(ssd);
+    var diff=total-COMPLETE;
+    diffEl.textContent=(diff>=0?'+':'−')+Math.abs(diff).toLocaleString('ja-JP')+'円';
+    if(diff<0){judgeEl.textContent='この条件ならベアボーン作戦が成立します。完成品より安く組めます。';judgeEl.className='judge good';}
+    else if(diff===0){judgeEl.textContent='完成品と同額です。手間を考えると完成品が無難です。';judgeEl.className='judge';}
+    else{judgeEl.textContent='この条件では完成品の方が安いです。ベアボーン作戦は不成立。';judgeEl.className='judge bad';}
+  }
+  segNo.addEventListener('click',function(){hasMem=false;segNo.setAttribute('aria-pressed','true');segYes.setAttribute('aria-pressed','false');calc();});
+  segYes.addEventListener('click',function(){hasMem=true;segYes.setAttribute('aria-pressed','true');segNo.setAttribute('aria-pressed','false');calc();});
+  memInput.addEventListener('input',calc); ssdInput.addEventListener('input',calc);
+  calc();
+})();
+</script>
+</body>
+</html>
