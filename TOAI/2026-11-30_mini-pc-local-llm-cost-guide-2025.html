@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="ローカルLLMを動かすミニPC選びで「2万円台最安」に飛びつくのは危険。32GB/64GBメモリの現実的コストや、MINISFORUM・Beelink・Mac mini M4の実力を本音で比較検証します。">
+<link rel="icon" href="data:,">
+<title>ミニPC「2万円台最安表示」の罠。ローカルLLMを動かす現実的コストと狙い目3機種｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Yahoo!ショッピング等のアフィリエイト広告を利用しています。価格・在庫・仕様は調査時点の目安であり、購入前に各販売ページでご確認ください。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>MiniPC・ローカルLLM</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">MiniPC・ローカルLLM</span>
+    <h1>ミニPC「2万円台最安表示」の罠。ローカルLLMを動かす現実的コストと狙い目3機種</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-11-30</b></span>
+      <span>カテゴリ: <b>MiniPC・ローカルLLM</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#ミニPC</span><span class="tag-chip">#ローカルLLM</span><span class="tag-chip">#MINISFORUM</span><span class="tag-chip">#Beelink</span><span class="tag-chip">#Mac mini M4</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-11-30_mini-pc-local-llm-cost-guide-2025.jpg" alt="ミニPC「2万円台最安表示」の罠。ローカルLLMを動かす現実的コストと狙い目3機種"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.6;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Yahoo!ショッピング等のアフィリエイト広告が含まれています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>ECサイトの検索結果で「2万円台最安表示」や「6万円台のミニPC」の文字を見つけて、思わず飛びつきそうになっていないだろうか。</p>
+<p>自分の手元でローカルLLM（Llama 3やQwen 2.5の量子化モデルなど）を動かし、誰にも通信内容を見られない安全な環境でチャットや自動処理を試したい。そう思って調べ始めると、スペック表の数字や見出しの安さに目を奪われがちだ。しかし、実用的なメモリ32GBや64GBの構成にカスタマイズした途端、最初に見た「最安価格」とは似ても似つかない金額になって驚いたという声は後を絶たない。</p>
+<p>購入後に「動かしたいモデルがメモリ不足で落ちる」「ファンがうるさくて書斎に置けない」といった後悔をしないために、現実的なコストと選び方の軸を整理しておこう。</p>
+<h2>結論 — 先に言います</h2>
+<ul>
+<li><strong>「最安表示」はほぼベアボーン（メモリ・SSD・OS別売り）の釣り価格</strong>である。パーツを買い足すと結局10万円〜14万円台に跳ね上がるため、初期費用を安く抑えられると勘違いしてはいけない。</li>
+<li>ローカルLLMを実用的に回すなら、メモリは<strong>最低32GB（余裕を見るなら64GB）が必須ライン</strong>となる。</li>
+<li>母艦のCPU推論（Ryzen 7 7730U等での26Bクラス実測約10 tokens/s）でも日常用途なら十分に回るが、デバイス選びは「拡張性のMINISFORUM」「静音のBeelink」「統一メモリのMac mini M4」で自分の目的に合わせて割り切る必要がある。</li>
+</ul>
+<h2>ミニPC「2万円台最安表示」の罠。ローカルLLMを動かす現実的コストの正体</h2>
+<p>ミニPCの評判を調べていて一番多いつまずきが、「思っていたよりお金がかかった」という後悔だ。</p>
+<h3>ECサイトの検索結果にある「最安」がベアボーンである理由</h3>
+<p>ECサイトの一覧で「2万円台」や「6万円台」と大きく表示されているモデルの多くは、<strong>メモリ、ストレージ、そしてOS（Windowsライセンス）が一切付属しない「ベアボーンキット」</strong>である。</p>
+<p>Llama 3やQwen 2.5の量子化モデルを実用的に読み込ませ、チャットや自律的なタスク処理をスムーズに回すためには、最低でも「DDR5 SO-DIMMメモリ32GB（できれば64GB）＋1TB NVMe SSD」が不可欠となる。手元にパーツのストックがない初心者がベアボーンを購入し、別途パーツやOSを買い揃えて組み上げると、結局トータルコストは<strong>10万円〜14万円前後</strong>に跳ね上がる。「完成品を買うより安いはず」と勘違いして飛びつくと、パーツ探しの手間や初期不良リスクも含めて割に合わない結果になりやすい。</p>
+<p>もっとも、MINISFORUM UM890 Proには<strong>OCuLinkポート</strong>が搭載されており、将来的に外部GPU（eGPU）を接続してVRAMや演算性能を拡張できる。パーツ選びからカスタマイズまで含めて「デスクトップPCのように弄るプロセスを楽しみたい」という層にとっては非常に魅力的な選択肢だ。</p>
+<h3>メモリ32GB/64GB＋SSDを追加した「実際のトータルコスト」はいくらかかるのか</h3>
+<p>ベアボーンをベースにする場合と、最初から完成品を買う場合では、トータルの出費に大きな差が出ないケースが多い。
+DDR5 SO-DIMMの32GBや64GBメモリ単体は価格変動が大きく、安易に「パーツを別で買って安く上げる」という作戦が通りにくい局面がある。そのため、購入前には必ず「完成品 vs ベアボーン＋メモリ＋SSD＋OSの総額」を計算し、予算のオーバーを防ぐ必要がある。</p>
+<h3>楽天市場やYahoo!ショッピングのポイント還元（実質価格）を狙うべき理由</h3>
+<p>こうした高額なミニPCやMac miniを購入する際は、本体の表面価格だけでなく、<strong>楽天SPUや「5のつく日」（Yahoo!ショッピング）、各種お買い物マラソン等のポイント還元を含めた「実質価格」</strong>で比較することが欠かせない。
+特に高額な完成品やパーツセットを購入する場合、還元率が10%〜15%程度乗ってくるタイミングを狙うだけで、実質的な負担を数万円単位で圧縮できる。急ぎでなければ、セール時期を待つのが最も賢明な買い方と言える。</p>
+<h2>【実機比較】ローカルLLM運用に向くミニPC＆Mac mini 3選の実力と落とし穴</h2>
+<p>ローカルLLMを実際に動かす環境として、主要な3機種のリアルな評価を整理する。</p>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">MINISFORUM UM890 Pro</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Beelink SER9</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Apple Mac mini M4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>CPU / GPU / NPU</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">AMD Ryzen 9 8945HS<br>Radeon 780M</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">AMD Ryzen AI 9 365<br>Radeonグラフィックス + NPU</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Apple M4チップ<br>統合GPU / Neural Engine</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>参考価格帯（実質）</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ベアボーン最安約6万円台〜<br>（32GB/1TB構成時は約10〜14万円）<br>※楽天・Yahoo!のポイント還元活用</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約13万円〜16万円前後<br>（完成品）<br>※クーポン・セール活用で実質11万円台〜</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">メモリ16GB: 約9万円台<br>メモリ32GBカスタム: 約15万円〜<br>※値引きは少なめ</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>LLM推論・対応エコシステム</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Windows環境でのROCm / DirectML / Vulkan。<br>豊富なWindows用GUIツールがそのまま使える。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">高いNPU性能とRadeonによる処理。<br>WindowsベースのAI環境に強み。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Apple Silicon（統一メモリ）＋ MLXフレームワーク。<br>大規模モデルの読み込みに圧倒的なメモリ効率。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>強み（メリット）</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・OCuLinkポートによるeGPU拡張性<br>・パーツ交換や自作の自由度<br>・コスパの高いベアボーン選択肢</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・優れた静音性と高度な冷却構造（ベイパーチャンバー）<br>・プレミアムな筐体デザインと安定した動作</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・統一メモリ（Unified Memory）による大容量モデルの安定性<br>・驚異的な静音性と省電力・小型筐体</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>弱み・注意点<br>（落とし穴）</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・「2万円台〜」等の最安表示はメモリ/OSなしのベアボーン価格<br>・高負荷時のファン音・排熱<br>・初期のドライバ手動導入の手間</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・初期投資が高く、エントリー層にはオーバースペック気味<br>・海外メーカー特有のサポートへの不安</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・<strong>メモリ・ストレージのあとからの増設・換装が一切不可能</strong><br>・Windows専用ツールを使う際に追加の環境構築が必要</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>向いている人</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">パーツ選びを楽しみたい、将来的にeGPUで拡張したい、Windows環境で手軽にローカルLLMを試したい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">デスク周りの静音性を最優先し、購入後すぐに安定した高負荷処理を行いたい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Mac環境に抵抗がなく、統一メモリの優位性を活かして大きめの量子化モデルを安定して動かしたい開発者・研究者</td>
+</tr>
+</tbody>
+</table></div>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">MINISFORUM UM890 Pro ベアボーンキット</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">OCuLinkによるeGPU拡張とAMD Ryzen 9搭載で、パーツ選びからカスタマイズを楽しみたい人に最適。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約6万円台〜7万円台前半（ベアボーン実勢価格 / 調査時点）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 自作PC感覚で拡張性やコスパを重視したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMINISFORUM%2520UM890%2520Pro%2520%25E3%2583%2599%25E3%2582%25A2%25E3%2583%259C%25E3%2583%25BC%25E3%2583%25B3%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DMINISFORUM%2520UM890%2520Pro%2520%25E3%2583%2599%25E3%2582%25A2%25E3%2583%259C%25E3%2583%25BC%25E3%2583%25B3" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>① MINISFORUM UM890 Pro：OCuLink拡張とパーツ選びの自由度、ただしファン騒音に注意</h3>
+<p>AMD Ryzen 9 8945HSとRadeon 780Mの組み合わせにより、量子化ローカルLLMの推論速度が実用的なトークン数を叩き出す点が高く評価されている。OCuLinkによるeGPU拡張性も、長く遊べるポイントとして支持されている。
+一方で、ローカルLLMのバッチ処理や長文生成など全コアに高負荷がかかるシーンでは、ファンが高速回転して「高めの風切り音」が発生する。静音性を重視するリビング設置では対策が必要となる。また、OSインストール時にAMDの統合グラフィックスやWi-FiのドライバがWindows Updateだけでは当たらない場合があり、手動で当て直す手間がある点も心づもりしておきたい。</p>
+<h3>② Beelink SER9：静音性と冷却性能の高さが魅力、ただし初期投資は高め</h3>
+<p>AMD Ryzen AI 9 365を搭載し、内部の独自のベイパーチャンバー冷却構造や静音ファンのチューニングが極めて優秀なモデルだ。「高負荷時でもMac mini並みに静か」「デスク上でファンノイズが気にならない」という評価が圧倒的に多い。
+ただし、完成品として販売されるため初期投資が高く（約13万円〜16万円前後）、ローカルLLMをちょっと試してみたいだけのエントリー層にはオーバースペックかつ割高に感じることがある。海外メーカー特有のサポート面への不安を挙げる声もあるため、手厚い国内サポートを求める場合は留意が必要だ。</p>
+<h3>③ Apple Mac mini M4：統一メモリの圧倒的アドバンテージと「後から増やせない」罠</h3>
+<p>M4チップ搭載のベースモデルが約9万円台という驚異的な低価格でスタートする一方、ローカルLLM実用の現実的ラインであるメモリ32GBカスタムモデルは約15万円〜に設定されている。
+最大の特徴は「統一メモリ（Unified Memory）Architecture」だ。Windows機と異なり、CPUのシステムメモリとGPUのVRAMの垣根がなく、メモリ全体をLLMの重みロードやコンテキスト保持にフル活用できるため、同容量のWindows機よりも安定して大きなモデル（例: 27B〜32Bクラスの量子化モデル）をスムーズに動かせる。
+しかし、<strong>購入後にメモリやストレージを自分で増やすことが絶対にできない</strong>ため、予算をケチって16GBモデルを選ぶと、後から「もう少し大きなモデルを読み込みたいのにメモリ不足で落ちる」という致命的な後悔につながる点に注意したい。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Beelink SER9 完成品モデル</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">独自の静音冷却構造とRyzen AI 9を搭載。高負荷時でも静かな環境でローカルLLMを回したい大人の選択。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約13万円〜16万円前後（完成品実勢価格 / 調査時点）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: デスク周りの静音性と安定した完成度を求める人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBeelink%2520SER9%2520Ryzen%2520AI%25209%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DBeelink%2520SER9%2520Ryzen%2520AI%25209" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>所有者の生の声から検証。ローカルLLMを実用化する際の注意点</h2>
+<p>ローカルLLMを自宅のデスクに迎え入れ、通信のプライバシーを守りながらチャットや自動処理環境を構築するのは非常にエキサイティングな体験だ。しかし、現場で実際に運用する上ではいくつかの現実的な壁がある。</p>
+<h3>自宅サーバーや母艦PCでGemmaやLlamaを動かして分かったトークン処理速度の現実</h3>
+<p>例えば、AMD Ryzen 7 7730U（8コア16スレッド、内蔵Radeon、専用dGPUなし）のような一般的な母艦環境において、GPUなしのCPU推論だけでも、26Bクラスの量子化モデル（<code>Gemma4-26B</code> 相当）で<strong>約10 tokens/s</strong>の実用速度が出ており、日常的なチャットや文章生成、自律エージェント運用は十分に回る。
+「ローカルLLM＝高価なRTX 4090/5090必須」という思い込みは過去のものであり、省電力MiniPCやMacでも量子化モデルの進化により実用域に入っている。とはいえ、生成速度をさらに追求したい場合や、より長いコンテキスト長を処理させる場合は、メモリ帯域やCPU/GPUの処理能力がダイレクトに影響するため、用途に応じた割り切りが求められる。</p>
+<h3>Windows機のドライバ手動導入や、Macでの環境構築という「最初のハードル」</h3>
+<p>ハードウェアを揃えた後にも、ソフトウェア側の設定というハードルが存在する。
+WindowsミニPC（MINISFORUM等）では、ベアボーンから自前でOSを入れる際に各種ドライバの当たりの悪さに直面することがある。また、Mac miniを選ぶ場合はApple公式の「MLX」フレームワークなど、環境構築の作法を多少調べる必要が出てくる。こうした初期のセットアップの手間を「楽しいプロセス」と思えるかどうかも、購入後の満足度を左右する分かれ目になる。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Apple Mac mini M4 (32GBメモリカスタム)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">統一メモリの圧倒的な効率で大容量モデルを安定処理。静音・省電力でMLX環境にも強い。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約15万円〜（32GBカスタム参考価格 / 調査時点）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: Mac環境で大きめの量子化モデルを動かしたい開発者</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMac%2520mini%2520M4%252032GB%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DMac%2520mini%2520M4%252032GB" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>後悔しないための購入判断軸：あなたに合うのはどれ？</h2>
+<p>全員がすべての機種を買う必要はない。あなたのデスク環境、そして予算と許容できる手に合わせて選ぶことが、後悔しないための最大の近道だ。</p>
+<h3>自分でパーツを組み替え、将来的にeGPUで拡張したいなら「MINISFORUM」</h3>
+<p>パーツ選びの自由度や将来的なeGPU拡張性を楽しみたいなら <strong>「MINISFORUM UM890 Pro ベアボーンキット」</strong> が適している。初期のパーツ選定やドライバ導入の手間を厭わず、デスクトップPCのように環境を育てたい人に向いている。</p>
+<h3>リビングや書斎でファンノイズに悩まされず安定稼働させたいなら「Beelink」</h3>
+<p>初期投資はかかるが、静音性と優れた冷却構造で高負荷時もストレスのない環境を求めるなら <strong>「Beelink SER9 完成品モデル」</strong> を選ぶべきだ。届いてすぐに配線を済ませ、ファンの音を気にせず長時間のバッチ処理やAIタスクを回したい大人の選択肢と言える。</p>
+<h3>統一メモリの効率を活かして大きめの量子化モデルをスマートに回したいなら「Mac mini」</h3>
+<p>Apple Siliconの統一メモリによる効率と、静音・省電力で大きなモデルを安定させたいなら <strong>「Apple Mac mini M4 (32GBメモリカスタム)」</strong> が強力だ。増設ができない制約を受け入れられるのであれば、開発や研究用途において非常に高いコストパフォーマンスを発揮する。</p>
+<p>急ぎでなければ、楽天市場のお買い物マラソンやYahoo!ショッピングの「5のつく日」といったポイント還元を活用し、実質価格でお得に手に入れるタイミングを狙ってみてほしい。</p>
+<h2>よくある疑問（FAQ）</h2>
+<h3>Q1. ベアボーンと完成品（メモリ・SSD・OS付き）は、結局どちらを選ぶのが安上がりですか？</h3>
+<p>パーツの流用ができず、ゼロから「DDR5メモリ」「NVMe SSD」「Windowsライセンス」を単品購入する場合、トータルコストの差はそこまで大きくありません。
+MINISFORUM UM890 Proなどのベアボーンは「2万円台〜」「6万円台〜」と安く見えますが、そこに32GB/64GBメモリと1TB SSD、OS代を足すと、結局完成品に近い10万円〜14万円前後に到達します。
+ただし、手元に余っているパーツがある人や、OCuLinkによるeGPU拡張を見据えて「最初はCPUとベアボーン本体だけ買って、後からパーツを買い足す」という予算分散をしたい人にはベアボーンが向いています。逆に、パーツ探しの手間に自信がない初心者や、ドライバ手動適用のハマりどころを避けたい人は、最初から完成品を選ぶ方が時間的な損失を防げます。</p>
+<h3>Q2. ローカルLLMを動かすなら、メモリは「32GB」と「64GB」のどちらを狙うべきですか？</h3>
+<p>扱うモデルのサイズ（パラメータ数）と量子化の度合いによって変わりますが、<strong>将来的な余裕や27B〜32Bクラスの大きめの量子化モデルを実用的なコンテキスト長で回したいなら「64GB」が理想</strong>です。
+軽量な8Bクラス（Llama 3-8BやQwen 2.5-7Bの4bit量子化）であればシステムメモリ32GBでも十分に動作し、チャットや自動処理も実用的な速度が出ます。しかし、ローカルLLMはモデルの肥大化が早いため、予算が許すなら最初から64GB（Mac miniなら32GB以上、Windows機なら後から増設可能な構成）を検討するのが後悔のない選択です。</p>
+<h3>Q3. Mac mini M4とWindowsミニPC（UM890 ProやSER9）、ローカルLLM目的ではどちらがおすすめですか？</h3>
+<p><strong>「開発・研究・安定した大容量モデルの読み込み」を重視するならApple Mac mini M4（32GBカスタム以上）、</strong>「Windows専用の豊富なGUIツールや拡張性（OCuLink等）」を重視するならWindowsミニPC**が適しています。
+Mac mini M4は統一メモリによりシステムメモリとGPUのVRAMの垣根がなく、MLXフレームワークを用いた効率的な推論が可能です。一方で、購入後にメモリやストレージを後から増やすことが一切できない致命的な制約があります。Windows機はドライバの調整や高負荷時のファン音・排熱対策という手間がある反面、豊富なWindows用オープンソースGUIやパーツの自由度、そして将来のeGPU拡張といった「遊べる余白」が強みです。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）やYahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_google-nest-hub-vs-echo-show-smart-display-guide.jpg" alt="Google Nest HubとEcho Showはどれが正解？生活が変わるスマートディスプレイ選び"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>Google Nest HubとEcho Showはどれが正解？生活が変わるスマートディスプレイ選び</h3><p>玄関やリビングに置くべきスマートディスプレイ・ハブはどれか。Google、Amazon、SwitchBotの主要4製品を比較し、生活動線の変化やリアルなデメリットを正直に解説します。</p><a class="read" href="2026-11-30_google-nest-hub-vs-echo-show-smart-display-guide.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、SwitchBot・Google Nest・Alexa等のスマートホーム実運用レビューを毎日アップデート。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
