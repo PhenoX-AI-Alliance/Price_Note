@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-ryzen-ai-core-ultra-comparison",
+    "filename": "2026-11-30_local-llm-mini-pc-ryzen-ai-core-ultra-comparison.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-11-30_local-llm-mini-pc-ryzen-ai-core-ultra-comparison.html",
+    "title": "ローカルLLM向けミニPCの選び方：Ryzen AI 9とCore Ultraのギャップ",
+    "category": "PCパーツ・ガジェット",
+    "summary": "ローカルLLMをミニPCで動かす際の「NPUの誤解」やカタログ値のギャップを徹底解説。UM890 Pro、Beelink SER9、ASUS ROG NUCの現実的な性能と失敗しない選び方をお届けします。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Ollama",
+      "PCパーツ"
+    ],
+    "image_rel": "assets/2026-11-30_local-llm-mini-pc-ryzen-ai-core-ultra-comparison.jpg",
+    "published_date": "2026-11-30",
+    "published_at": "2026-11-30 14:17:13",
+    "products_count": 3
+  },
+  {
     "slug": "mini-pc-local-llm-cost-guide-2025",
     "filename": "2026-11-30_mini-pc-local-llm-cost-guide-2025.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-11-30_mini-pc-local-llm-cost-guide-2025.html",
