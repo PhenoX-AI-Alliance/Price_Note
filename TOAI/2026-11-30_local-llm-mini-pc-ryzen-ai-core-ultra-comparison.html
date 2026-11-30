@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="ローカルLLMをミニPCで動かす際の「NPUの誤解」やカタログ値のギャップを徹底解説。UM890 Pro、Beelink SER9、ASUS ROG NUCの現実的な性能と失敗しない選び方をお届けします。">
+<link rel="icon" href="data:,">
+<title>ローカルLLM向けミニPCの選び方：Ryzen AI 9とCore Ultraのギャップ｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Yahoo!ショッピング等のアフィリエイト広告を利用しています。価格・在庫・仕様は調査時点の目安であり、購入前に各販売ページでご確認ください。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>PCパーツ・ガジェット</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">PCパーツ・ガジェット</span>
+    <h1>ローカルLLM向けミニPCの選び方：Ryzen AI 9とCore Ultraのギャップ</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-11-30</b></span>
+      <span>カテゴリ: <b>PCパーツ・ガジェット</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#ミニPC</span><span class="tag-chip">#ローカルLLM</span><span class="tag-chip">#Ryzen AI</span><span class="tag-chip">#Ollama</span><span class="tag-chip">#PCパーツ</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-11-30_local-llm-mini-pc-ryzen-ai-core-ultra-comparison.jpg" alt="ローカルLLM向けミニPCの選び方：Ryzen AI 9とCore Ultraのギャップ"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.6;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Yahoo!ショッピング等のアフィリエイト広告が含まれています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>ローカルLLM（大規模言語モデル）を自宅のミニPCで動かそうと考えたとき、スペック表にある「NPUのTOPS値」や最新CPUの響きについつい目を奪われがちです。しかし、Ollamaやllama.cppなどの実運用の現場では、カタログ値通りのスピードが出ずに肩透かしを食うケースが少なくありません。</p>
+<h2>結論 — 先に言います</h2>
+<ul>
+<li><strong>NPUの数値は主役ではない</strong>: 現状のローカルLLMの推論速度を左右するのは、NPUではなく「統合GPUの性能」「メモリ帯域」、そして「メモリ容量」です。</li>
+<li><strong>全員に同じモデルは要らない</strong>: コストと拡張性のUM890 Pro、速度重視だが増設できないBeelink SER9、トラブルゼロのASUS ROG NUCと、用途や許容できる手間で正解は大きく分かれます。</li>
+<li><strong>実質価格で選ぶ</strong>: 高額なミニPCだからこそ、Amazonだけでなく楽天市場やYahoo!ショッピングのポイント還元を味方につけるのが、後悔しない賢い買い方です。</li>
+</ul>
+<hr />
+<h2>スペック表の数字に踊らされていませんか？ローカルLLMをミニPCで動かす本当の価値</h2>
+<p>自宅のデスクトップPCの電源を入れなくても、プライベートなデータや機密性の高いプロンプトをそのまま処理できるローカルLLM。プライバシーの安全性や、ネット回線の不安定さに左右されない快適さから、ミニPCで構築したいという相談が急増しています。</p>
+<p>しかし、最新のミニPC市場を見渡すと「Ryzen AI 9の50 TOPS」「Core Ultra」といった強力なNPUやAI性能の文字が並び、カタログスペックだけで選ぼうとすると大きなギャップに直面します。</p>
+<p>現行のOllamaやllama.cppで一般的なオープンソースLLM（LlamaやQwenなど）を動かす主役はNPUではなく、<strong>「統合GPUの処理能力」「メモリ帯域」、そして「メモリ容量」</strong>です。</p>
+<p>ミニPCでローカルLLMを動かすことで、具体的に次のような生活の変化（QOL向上）が手に入ります。</p>
+<ol>
+<li><strong>夜中のコード書きや文章の壁打ちが、通信制限やクラウドの規約を気にせずノータイムで行える</strong>
+   手元のMarkdownメモやソースコードを丸ごと読み込ませてリファクタリングや要約を行う際、外部サーバーを経由しないため、機密情報を気にする必要が一切ありません。Wi-Fiの繋がらない環境や、深夜の回線混雑時でもスピードが落ちない安心感があります。</li>
+<li><strong>リビングや書斎の机がすっきり片付き、余計な排気音に悩まされない（※ただし高負荷時は除く）</strong>
+   ミドルタワーの巨大なゲーミングPCを机の下に置く必要がなく、モニターの裏やデスクの端にすっきりと収まります。日常的なチャットや軽いデータ整理の用途であれば、ファン音も静かで生活空間の邪魔をしません。</li>
+<li><strong>「ベアボーン」や「構成のカスタマイズ」を通じて、AIの実験環境を低コストで構築できる知的な楽しさ</strong>
+   メモリやストレージを自分で選んで組み立てる、あるいは後から拡張するプロセスそのものが、ガジェット好きにとって大きな満足感につながります。</li>
+</ol>
+<hr />
+<h2>カタログ値では見えない「3つの落とし穴」と現実のスペックギャップ</h2>
+<p>スペック表の数字をそのまま鵜呑みにすると、購入後に手痛いしっぺ返しを食らいます。特に以下の3点は、事前のリサーチで見落としがちなポイントです。</p>
+<h3>1. 「NPUのTOPS値」はローカルLLMの速さに直結しない</h3>
+<p>カタログにある「50 TOPS」などのNPUの数字は、主にWindowsのCopilot+ PC向け機能（背景ぼかしやリアルタイム文字起こしなど）の効率化のためのものです。Ollama等で動かす数十億パラメータのLLMの推論速度を左右するのは、あくまでGPU側の性能とメモリの帯域幅です。「NPUがすごいからLLMも爆速になるはず」という期待は、見事に裏切られます。</p>
+<h3>2. Beelink SER9などに潜む「オンボードメモリの罠」</h3>
+<p>最新の「Beelink SER9」（Ryzen AI 9 HX 370搭載）は、超高速なLPDDR5Xメモリの帯域により7B〜8Bクラスの推論が非常に快適です。しかし、<strong>メモリがオンボード（直付け）のため、購入後の容量アップが一切できません。</strong> 予算をケチって16GBモデルを選ぶと、14B以上のモデルや長文のコンテキストを読み込ませた瞬間にメモリが枯渇し、スワップ（極端な速度低下）が発生して実用にならなくなります。「ローカルLLM目的なら最初から最大容量モデルを選ぶ」という割り切りが必須です。</p>
+<h3>3. 「ベアボーンの釣り価格」と環境構築のハードル</h3>
+<p>「MINISFORUM UM890 Pro」のように後からメモリを換装できるモデルは、一見すると安価（ベアボーンで8.5万円〜など）に見えますが、OSやメモリ、SSDを別途揃えると結局まとまった出費になります。また、AMD環境（ROCmやWSL2経由のパススルー）は、初心者にとって初期のセットアップで躓きやすい「ハマりどころ」が存在します。</p>
+<hr />
+<h2>徹底比較！ローカルLLM運用に向く注目ミニPC3選のリアルな評価</h2>
+<p>市場で注目を集める3機種のハードウェア特性と、ネット上の実ユーザーレビューを整理します。</p>
+<h3>MINISFORUM UM890 Pro</h3>
+<ul>
+<li><strong>主要スペック:</strong> AMD Ryzen 9 8945HS (Radeon 780M / NPU搭載), DDR5 SO-DIMMスロット（換装可）</li>
+<li><strong>市場ポジション・評判:</strong> SO-DIMMスロットのため、後から自分で64GBや96GBへメモリ増設できる点が個人開発者やローカルLLM検証勢から高く評価されています。Radeon 780MによるOllama / llama.cpp (ROCm環境) での7Bモデル推論において、価格の割に実用的なトークン/秒が出るとの報告が多い一方、高負荷時のファンの高周波音がやや耳障りという意見や、ROCm環境のセットアップにおける初心者向けのハードルが指摘されています。</li>
+</ul>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">MINISFORUM UM890 Pro (ベアボーン / 中位構成)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">SO-DIMMスロットで後からメモリ増設ができる、ローカルLLM検証勢に人気の定番コスパモデル。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約85,000円〜110,000円前後（調査時点）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 予算を抑えつつ後からメモリを増やしたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMINISFORUM%2520UM890%2520Pro%2520Ryzen%25209%25208945HS%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DMINISFORUM%2520UM890%2520Pro%2520Ryzen%25209%25208945HS" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>Beelink SER9</h3>
+<ul>
+<li><strong>主要スペック:</strong> AMD Ryzen AI 9 HX 370 (Radeon 890M / NPU搭載), LPDDR5X オンボードメモリ</li>
+<li><strong>市場ポジション・評判:</strong> 最新のZen 5アーキテクチャと強力なRadeon 890M、高速LPDDR5XメモリによるローカルLLMの高速化を狙うハイエンド層の注目機です。オンボードメモリの高速な帯域幅により、7B〜8Bクラスの推論速度は前世代よりも明らかに向上していますが、前述の通り購入後のメモリ増設が不可能であるため、低容量モデルを選ぶとスワップが発生するリスクに注意が必要です。</li>
+</ul>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Beelink SER9 (上位構成)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">最新Zen 5と超高速オンボードメモリにより7B〜8Bクラスを快適にこなすが、メモリ追加は不可なので容量選びが重要。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約140,000円〜170,000円前後（調査時点）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 初期投資を惜しまず高速な統合GPU環境を狙う人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBeelink%2520SER9%2520Ryzen%2520AI%25209%2520HX%2520370%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DBeelink%2520SER9%2520Ryzen%2520AI%25209%2520HX%2520370" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>ASUS ROG NUC</h3>
+<ul>
+<li><strong>主要スペック:</strong> Intel Core Ultra 7 155H / Core Ultra 9 185H ＋ NVIDIA GeForce RTX 4060/4070 Laptop GPU</li>
+<li><strong>市場ポジション・評判:</strong> 内蔵GPUに頼らず、専用VRAMを持つ独立型GPU（Nvidia CUDA）を活用した確実なローカルLLM運用を求めるパワーユーザー向けです。NVIDIA環境向けの最適化が進んだツールをそのままトラブルなく導入できるため、設定でハマりたくないユーザーからの絶大な支持を集めていますが、専用ACアダプターを含めたシステム全体のコストがかなり高額になる点がネックです。</li>
+</ul>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">ASUS ROG NUC (Core Ultra ＆ RTX 40シリーズ)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">NVIDIA GeForceのCUDA環境でトラブルなく安定した推論を行いたいパワーユーザー向けハイエンド機。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約220,000円〜300,000円超（調査時点）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 設定でハマりたくなく、NVIDIA環境で確実にパワフルに動かしたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FASUS%2520ROG%2520NUC%2520RTX%25204060%25204070%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DASUS%2520ROG%2520NUC%2520RTX%25204060%25204070" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>ミニPCローカルLLM運用モデル 比較表</h2>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">MINISFORUM UM890 Pro</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Beelink SER9</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">ASUS ROG NUC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>主要スペック</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">AMD Ryzen 9 8945HS<br>（Radeon 780M / NPU搭載）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">AMD Ryzen AI 9 HX 370<br>（Radeon 890M / NPU搭載）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Intel Core Ultra 7 155H / 9 185H<br>＋ NVIDIA GeForce RTX 4060/4070</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>メモリ仕様</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">DDR5 SO-DIMMスロット<br>（<strong>換装・増設可能</strong>）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">LPDDR5X オンボード<br>（<strong>換装・増設不可</strong>）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">DDR5 SO-DIMMスロット<br>（換装可能）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>参考価格帯</strong><br>（国内市場目安）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約85,000円 〜 110,000円前後<br>（ベアボーン/中位構成）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約140,000円 〜 170,000円前後<br>（上位構成）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約220,000円 〜 300,000円超<br>（GPU構成による）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>LLM推論の傾向</strong><br><strong>とエコシステム</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">7Bクラスの推論が可能。<br>ROCm環境のセットアップに知識が必要。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">高速なメモリ帯域で7B〜8Bクラスが快適。<br>オンボードのため容量不足の回避が必須。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">専用VRAMによるCUDA環境が強み。<br>対応ツールで最もトラブルが少ない。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>主なメリット</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・後から64GBや96GBへメモリ増設可能<br>・コストパフォーマンスが高い</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・最新Zen 5と強力なRadeon 890M<br>・メモリ帯域による高い処理速度</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・NVIDIA環境の安定性と高い処理能力<br>・ドライバやフレームワークの悩みがない</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>デメリット・注意点</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・高負荷時にファンの高周波音が気になる場合がある<br>・ROCmの導入ハードルがやや高め</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・購入後のメモリ容量アップが不可能<br>・低容量モデルを選ぶとスワップが発生しやすい</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・本体およびACアダプターを含め高額<br>・高負荷時はファン音が大きめ</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>実質価格を抑えるコツ</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">楽天市場のお買い物マラソンや<br>Yahoo!ショッピングの5のつく日を活用</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">高額な初期投資になるため<br>各種ポイント還元の厚い日に購入が定石</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">高額モデルゆえにモールごとの<br>SPU・PayPay還元の活用が不可欠</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>こんな人におすすめ</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">予算を抑えつつ、将来的にメモリを増設してローカルLLMを検証したい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">初期投資を惜しまず、最新の統合GPU環境で快適な7B〜8B運用を狙う人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">設定でハマりたくなく、NVIDIA環境で確実にLLMや画像生成を動かしたい人</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>賢い買い方：ECモールのポイント還元を活用した「実質価格」の狙い目</h2>
+<p>10万円〜30万円クラスの高額なミニPCを購入する場合、定価のまま購入するのは少しもったいない選択肢です。楽天市場やYahoo!ショッピングのキャンペーンを組み合わせることで、実質的な負担額を大きく抑えることができます。</p>
+<ul>
+<li><strong>楽天市場での購入戦略</strong></li>
+<li><strong>狙い目のタイミング:</strong> 毎月開催される「お買い物マラソン」や、3月・6月・9月・12月の「スーパーSALE」の期間中が定石です。</li>
+<li><strong>実質価格の仕組み:</strong> SP（スーパーポイントアッププログラム）の達成状況や、ショップ独自のポイントアップ、5と0のつく日を組み合わせることで、高額なPC購入時ほど数万ポイント単位の還元を受けられます。ベアボーンキットやパーツ単体を買い揃える際もポイント還元の対象になりやすいのがメリットです。</li>
+<li><strong>Yahoo!ショッピングでの購入戦略</strong></li>
+<li><strong>狙い目のタイミング:</strong> 「5のつく日」（要エントリー＆対象決済）や、大規模キャンペーン「超PayPay祭」等の開催日が狙い目です。</li>
+<li><strong>実質価格の仕組み:</strong> PayPayポイントやヤフーショッピング商品券での還元が強力であり、ソフトバンク・ワイモバイルユーザーやLYPプレミアム会員であれば、還元率がさらに跳ね上がります。Amazonの通常価格と比較し、ポイントバックを含めた「実質負担額」でトータルコストを判断するのが賢い買い方です。</li>
+</ul>
+<hr />
+<h2>よくある疑問（FAQ）</h2>
+<h4>Q1. カタログにある「NPU 50 TOPS」などの数値は、ローカルLLMの速度に関係ないのですか？</h4>
+<p><strong>A:</strong> 現時点の一般的なオープンソースLLM（Ollama等で動かすLlamaやQwenなど）の推論速度には、NPUはほとんど寄与しません。NPUが主に使われるのは、WindowsのCopilot+ PC向け機能や特定の背景ぼかし、リアルタイム文字起こしなどの効率化です。LLMの推論スピードを左右するのは、あくまでGPU（統合GPUの処理能力や専用GPUのCUDA）とメモリの帯域幅、および容量です。</p>
+<h4>Q2. Beelink SER9などのオンボードメモリモデルは、なぜローカルLLM用途で注意が必要なのですか？</h4>
+<p><strong>A:</strong> LPDDR5Xなどの超高速なオンボード（直付け）メモリは7B〜8BクラスのLLM実行において非常に快適な速度を出しますが、<strong>購入後の容量アップ・増設が一切できない</strong>という致命的なトレードオフがあります。あとから「14B以上のモデルや長文コンテキストも試したい」となった際にメモリ不足に陥ると、スワップが発生して極端な速度低下を招きます。オンボード機を選ぶ場合は、最初から最大容量モデルを指名買いする覚悟が必要です。</p>
+<h4>Q3. AMD環境（MINISFORUMやBeelink）でローカルLLMを動かす際、設定のハードルは高いですか？</h4>
+<p><strong>A:</strong> NVIDIA環境（CUDA）と比較すると、AMD環境（ROCmやWSL2経由のGPUパススルー）は導入時の情報収集やセットアップで一歩踏み込んだ知識が必要になります。「公式のインストーラーを入れれば一発で動く」という状態ではないケースが多く、エラーが出た際に自力で調べながら解決できる人向けです。設定で一切ハマりたくない場合は、最初からNVIDIA製GPUを搭載したASUS ROG NUCなどを選ぶ方が無難です。</p>
+<hr />
+<h2>購入前に必ず確認すべき最終チェックリスト</h2>
+<ol>
+<li><strong>動かしたいモデルのサイズ（7Bか、14B以上か）の決定</strong>
+   - 7Bクラスの軽量モデルをサクサク動かせれば満足か、将来的に14Bやそれ以上のサイズ、あるいは長文コンテキストを扱いたいのか、自身の目的に応じて必要なメモリ容量を逆算してください。</li>
+<li><strong>メモリの拡張性（スロット式 vs オンボード）の再確認</strong>
+   - 予算を抑えて後から増設する余地を残したいなら「MINISFORUM UM890 Pro」、最初から大容量を奮発して高速なオンボードの恩恵を受けたいなら「Beelink SER9」など、自分の運用スタイルに合致しているか確認しましょう。</li>
+<li><strong>環境構築の手間に対する許容度</strong>
+   - AMD環境特有のセットアップ（ROCm等）を調べる手間を許容できるか、あるいはNVIDIA環境（ASUS ROG NUC）で確実な互換性を買うべきか、自分のリテラシーや使える時間と相談してください。</li>
+<li><strong>公式ストア・正規代理店および保証内容の確認</strong>
+   - 高額なPCパーツ・ミニPCは初期不良や万が一の故障時のサポートが重要です。国内の正規代理店を通した製品、または各モールの信頼できる公式・認定ストアから購入することを強くおすすめします。</li>
+<li><strong>セール・ポイント還元のタイミング合わせ</strong>
+   - 急ぎで必要でない限り、直近の「お買い物マラソン」「スーパーSALE」「5のつく日」等のスケジュールを確認し、ポイント還元率が最も高くなるタイミングを狙って購入決済を行いましょう。</li>
+</ol>
+<hr />
+<h2>まとめ：あなたの予算と目的に合わせて選ぶ、後悔しないミニPCの結論</h2>
+<p>ローカルLLMを自分の手元で動かす環境づくりは、クラウドの規約や通信制限を気にせず、プライベートな環境を手に入れるという意味で非常にロマンのある試みです。</p>
+<p>とはいえ、10万円から20万円超という決して安くない投資だからこそ、「何でもできる最強の1台」を無理に探す必要はありません。</p>
+<ul>
+<li>コストを抑えてコツコツ環境を育てたいなら、メモリ換装ができる <strong>MINISFORUM UM890 Pro</strong> を。</li>
+<li>初期投資を惜しまず、今すぐ最新の統合GPU環境で快適な速度を狙うなら、容量選びを妥協しない <strong>Beelink SER9</strong> を。</li>
+<li>環境構築のハマりどころを一切排除して、NVIDIAの確実なパワーと安定性を買うなら <strong>ASUS ROG NUC</strong> を。</li>
+</ul>
+<p>ご自身の予算感と、動かしたいモデルのサイズ感に合わせて、無理のない選択をしてみてください。もし購入を検討される際は、定価のままで飛びつかず、お使いの経済圏（楽天やYahoo!のポイント還元日）を上手に活用して、賢く手に入れることをおすすめします。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）やYahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_mini-pc-local-llm-cost-guide-2025.jpg" alt="ミニPC「2万円台最安表示」の罠。ローカルLLMを動かす現実的コストと狙い目3機種"></div><div class="article-in"><div class="article-meta"><span class="cat">MiniPC・ローカルLLM</span><span class="date">2026-11-30</span></div><h3>ミニPC「2万円台最安表示」の罠。ローカルLLMを動かす現実的コストと狙い目3機種</h3><p>ローカルLLMを動かすミニPC選びで「2万円台最安」に飛びつくのは危険。32GB/64GBメモリの現実的コストや、MINISFORUM・Beelink・Mac mini M4の実力を本音で比較検証します。</p><a class="read" href="2026-11-30_mini-pc-local-llm-cost-guide-2025.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_google-nest-hub-vs-echo-show-smart-display-guide.jpg" alt="Google Nest HubとEcho Showはどれが正解？生活が変わるスマートディスプレイ選び"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>Google Nest HubとEcho Showはどれが正解？生活が変わるスマートディスプレイ選び</h3><p>玄関やリビングに置くべきスマートディスプレイ・ハブはどれか。Google、Amazon、SwitchBotの主要4製品を比較し、生活動線の変化やリアルなデメリットを正直に解説します。</p><a class="read" href="2026-11-30_google-nest-hub-vs-echo-show-smart-display-guide.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、SwitchBot・Google Nest・Alexa等のスマートホーム実運用レビューを毎日アップデート。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
