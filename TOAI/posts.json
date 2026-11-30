@@ -1,5 +1,24 @@
 [
   {
+    "slug": "minipc-nvme-ssd-upgrade-llm-dram",
+    "filename": "2026-11-30_minipc-nvme-ssd-upgrade-llm-dram.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-11-30_minipc-nvme-ssd-upgrade-llm-dram.html",
+    "title": "ミニPCのSSD換装と冷却対策：DRAM有無でローカルLLM速度はどう変わる？",
+    "category": "PCパーツ・ガジェット",
+    "summary": "ミニPCでローカルLLMを動かすならDRAM搭載SSDが不可欠。読込速度や発熱、ミニPC特有の物理干渉の罠を防ぐための選び方と、失敗しない冷却対策を徹底解説します。",
+    "tags": [
+      "ミニPC",
+      "NVMe SSD",
+      "ローカルLLM",
+      "PCパーツ",
+      "ガジェット"
+    ],
+    "image_rel": "assets/2026-11-30_minipc-nvme-ssd-upgrade-llm-dram.jpg",
+    "published_date": "2026-11-30",
+    "published_at": "2026-11-30 21:49:39",
+    "products_count": 3
+  },
+  {
     "slug": "switchbot-circulator-ceiling-light-review",
     "filename": "2026-11-30_switchbot-circulator-ceiling-light-review.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-11-30_switchbot-circulator-ceiling-light-review.html",
