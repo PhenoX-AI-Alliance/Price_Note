@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="ミニPCでローカルLLMを動かすならDRAM搭載SSDが不可欠。読込速度や発熱、ミニPC特有の物理干渉の罠を防ぐための選び方と、失敗しない冷却対策を徹底解説します。">
+<link rel="icon" href="data:,">
+<title>ミニPCのSSD換装と冷却対策：DRAM有無でローカルLLM速度はどう変わる？｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Yahoo!ショッピング等のアフィリエイト広告を利用しています。価格・在庫・仕様は調査時点の目安であり、購入前に各販売ページでご確認ください。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>PCパーツ・ガジェット</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">PCパーツ・ガジェット</span>
+    <h1>ミニPCのSSD換装と冷却対策：DRAM有無でローカルLLM速度はどう変わる？</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-11-30</b></span>
+      <span>カテゴリ: <b>PCパーツ・ガジェット</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#ミニPC</span><span class="tag-chip">#NVMe SSD</span><span class="tag-chip">#ローカルLLM</span><span class="tag-chip">#PCパーツ</span><span class="tag-chip">#ガジェット</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-11-30_minipc-nvme-ssd-upgrade-llm-dram.jpg" alt="ミニPCのSSD換装と冷却対策：DRAM有無でローカルLLM速度はどう変わる？"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.6;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Yahoo!ショッピング等のアフィリエイト広告が含まれています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>ミニPCでローカルLLM（大規模言語モデル）の運用や重いデータ処理を行おうとしたとき、多くの人が直面するのが「モデル読み込みのモタつき」と「発熱による速度低下」の壁です。スペック表の最大読速だけで選ぶと、実用域でのカクつきや物理干渉といった思わぬ落とし穴にハマります。</p>
+<h2>結論 — 先に言います</h2>
+<ul>
+<li><strong>ローカルLLM用途なら「DRAM搭載モデル」一択</strong>：数GB〜数十GBのモデルファイルを読み込む際、DRAMキャッシュの有無が応答速度（TTFT）とスタッタリング（カクつき）の少なさに直結します。</li>
+<li><strong>純正ヒートシンク付きはミニPCでほぼ入らない</strong>：PS5向けの厚型ヒートシンクは筐体に干渉するため、ミニPCでは「ヒートシンクなしモデル」をベースに薄型パーツへ換装するのが確実な正解です。</li>
+<li><strong>予算と経済圏で賢く選ぶ</strong>：楽天市場やYahoo!ショッピングのセール・ポイント還元（SPUや5のつく日など）を活用し、実質価格ベースで賢く狙うのが最も現実的です。</li>
+</ul>
+<hr />
+<h2>1. ミニPCでのローカルLLM運用に「DRAM搭載SSD」が不可欠な理由</h2>
+<p>GPUを搭載しない省電力ミニPCであっても、AMD Ryzen 7 7730Uなどの環境で26Bクラスの量子化モデルを用いたCPU推論を実運用すると、SSDとメモリ間のデータスワップやモデルファイルの読み込みが絶えず発生します。ここでは、DRAMキャッシュが果たす役割と、安価なモデルで起きる現象を確認します。</p>
+<h3>DRAMキャッシュ有無で何が変わるのか？（TTFTとスタッタリングの差）</h3>
+<p>数GBから数十GBに及ぶGGUF形式などのモデルファイルを読み込む際、DRAMキャッシュがあることでSSD内部のマップ管理が高速化されます。キュー深度が浅い状態（QD1）でのランダム読み込み遅延が小さいため、チャットの返答開始（TTFT: Time to First Token）や連続したプロンプト処理でカクつき（スタッタリング）が起きにくくなります。日常的な作業や応答のテンポを維持する上で、この差は実用上の大きな違いを生みます。</p>
+<h3>バジェット向け（DRAMレス）で妥協したときに起こる「容量逼迫時の速度急落」</h3>
+<p>近年のバジェット向けDRAMレスSSDは初期のうちは健闘するものの、容量が埋まってきた際や、LLMの推論とOSのバックグラウンド処理が同時に発生する高負荷環境では極端な速度低下を引き起こしやすい傾向があります。AI用途やメインドライブとして長く使うのであれば、DRAM搭載のモデルを選んでおく方が、後々のストレスが少なくなります。</p>
+<hr />
+<h2>2. 用途・予算別に選ぶ！DRAM搭載NVMe SSD ベストバイ3選</h2>
+<p>市場で特に評価の高いPCIe 4.0のDRAM搭載ハイエンド3モデルを軸に、それぞれの特徴と実態を比較します。</p>
+<h3>① Samsung 990 PRO （ヒートシンクモデル / ヒートシンクなしモデル）</h3>
+<p>PCIe 4.0 SSDの最高峰クラスとして知られるモデルです。DRAMキャッシュをしっかり搭載しており、連続書き込みや大容量データのハンドリング、ランダムアクセス性能（QD1）が非常に安定しています。ミニPCでのローカルLLMの重いウェイト読み込みや、長時間のテキスト生成・データ処理において速度低下を起こしにくい実績があります。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Samsung 990 PRO ヒートシンクモデル 2TB (MZ-V9P2T0HS/IT)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">ローカルLLMの読み込み速度と長時間のデータ処理安定性を最優先するならこれ。DRAM搭載の最高峰モデル。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 59,980円前後（2026年11月末時点・セール価格）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: AI処理や重い作業をミニPCで妥協なくこなしたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSamsung%2520990%2520PRO%2520%25E3%2583%2592%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25AF%25202TB%2520MZ-V9P2T0HS%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSamsung%2520990%2520PRO%2520%25E3%2583%2592%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25AF%25202TB%2520MZ-V9P2T0HS" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>② Crucial T500 （ヒートシンク付き / ヒートシンクなし）</h3>
+<p>Micron製232層TLC NANDと高速なDRAMを搭載し、コストパフォーマンスと発熱のバランスに定評がある人気モデルです。ハイエンドなスペックを維持しつつ予算を少しでも抑えたい場合に適しており、DRAMレスの安価なモデルでありがちな「データが増えてきた際の極端な速度低下」を避けたい現実的なチョイスとなります。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Crucial T500 ヒートシンク付き 2TB (CT2000T500SSD8JP)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">Micron製NANDとDRAMを搭載しつつ、価格とパフォーマンスのバランスに優れた現実的なハイエンド選択肢。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: ハイエンド帯の定番価格帯</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: コストを抑えつつDRAM搭載の安心感を得たい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FCrucial%2520T500%2520%25E3%2583%2592%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25AF%25E4%25BB%2598%25E3%2581%258D%25202TB%2520CT2000T500SSD8JP%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DCrucial%2520T500%2520%25E3%2583%2592%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25AF%25E4%25BB%2598%25E3%2581%258D%25202TB%2520CT2000T500SSD8JP" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>③ WD_BLACK SN850X NVMe SSD</h3>
+<p>ゲーミング・高負荷用途で広く選ばれている定番ハイエンドです。「ゲームモード2.0」を搭載し、PCの応答性を高めるチューニングが施されています。大容量モデル（4TB等）の展開もあり、高負荷なPC作業やデータ処理を幅広く安定させたい場合に適しています。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">WD_BLACK SN850X NVMe SSD 2TB (WDS200T2XHE)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">ゲームモード2.0による優れた応答性を持ち、大容量モデルの展開も豊富な定番ゲーミングSSD。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: ハイエンド帯の定番価格帯</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 高負荷なPC作業やゲーム、データ処理を幅広く安定させたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWD_BLACK%2520SN850X%25202TB%2520%25E3%2583%2592%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25AF%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DWD_BLACK%2520SN850X%25202TB%2520%25E3%2583%2592%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25AF" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>【比較表】ミニPC向けNVMe SSD 主要モデル比較</h3>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Samsung 990 PRO</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Crucial T500</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">WD_BLACK SN850X</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>規格・最大読込速度</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">PCIe 4.0 x4 / 最大 7,450 MB/s</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">PCIe 4.0 x4 / 最大 7,400 MB/s</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">PCIe 4.0 x4 / 最大 7,300 MB/s</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>DRAMキャッシュ</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">搭載 (LPDDR4)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">搭載 (LPDDR4)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">搭載</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>実売・セール価格帯</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">2TB：約 59,980円前後（セール・還元考慮）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ハイエンド帯の定番価格</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ハイエンド帯の定番価格</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>強み（メリット）</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・QD1ランダムアクセスが非常に高速<br>・LLMのウェイト読み込みで安定性重視</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・Micron製NANDの信頼性と価格のバランス</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・「ゲームモード2.0」による優れた応答性<br>・大容量モデルの展開</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>弱み・注意点</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・純正ヒートシンク付きはミニPCの筐体に干渉しやすい<br>・高負荷時は発熱への対策が必須</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・純正ヒートシンクの厚みに注意が必要<br>・価格が変動しやすい</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">・発熱量が多めのため、ミニPCでは別途ヒートシンクの用意が必須級</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>向いている人</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ローカルLLMの応答速度や長時間の安定性を最重視する人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">コストを抑えつつDRAM搭載の安心感を得たい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">高負荷なPC作業やデータ処理を幅広く安定させたい人</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>3. ミニPC換装で一番多い失敗：サイズ（物理干渉）と熱の対策</h2>
+<p>各社の上位SSDには「ヒートシンク付きモデル」が用意されていますが、これらは主にPlayStation 5などのサイズ規格に合わせて設計されています。MinisforumやBeelinkなどのミニPC内部にあるM.2スロットは、基板の上下に余裕がないケースが大半です。そのため、<strong>純正の厚みがあるヒートシンク付きモデルをそのまま購入すると、筐体のカバーが閉まらない、あるいはスロットに物理的に入らないというトラブル</strong>が多発しています。</p>
+<h3>現実的な正解：「ヒートシンクなしモデル」＋薄型プレート・サーマルパッドへの換装</h3>
+<p>ミニPCで運用する際は、あえて「ヒートシンクなしモデル」を選択し、ミニPCに付属している薄型の銅製プレートや、市販の極薄サーマルパッド付きヒートシンクに換装するのが確実なアプローチとなります。ヒートシンクを全く装着しない状態でのPCIe 4.0ハイエンドSSDの運用は、高負荷時に一瞬で70度〜80度を超え、サーマルスロットリング（性能の強制低下）を引き起こすため避けるべきです。</p>
+<h3>冷却とエアフローのチェックポイント</h3>
+<p>PCIe 4.0のハイエンドSSDは、ローカルLLMの推論などでフルロード状態が続くと発熱が増加します。ミニPC自体の底面ファンや吸排気口にホコリが溜まっていないかを定期的に確認し、熱がこもらない設置環境を整えることが重要です。</p>
+<hr />
+<h2>4. 失敗しないための購入判断と実質価格の狙い目</h2>
+<p>パーツ単体の価格だけでなく、楽天市場のお買い物マラソンやスーパーSALE、あるいはYahoo!ショッピングの「5のつく日」や各種キャンペーンにおけるポイント還元（実質価格）を比較して購入先を選ぶのが現実的です。SSDやメモリの価格相場が変動しやすい昨今、急ぎでなければ大型セールのタイミングに合わせることで、実質的な負担を数千円単位で抑えることができます。</p>
+<ul>
+<li><strong>楽天市場（お買い物マラソン・スーパーSALE・SPU）</strong>：買いまわりによるポイントアップやショップ独自のポイント変倍、5と0のつく日のエントリーを組み合わせることで、高額なPCパーツほど数千円相当のポイント還元を受けやすくなります。</li>
+<li><strong>Yahoo!ショッピング（PayPayポイント・5のつく日）</strong>：「5のつく日」や日曜日の還元キャンペーンを狙うことで、即時的な値引きに近い形でポイント還元を得られます。</li>
+</ul>
+<p>全員が最も高価なハイエンドSSDを必要とするわけではありません。軽いネットサーフィンやOffice作業がメインであれば、ここまでのスペックはオーバースペックになります。一方で、「手元のミニPCでローカルLLMを実用的な速度で動かしたい」「長時間の処理でも安定させたい」と考えているなら、DRAM搭載モデルを適切な冷却対策とともに導入する価値は十分にあります。ご自身の用途と予算のバランスを見極めながら、納得できる選択肢をチェックしてみてください。</p>
+<hr />
+<h2>よくある質問（FAQ）</h2>
+<h3>Q1: ミニPCのSSD換装は、パソコン初心者でも簡単にできますか？</h3>
+<p><strong>A:</strong> 基本的にはプラスドライバー1本と、OSのクリーンインストールまたはクローン作業ができれば難しくありません。ただし、ミニPCの多くは底面カバーの取り外しにツメが使われていたり、Wi-Fiアンテナのケーブルが近くを走っていたりするため、力を入れすぎて破損させないよう慎重な作業が必要です。</p>
+<h3>Q2: DRAMレスの安いSSDでも、ローカルLLMを動かすなら十分ではないですか？</h3>
+<p><strong>A:</strong> 日常的なブラウザ操作や動画視聴であればDRAMレスでも問題ありませんが、ローカルLLMの運用においてはおすすめできません。LLMのモデルデータを読み込む際や、バックグラウンド処理と並行する際、DRAMレスSSDは急激な速度低下を起こしやすくなり、トークン生成のレスポンス悪化に直結するためです。</p>
+<h3>Q3: 付属のヒートシンクがミニPCに入らない場合、ヒートシンクなしのままでも大丈夫ですか？</h3>
+<p><strong>A:</strong> ヒートシンクを全く装着しない状態でのPCIe 4.0ハイエンドSSDの運用は熱暴走の原因になるため推奨しません。ミニPCの内部スペースに余裕がない場合は、「ヒートシンクなしモデル」を購入し、市販の極薄サーマルパッド付きヒートシンクなどを別途用意して必ず装着してください。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）やYahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_mini-pc-usbc-power-supply-solution.jpg" alt="ミニPCのACアダプターを外す！100W/140W GaN充電器とUSB-C給電の現実解"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2026-11-30</span></div><h3>ミニPCのACアダプターを外す！100W/140W GaN充電器とUSB-C給電の現実解</h3><p>ミニPCの大きくて重いACアダプターをデスクから排除し、USB-C給電へ移行するための現実的な選び方を徹底解説。N100向け電源タップからRyzen 7対応の高出力GaN充電器まで、失敗しないベストバイを紹介します。</p><a class="read" href="2026-11-30_mini-pc-usbc-power-supply-solution.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_local-llm-mini-pc-ryzen-ai-core-ultra-comparison.jpg" alt="ローカルLLM向けミニPCの選び方：Ryzen AI 9とCore Ultraのギャップ"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2026-11-30</span></div><h3>ローカルLLM向けミニPCの選び方：Ryzen AI 9とCore Ultraのギャップ</h3><p>ローカルLLMをミニPCで動かす際の「NPUの誤解」やカタログ値のギャップを徹底解説。UM890 Pro、Beelink SER9、ASUS ROG NUCの現実的な性能と失敗しない選び方をお届けします。</p><a class="read" href="2026-11-30_local-llm-mini-pc-ryzen-ai-core-ultra-comparison.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_switchbot-circulator-ceiling-light-review.jpg" alt="SwitchBot製品は買って正解？サーキュレーターから加湿器まで本音レビュー"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>SwitchBot製品は買って正解？サーキュレーターから加湿器まで本音レビュー</h3><p>SwitchBotの定番スマート家電4製品を徹底検証。コードレスサーキュレーターやシーリングライトのメリット・デメリット、メンテナンスの注意点、楽天・Yahoo!の賢い買い時を実用主義の視点から解説します。</p><a class="read" href="2026-11-30_switchbot-circulator-ceiling-light-review.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、SwitchBot・Google Nest・Alexa等のスマートホーム実運用レビューを毎日アップデート。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
