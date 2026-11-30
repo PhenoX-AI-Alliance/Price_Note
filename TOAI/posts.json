@@ -1,5 +1,24 @@
 [
   {
+    "slug": "memory-inflation-mini-pc-local-llm-guide",
+    "filename": "2026-12-01_memory-inflation-mini-pc-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-01_memory-inflation-mini-pc-local-llm-guide.html",
+    "title": "メモリ高騰下のミニPC選び：32GB/64GBでローカルLLMを動かす現実解とベアボーンの罠",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "メモリ価格が高騰する中でローカルLLMを動かすミニPC選びの現実解を徹底検証。Mac mini M6やRyzen搭載機の失敗しない選び方と、ベアボーンの罠を実質価格の視点から解説します。",
+    "tags": [
+      "MiniPC",
+      "ローカルLLM",
+      "Mac mini",
+      "MINISFORUM",
+      "Beelink"
+    ],
+    "image_rel": "assets/2026-12-01_memory-inflation-mini-pc-local-llm-guide.jpg",
+    "published_date": "2026-12-01",
+    "published_at": "2026-12-01 01:36:53",
+    "products_count": 3
+  },
+  {
     "slug": "mini-pc-ddr5-market-comparison-2026",
     "filename": "2026-12-01_mini-pc-ddr5-market-comparison-2026.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-01_mini-pc-ddr5-market-comparison-2026.html",
