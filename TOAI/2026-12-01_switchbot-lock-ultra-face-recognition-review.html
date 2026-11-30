@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="「両手が塞がって鍵が出せない！」そんなストレスを解消するSwitchBot ロックUltra。顔認証パッドの利便性から、賃貸での設置リスク、失敗しない機種選びまで、本音で徹底レビューします。">
+<link rel="icon" href="data:,">
+<title>SwitchBot ロックUltraの顔認証は鍵代わりになる？賃貸設置のリスクと後悔しない選び方｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>スマートホーム</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">スマートホーム</span>
+    <h1>SwitchBot ロックUltraの顔認証は鍵代わりになる？賃貸設置のリスクと後悔しない選び方</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-01</b></span>
+      <span>カテゴリ: <b>スマートホーム</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#SwitchBot</span><span class="tag-chip">#スマートロック</span><span class="tag-chip">#スマートホーム</span><span class="tag-chip">#QOL向上</span><span class="tag-chip">#玄関ガジェット</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-01_switchbot-lock-ultra-face-recognition-review.jpg" alt="SwitchBot ロックUltraの顔認証は鍵代わりになる？賃貸設置のリスクと後悔しない選び方"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>子どもを抱っこしたまま、あるいは両手にスーパーの買い物袋を抱えて帰宅したとき。玄関の前でポケットやバッグから鍵を探すあの「モヤモヤ」は、毎日の生活の中で地味に、けれど確実にストレスを蓄積させます。</p>
+<p>最新の「SwitchBot ロックUltra」と「顔認証パッド」の組み合わせは、そうした日常の面倒を物理的に消し去ってくれる強力な選択肢です。しかし、セットで3万円近い投資は決して安くありません。賃貸での設置リスクや、指紋認証・パスコードとの実用性の違い、そして「本当にこれが必要か？」という疑問に、本音でお答えします。</p>
+<h2>結論 — 先に言います</h2>
+<ul>
+<li><strong>子育て世帯や荷物が多い人なら</strong>: 顔認証パッド付きセットが「正解」です。鍵探しのストレスが文字通りゼロになり、圧倒的なQ限（QOL）向上を実感できます。</li>
+<li><strong>スマホやApple Watchで十分な人なら</strong>: 高価な顔認証パッドは不要。静音性が高まった「ロックUltra単体」やコスパ重視の「ロックPro」を選ぶのが賢明です。</li>
+<li><strong>お得に買うなら</strong>: 楽天市場のポイント還元やYahoo!ショッピングのキャンペーンをフル活用し、「実質価格」で狙うのが最も賢い買い方です。</li>
+</ul>
+<hr />
+<h2>結局どれを買うべきか？主力3機種の比較</h2>
+<p>玄関の鍵開けにおけるストレスを解消するスマートロック。中でも利便性を最大化するのが「顔認証パッド」との組み合わせですが、用途に合わせて選ぶことが重要です。</p>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較軸</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">ロックUltra ＋ 顔認証パッド</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">ロックUltra（単体）</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">ロック Pro（比較用）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>実売価格の目安</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約25,000円〜30,000円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約15,000円〜18,000円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約10,000円〜13,000円前後</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>主な認証手段</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">顔、指紋、パスコード、スマホ、NFC</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">スマホ、NFC、物理鍵（パッドで拡張可）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">スマホ、NFC、物理鍵（パッドで拡張可）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>静音性・トルク</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">最新世代（非常に高い）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">最新世代（非常に高い）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">従来世代（動作音あり）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>強み</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">近づくだけの「完全手ぶら」体験</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">静音性が高く、夜間も安心</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">コスパ最強。導入しやすい</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>弱み・注意点</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">初期費用が最も高い</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">顔・指紋にはパッドが必要</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Ultraに比べると動作音が大きい</td>
+</tr>
+</tbody>
+</table></div>
+<h3>1. 「完全手ぶら」を求めるなら：ロックUltra ＋ 顔認証パッド セット</h3>
+<p>子育て中の家庭や、荷物が多い人にとって、スマホを取り出すことすら「面倒」な瞬間があります。顔認証パッドがあれば、ただそこに立つだけで解錠されます。初期費用は張りますが、毎日のイライラが消えるリターンを考えれば、最も投資対効果が高い選択肢です。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot ロックUltra ＋ 顔認証パッド セット</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">顔を向けてスムーズに解錠。荷物や子供を抱えた帰宅時の動作を軽減するフラッグシップ構成。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約25,000円〜30,000円前後（実売・還元考慮）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 子育て世帯や荷物が多い環境の人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AFUltra%2520%25E9%25A1%2594%25E8%25AA%258D%25E8%25A8%25BC%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589%2520%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=SwitchBot%20%E3%83%AD%E3%83%83%E3%82%AFUltra%20%E9%A1%94%E8%AA%8D%E8%A8%BC%E3%83%91%E3%83%83%E3%83%89%20%E3%82%BB%E3%83%83%E3%83%88&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AFUltra%2520%25E9%25A1%2594%25E8%25AA%258D%25E8%25A8%25BC%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589%2520%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>2. スマホ解錠がメインなら：「ロックUltra単体」または「ロックPro」</h3>
+<p>「顔認証まではいらない、スマホやApple Watchで十分」という方は、パッドを省いて予算を抑えましょう。特に「ロックUltra単体」は、モーター音が静かなため、集合住宅での夜間の帰宅でも周囲を気にせず使えます。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot ロックUltra ＋ 顔認証パッド セット</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">顔を向けてスムーズに解錠。荷物や子供を抱えた帰宅時の動作を軽減するフラッグシップ構成。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約25,000円〜30,000円前後（実売・還元考慮）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 子育て世帯や荷物が多い環境の人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AFUltra%2520%25E9%25A1%2594%25E8%25AA%258D%25E8%25A8%25BC%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589%2520%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=SwitchBot%20%E3%83%AD%E3%83%83%E3%82%AFUltra%20%E9%A1%94%E8%AA%8D%E8%A8%BC%E3%83%91%E3%83%83%E3%83%89%20%E3%82%BB%E3%83%83%E3%83%88&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AFUltra%2520%25E9%25A1%2594%25E8%25AA%258D%25E8%25A8%25BC%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589%2520%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>導入して変わる、あなたの日常（QOL）</h2>
+<h3>① 「片手すら使えない」瞬間からの解放</h3>
+<p>寝てしまった子どもを抱っこしているとき、あるいは両手が買い物袋で塞がっているとき。スマホを取り出す動作は想像以上に難易度が高いものです。顔認証なら「カメラに顔を向けるだけ」。この「完全手ぶら」の感覚は、一度味わうと元の生活には戻れません。</p>
+<h3>② 夜間の帰宅も、静かにスッと入れる</h3>
+<p>最新のUltra系はモーターの静音性が格段に向上しています。深夜の集合住宅でも、隣人を気にせず静かに解錠・施錠が可能です。</p>
+<hr />
+<h2>引き返せない前に！賃貸での設置と「落とし穴」</h2>
+<p>良い面ばかりではありません。購入前に必ず以下の2点を確認してください。</p>
+<h3>① 設置スペースのシビアさ</h3>
+<p>賃貸の場合、両面テープやマグネットで取り付けますが、サムターンの形状やドアの段差によっては「微妙にズレて動作が不安定になる」ことがあります。<strong>購入前に必ず、設置場所の寸法をメジャーで測ってください。</strong></p>
+<h3>② バッテリー管理の負担</h3>
+<p>顔認証は便利ですが、その分バッテリー消費は早めです。「電池切れの通知を見逃して締め出される」リスクを避けるため、物理鍵（従来の鍵）を必ず1本は持ち歩く、あるいは室内で管理する習慣が必要です。</p>
+<hr />
+<h2>賢い買い方：実質価格をどこまで下げるか</h2>
+<p>SwitchBot製品は、定価で買うのはもったいない。各ECモールのキャンペーンを使い倒しましょう。</p>
+<ul>
+<li><strong>楽天市場</strong>: お買い物マラソンやスーパーSALEの「買いまわり」が最強です。ポイント還元率が跳ね上がるタイミングでセットモデルを狙いましょう。</li>
+<li><strong>Yahoo!ショッピング</strong>: 「5のつく日」や「超PayPay祭」を狙うのが鉄則。ソフトバンク・ワイモバイルユーザーならPayPayポイントの還元が非常に強力です。</li>
+</ul>
+<hr />
+<h2>よくある疑問（FAQ）</h2>
+<p><strong>Q. 顔認証パッドは外に置いても大丈夫？</strong><br />
+<strong>A:</strong> 防水防塵設計なので、一般的な玄関先での使用は問題ありません。ただし、直射日光が強すぎる場所はレンズの精度に影響するため、ひさしのある場所への設置を推奨します。</p>
+<p><strong>Q. 賃貸のドアから綺麗に剥がれる？</strong><br />
+<strong>A:</strong> 専用の両面テープは強力ですが、ドライヤーで温めながら剥がせば、多くの場合は跡を残さず原状回復できます。より安心したいなら、マグネットアクセサリーの活用を検討してください。</p>
+<hr />
+<h2>購入前の最終チェックリスト</h2>
+<ul>
+<li>[ ] <strong>サムターンの形状と寸法を測ったか？</strong>（設置スペースの確認）</li>
+<li>[ ] <strong>物理鍵を予備として用意しているか？</strong>（バッテリー切れ対策）</li>
+<li>[ ] <strong>今、ポイント還元率が高いショップはどこか？</strong>（コスパ重視）</li>
+</ul>
+<p>スマートロックは、単なる「便利なガジェット」ではなく、「毎日の小さなストレスを削ぎ落とすツール」です。あなたのライフスタイルに合った一台を見つけてください。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot ロック Pro</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">実績豊富な機能モデル。コストを抑えた導入に向く。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約10,000円〜13,000円前後（実売）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: まずは手頃な価格で試したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%2520Pro%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=SwitchBot%20%E3%83%AD%E3%83%83%E3%82%AF%20Pro&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%2520Pro" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2 style="margin-top:34px;border-bottom:2px solid #0f172a;padding-bottom:6px;">今回紹介した製品の価格・ポイント還元をチェック</h2>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot ロックUltra</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">静音モーターと高い適合性を備えたモデル。スマホ解錠がメインの環境に適す。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約15,000円〜18,000円前後（実売）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 静音性と基本性能を重視する人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AFUltra%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=SwitchBot%20%E3%83%AD%E3%83%83%E3%82%AFUltra&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AFUltra" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_switchbot-circulator-ceiling-light-review.jpg" alt="SwitchBot製品は買って正解？サーキュレーターから加湿器まで本音レビュー"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>SwitchBot製品は買って正解？サーキュレーターから加湿器まで本音レビュー</h3><p>SwitchBotの定番スマート家電4製品を徹底検証。コードレスサーキュレーターやシーリングライトのメリット・デメリット、メンテナンスの注意点、楽天・Yahoo!の賢い買い時を実用主義の視点から解説します。</p><a class="read" href="2026-11-30_switchbot-circulator-ceiling-light-review.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_smart-display-buying-guide-nest-vs-echo.jpg" alt="Google Nest終了の現実とスマートディスプレイ今買うべき選択"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>Google Nest終了の現実とスマートディスプレイ今買うべき選択</h3><p>2027年のアプリ終了控えるGoogleと広告表示が気になるAmazon。Nest HubとEcho Showシリーズの特徴、実質価格の狙い目を本音で比較します。</p><a class="read" href="2026-11-30_smart-display-buying-guide-nest-vs-echo.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_switchbot-motion-sensor-pro-vs-standard.jpg" alt="SwitchBot人感センサーProは買い？通常版との違いと「トイレ・書斎で消える」を解決する設置の落とし穴"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>SwitchBot人感センサーProは買い？通常版との違いと「トイレ・書斎で消える」を解決する設置の落とし穴</h3><p>書斎やトイレでの「勝手に消灯」に悩んでいませんか？ミリ波レーダー搭載の「Pro」と通常版の違いを徹底比較。ストレスを解消する適材適所の選び方と、賢い購入タイミングを解説します。</p><a class="read" href="2026-11-30_switchbot-motion-sensor-pro-vs-standard.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、SwitchBot・Google Nest・Alexa等のスマートホーム実運用レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
