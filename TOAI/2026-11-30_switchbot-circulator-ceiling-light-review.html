@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="SwitchBotの定番スマート家電4製品を徹底検証。コードレスサーキュレーターやシーリングライトのメリット・デメリット、メンテナンスの注意点、楽天・Yahoo!の賢い買い時を実用主義の視点から解説します。">
+<link rel="icon" href="data:,">
+<title>SwitchBot製品は買って正解？サーキュレーターから加湿器まで本音レビュー｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Yahoo!ショッピング等のアフィリエイト広告を利用しています。価格・在庫・仕様は調査時点の目安であり、購入前に各販売ページでご確認ください。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>スマートホーム</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">スマートホーム</span>
+    <h1>SwitchBot製品は買って正解？サーキュレーターから加湿器まで本音レビュー</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-11-30</b></span>
+      <span>カテゴリ: <b>スマートホーム</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#SwitchBot</span><span class="tag-chip">#スマートホーム</span><span class="tag-chip">#サーキュレーター</span><span class="tag-chip">#スマート照明</span><span class="tag-chip">#ガジェット</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-11-30_switchbot-circulator-ceiling-light-review.jpg" alt="SwitchBot製品は買って正解？サーキュレーターから加湿器まで本音レビュー"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.6;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Yahoo!ショッピング等のアフィリエイト広告が含まれています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>SwitchBotのエコシステムは、気付けば自宅のインフラの大部分を支える存在になり得る。しかし、サーキュレーター、LEDシーリングライト、スマート加湿器、ボットといった定番製品群をすべて手放しで「買い」と言い切ることはできない。特にネット上の口コミやセール情報だけを見て飛びつくと、想像外のメンテナンスの手間や、構造上の安全管理に関する見落としで後悔するケースがある。</p>
+<p>長期運用の現場では、家全体のスマート化が進むほど「ネットワーク障害が起きたときに全滅するリスク」が現実味を帯びてくる。我が家でも80台超のデバイスを管理する中で、すべての操作をクラウド経由に依存させず、物理リモコンや手動スイッチを必ず残す運用が不可欠であると痛感している。本記事では、各製品のリアルなメリット・デメリットに加え、過去の教訓を踏まえた選び方、そして楽天市場（SPU）とYahoo!ショッピング（PayPay還元）をフル活用した実質価格の狙い目を、実用主義の視点から解き明かす。</p>
+<hr />
+<h2>結論 — 先に言います</h2>
+<ul>
+<li><strong>買って正解になりやすい製品</strong>: コードレスで持ち運べるスマートサーキュレーター、照明と古い家電のリモコンを1つにまとめられる「LEDシーリングライト（プロ）。</li>
+<li><strong>見送り・慎重になるべき製品</strong>: 毎日のこまめな洗浄をサボるとヌメリや臭いに直結する「スマート加湿器」。掃除のルーティンに自信がないなら避けるのが賢明。</li>
+<li><strong>お得な買い時</strong>: Amazonセールだけに頼らず、楽天市場（お買い物マラソン×SPU）やYahoo!ショッピング（5のつく日×PayPay還元）の還元率が10%〜20%以上に重なるタイミングを狙うのが現実的です。</li>
+</ul>
+<hr />
+<h2>対象4製品の徹底比較：良い点・悪い点・落とし穴</h2>
+<p>SwitchBotエコシステムを導入する際、すべての製品を一度に揃える必要はありません。自分のライフスタイルで「どこに不満を感じているか」から逆算するのが最も後悔しないアプローチです。</p>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較軸</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">SwitchBot スマートサーキュレーター (コードレス対応モデル)</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">SwitchBot LEDシーリングライト プロ</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">SwitchBot スマート加湿器</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">SwitchBot ボット</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>参考価格帯</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約10,000円〜15,000円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約6,000円〜8,000円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約6,000円〜8,000円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約4,000円前後</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>コア機能・対応エコシステム</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">バッテリー内蔵、静音DCモーター、温湿度計連動、Alexa / Google Home</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">調光・調色、赤外線リモコン機能内蔵、スマホ・音声操作</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">上部給水、大容量タンク、湿度連動オートメーション</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">物理ボタンの遠隔・タイマー・音声押下（要ハブ）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>最大の強み</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">コードレスで脱衣所やキッチンへ気軽に持ち運べ、エアコン効率を劇的に改善できる。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">低価格で照明をスマート化でき、「プロ」なら古い家電のリモコンも1つに統合可能。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">乾燥シーズンのQOL向上。スマホから湿度管理やスケジュール運転を自動化できる。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">「物理スイッチしかない古い家電（給湯器等）」をそのままスマート化できる唯一無二の手段。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>弱み・注意点</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">バッテリーモデルはそれなりに重量があり、初期の2.4GHz帯Wi-Fi設定につまずく声も。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">過去に樹脂パーツ破損に関する構造上の懸念（落下事故の教訓）が話題になったため、取付金具の定期点検が必須。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">超音波式の宿命として、タンク内部や振動子のこまめな清掃を怠るとヌメリや雑菌の原因になる。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">設置場所のスイッチ形状によってはうまく押下できない場合があり、外観がやや武骨になる。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>向いている人</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">エアコンの届きにくい部屋の温度ムラをなくしたい人、コードレスで家中を移動させたい人。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">安価に照明をスマート化したい人、リモコンの数を減らしたい人。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">冬場の乾燥に悩みつつ、帰宅前や就寝中の湿度を自動で快適に保ちたい人。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">買い替えられない「物理スイッチ家電」をどうしても自動化したい人。</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>徹底解説：買って正解と後悔の境界線</h2>
+<h3>1. スマートサーキュレーター（コードレス対応モデル）</h3>
+<p>コードレスモデルは、コンセントの場所を気にせずリビングから脱衣所やキッチンへサッと持ち運べる点が大きな強みだ。温湿度計と連動させ、「室温が上がったらON」といった自動化を組むことで、送風の手間自体を日常から消すことができる。
+一方で、完全なハンディファンとは異なり、バッテリー搭載型はそれなりに重量がある。「家中を軽快に持ち運べる」というイメージだけで選ぶと、置き場所や移動時の物理的な重さに戸惑うことがある。また、初期設定時のWi-Fi接続（2.4GHz帯の選択）でつまずくユーザーが一定数いるため、ルーター側の設定確認が事前のハードルとなる。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot スマートサーキュレーター (コードレス対応モデル)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">コンセントの位置を気にせず脱衣所やキッチンへサッと持ち運べる。静音DCモーターと温湿度計連動でエアコン効率を劇的に改善。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約10,000円〜15,000円前後（調査時点）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: エアコンの届きにくい部屋の温度ムラや部屋干しに悩む人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E3%2582%25B9%25E3%2583%259E%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25B5%25E3%2583%25BC%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AC%25E3%2582%25B9%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E3%2582%25B9%25E3%2583%259E%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25B5%25E3%2583%25BC%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AC%25E3%2582%25B9" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>2. LEDシーリングライト（プロ）</h3>
+<p>4千円台から手に入る導入ハードルの低さと、スマホや音声による調光・調色の快適さは文句なしの魅力だ。特に「プロ」モデルは家電リモコン機能が内蔵されているため、天井の照明から古いエアコンやテレビまで一括して制御でき、ベッドに入ったあとで「リモコンがどこに行ったか分からない」と探すストレスから解放される。
+ただし、過去に天井照明の樹脂パーツ破損に関する構造上の懸念（落下事故の教訓）が話題になった経緯がある。天井側のローゼット形状との相性や、取付金具が確実にロックされているか、経年で緩みがないかの定期点検がユーザー自身に強く求められるカテゴリである。デザインや安さだけで選ばず、設置の確実性を最優先すべきだ。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot LEDシーリングライト プロ</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">調光・調色はもちろん、家電リモコン機能内蔵で古いエアコンやテレビの操作も1つのアプリに統合できる。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約6,000円〜8,000円前後（調査時点）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 部屋の照明を手頃にスマート化し、リモコンの数を減らしたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520LED%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2520%25E3%2583%2597%25E3%2583%25AD%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520LED%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2520%25E3%2583%2597%25E3%2583%25AD" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>3. スマート加湿器</h3>
+<p>スマホから湿度連動で自動運転できるスマート加湿器は、冬場の乾燥対策として非常に優秀だ。しかし、自動化で「つけっぱなし」にできる半面、タンク内部や超音波振動子周りのヌメリ・雑菌・臭いの発生スピードは侮れない。「楽をするためのスマート家電なのに、毎日のこまめな洗浄がストレスになって結局使わなくなった」という声は少なくないため、掃除をルーティン化する自信がない場合は避けるのが賢明だ。</p>
+<h3>4. ボット</h3>
+<p>買い替えられない古い給湯器やコーヒーメーカーなどの「物理スイッチ」を、両面テープ貼付とアームの押下で無理やりスマート化できる唯一無二の存在である。設置場所の形状によっては動作が不安定になることがある点には妥協が必要だが、レガシー家電をそのまま活かせる実用性は高い。</p>
+<hr />
+<h2>音声アシスタント（Alexa vs Google Home）の現実的な選択</h2>
+<p>スマートホームの中枢となる音声操作やルーティン構築において、プラットフォームの特性を理解しておくことは後悔を防ぐ上で極めて重要だ。</p>
+<ul>
+<li><strong>Alexa（Echo系）の強みと弱み</strong></li>
+<li><strong>強み</strong>: SwitchBotスキルとの親和性が非常に高く、シーリングライトの「常夜灯」といった細かい特殊コマンドまで音声で正確に通る。</li>
+<li><strong>弱み</strong>: 部屋グループに複数のデバイスを登録している際、「エアコンつけて」と指示したときに「複数のエアコンが見つかりました」と聞き返されるなど、グループ単位の文脈理解がやや弱い。</li>
+<li><strong>Google Home（Nest Hub等）の強みと弱み</strong></li>
+<li><strong>強み</strong>: 部屋グループの認識が非常に賢く、「この部屋のエアコンをつけて」と言えば、その空間にある機器を的確に起動してくれる。Nest Hubの画面タッチ操作やスマートドアベル連携の馴染みやすさも魅力。</li>
+<li><strong>弱み</strong>: SwitchBotとの連携において、照明の細かい調光や常夜灯切り替えなどのローカルな指示がうまく通らない、あるいは大雑把になりがち。</li>
+</ul>
+<p>「どちらか一方が完全無欠」ということはない。細かい家電の制御やルーティンをSwitchBot側でガチガチに固めたいならAlexa、家族全員が直感的に部屋単位で一括操作したいならGoogle Home、あるいは適材適所で使い分けるのが現実的な知恵となる。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot スマート加湿器</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">上部給水と大容量タンクで乾燥知らず。温湿度計とのオートメーションで寝ている間も快適な湿度をキープ。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約6,000円〜8,000円前後（調査時点）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 冬場の乾燥対策を自動化したいが衛生管理も両立できる人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E3%2582%25B9%25E3%2583%259E%25E3%2583%25BC%25E3%2583%2588%25E5%258A%25A0%25E6%25B9%25BF%25E5%2599%25A8%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E3%2582%25B9%25E3%2583%259E%25E3%2583%25BC%25E3%2583%2588%25E5%258A%25A0%25E6%25B9%25BF%25E5%2599%25A8" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>よくある疑問（FAQ）</h2>
+<h3>Q1. SwitchBotのサーキュレーターやシーリングライトは、Wi-Fi環境がなくても単体で使えますか？</h3>
+<p><strong>A:</strong> サーキュレーターは本体の物理ボタンで風量や首振りの基本操作が可能です。LEDシーリングライトも通常の壁スイッチのON/OFFで点灯・消灯ができます。ただし、スマホからの遠隔操作、音声操作（Alexa / Google Home）、温湿度計連動などの自動化機能を利用するには、Wi-Fi環境（基本は2.4GHz帯）および製品によっては専用ハブ（またはハブ機能付きデバイス）が必須となります。</p>
+<h3>Q2. 過去に話題となったシーリングライトの落下問題は、現在のモデルでも心配いりませんか？</h3>
+<p><strong>A:</strong> 現在販売されている製品は安全基準に適合していますが、天井側のローゼット形状（引掛シーリングの種類）との相性や、取り付け時のロックが完全に噛み合っていない場合、経年による緩みからトラブルにつながるリスクはゼロではありません。設置の際は説明書の手順に従って確実にロックし、定期的に本体にガタつきがないか点検するひと手間が安全のために不可欠です。</p>
+<h3>Q3. 加湿器のお手入れはどれくらいの頻度で行う必要がありますか？</h3>
+<p><strong>A:</strong> 超音波式のスマート加湿器は、タンク内や振動子周りのヌメリ・雑菌繁殖を防ぐため、理想としては2〜3日に1回程度の水洗いと乾燥、週に1回程度の簡単なブラッシング洗浄が推奨されます。「つけっぱなし」の自動化が便利である反面、このメンテナンスを怠ると雑菌を部屋中に撒き散らす原因になるため、掃除のルーティンを苦にしない方に向いています。</p>
+<h3>Q4. 外出先から家電を操作するには、何を用意すればいいですか？</h3>
+<p><strong>A:</strong> スマートサーキュレーターやボットなどのBluetooth接続が主体の製品を外出先から操作するには、別途「SwitchBotハブ（ハブ2やハブミニ など）」が必要です。なお、LEDシーリングライトや一部の最新モデルにはあらかじめWi-Fiや赤外線リモコン機能が内蔵されているものもありますが、エコシステム全体の連携を安定させるためにはハブの導入を前提に考えておくのが確実です。</p>
+<hr />
+<h2>経済圏別：実質価格の狙い目と買い時攻略</h2>
+<p>Amazonの大型セール（プライムデーやブラックフライデー等）以外に、日本の2大経済圏（楽天市場・Yahoo!ショッピング）を活用して実質価格を最安値にするためのアプローチを解説します。</p>
+<h3>楽天市場（お買い物マラソン ＋ SPU）</h3>
+<ul>
+<li><strong>狙い目のタイミング:</strong> 毎月開催される「お買い物マラソン」や「スーパーSALE」、および「0と5のつく日」が重なる日。</li>
+<li><strong>実質価格を下げるコツ:</strong> 
+  楽天モバイル、楽天カード、楽天銀行などのSPU（スーパーポイントアッププログラム）の倍率が高いヘビーユーザー層、または複数の店舗（5店舗〜10店舗）で日用品などをまとめて買いまわる予定がある場合に最も威力を発揮します。サーキュレーターとシーリングライトを同時に揃えるなど、購入総額が大きいほど還元されるポイント（10%〜20%以上）が増え、実質的な負担額を大きく引き下げられます。</li>
+</ul>
+<h3>Yahoo!ショッピング（PayPayポイント還元 ＋ 5のつく日）</h3>
+<ul>
+<li><strong>狙い目のタイミング:</strong> 毎週日曜日、または「5のつく日（5日・15日・25日）」。</li>
+<li><strong>実質価格を下げるコツ:</strong> 
+  LYPプレミアム会員であり、ソフトバンク・ワイモバイルの回線契約者、あるいは「日曜日のおトクな日」の特典を最大化できるユーザー層にとって、事後のPayPayポイント還元を含めた「実質最安値」を最も手軽に叩き出しやすい販路です。楽天市場のような複雑な店舗買いまわりを達成しなくても、単体または少数店舗の購入で高還元を狙いたい場合に適しています。</li>
+</ul>
+<hr />
+<h2>購入前に必ず確認すべきチェックリスト</h2>
+<ol>
+<li><strong>自宅のWi-Fi環境の確認（2.4GHz帯の有無）</strong>
+   * ルーターがバンドステアリング（5GHz帯と2.4GHz帯の自動切り替え）のみで、2.4GHz帯の個別接続や固定が難しい環境の場合、初期ペアリングでつまずくリスクがあります。事前にルーターの仕様を確認してください。</li>
+<li><strong>天井のローゼット形状・耐荷重の確認（シーリングライトの場合）</strong>
+   * 自宅の天井にある配線器具（引掛シーリングなど）が製品の取り付け規格に適合しているか、また古い建物で天井の強度に不安がないかを必ず確認してから購入してください。</li>
+<li><strong>メンテナンス（掃除）を継続できるかの心構え（加湿器の場合）</strong>
+   * 「スマホから自動で加湿できる便利さ」の裏に、タンクや振動子の定期洗浄という物理的な手間が必ず発生します。毎日のルーティンとして掃除を続けられる自信があるか再確認しましょう。</li>
+<li><strong>利用しているメイン経済圏（楽天 or Yahoo!）の還元率チェック</strong>
+   * カタログ上の定価やセール価格だけでなく、自身のSPU倍率やLYPプレミアム・PayPayの付与上限を計算に入れ、どちらのモールで購入するのが実質的に最も安くなるかを比較した上でカートに入れてください。</li>
+</ol>
+<p>SwitchBotのエコシステムは、すべての部屋のあらゆる家電を一度にスマート化しようとすると、かえって設定の手間やメンテナンスの負担に押しつぶされてしまいます。まずは、今の暮らしで「ここさえ自動化できたら楽になるのに」と感じるピンポイントの不満から1つだけ選んでみるのが最も確実なアプローチです。急ぎでなければ、普段使い慣れている楽天市場やYahoo!ショッピングのキャンペーンが重なるタイミングの「実質価格」を確認し、ご自身の生活スタイルと掃除の許容量に見合うものだけをそっと取り入れてみてください。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot ボット</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">両面テープで貼るだけで、給湯器やコーヒーメーカーなど物理スイッチしかない古い家電をそのまま遠隔・音声操作化。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約4,000円前後（調査時点）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 買い替えられない既存の物理スイッチ家電を自動化したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E3%2583%259C%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25B9%25E3%2582%25A4%25E3%2583%2583%25E3%2583%2581%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E3%2583%259C%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25B9%25E3%2582%25A4%25E3%2583%2583%25E3%2583%2581" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）やYahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_smart-display-buying-guide-nest-vs-echo.jpg" alt="Google Nest終了の現実とスマートディスプレイ今買うべき選択"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>Google Nest終了の現実とスマートディスプレイ今買うべき選択</h3><p>2027年のアプリ終了控えるGoogleと広告表示が気になるAmazon。Nest HubとEcho Showシリーズの特徴、実質価格の狙い目を本音で比較します。</p><a class="read" href="2026-11-30_smart-display-buying-guide-nest-vs-echo.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_switchbot-motion-sensor-pro-vs-standard.jpg" alt="SwitchBot人感センサーProは買い？通常版との違いと「トイレ・書斎で消える」を解決する設置の落とし穴"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>SwitchBot人感センサーProは買い？通常版との違いと「トイレ・書斎で消える」を解決する設置の落とし穴</h3><p>書斎やトイレでの「勝手に消灯」に悩んでいませんか？ミリ波レーダー搭載の「Pro」と通常版の違いを徹底比較。ストレスを解消する適材適所の選び方と、賢い購入タイミングを解説します。</p><a class="read" href="2026-11-30_switchbot-motion-sensor-pro-vs-standard.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_alexa-vs-google-home-switchbot-hub.jpg" alt="AlexaとGoogle Homeはどっちが買い？SwitchBot連携と実売価格・経済圏で選ぶ最適解"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>AlexaとGoogle Homeはどっちが買い？SwitchBot連携と実売価格・経済圏で選ぶ最適解</h3><p>スマートホーム導入で迷いがちなAlexa、Google Home、SwitchBotの選び方を徹底比較。ネット不通への備えや物理UI、各経済圏のポイント還元まで網羅し、あなたの家に最適な正解を分かりやすく解説します。</p><a class="read" href="2026-11-30_alexa-vs-google-home-switchbot-hub.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、SwitchBot・Google Nest・Alexa等のスマートホーム実運用レビューを毎日アップデート。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
