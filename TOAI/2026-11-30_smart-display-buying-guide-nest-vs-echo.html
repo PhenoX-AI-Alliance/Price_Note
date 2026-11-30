@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="2027年のアプリ終了控えるGoogleと広告表示が気になるAmazon。Nest HubとEcho Showシリーズの特徴、実質価格の狙い目を本音で比較します。">
+<link rel="icon" href="data:,">
+<title>Google Nest終了の現実とスマートディスプレイ今買うべき選択｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Yahoo!ショッピング等のアフィリエイト広告を利用しています。価格・在庫・仕様は調査時点の目安であり、購入前に各販売ページでご確認ください。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>スマートホーム</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">スマートホーム</span>
+    <h1>Google Nest終了の現実とスマートディスプレイ今買うべき選択</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-11-30</b></span>
+      <span>カテゴリ: <b>スマートホーム</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#スマートホーム</span><span class="tag-chip">#Google Nest Hub</span><span class="tag-chip">#Echo Show</span><span class="tag-chip">#スマートディスプレイ</span><span class="tag-chip">#ガジェットレビュー</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-11-30_smart-display-buying-guide-nest-vs-echo.jpg" alt="Google Nest終了の現実とスマートディスプレイ今買うべき選択"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.6;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Yahoo!ショッピング等のアフィリエイト広告が含まれています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>「2027年にGoogle Nestアプリが終了するって聞いたけれど、今Google Nest Hubを買っても大丈夫なの？」「AmazonのEcho Showとどちらが自分の生活に合うんだろう？」――そんな疑問を抱えて検索窓を開いたのではないでしょうか。</p>
+<p>画面付きスマートディスプレイは、リビングの時計代わりやキッチンのレシピ表示、スマート家電のコントロールパネルとして便利そうに見えて、実は「ホーム画面の広告が鬱陶しかった」「思っていたほど動画を観なかった」といった後悔の声も少なくないガジェットです。</p>
+<h2>結論 — 先に言います</h2>
+<p>結論から言えば、今の過渡期において全員に共通する「正解の1台」はありません。ご自身のプライバシーの好み、使うエコシステム、そしてセールやポイント還元を含めた実質価格で選ぶのが、最も後悔しない現実的なアプローチです。</p>
+<p><strong>【結論のまとめ】</strong>
+* <strong>Google Nest Hub (第2世代)</strong>：カメラ非搭載の安心感と、Googleフォトのきれいなスライドショー・睡眠トラッキングを重視するならこれ。ただし2027年以降のアプリ移行は見据えておくべき。
+* <strong>Amazon Echo Show 8 (第3世代)</strong>： Prime Videoを流したり、セールの割引や楽天・Yahoo!のポイント還元を活かしてコスパ良くスマートホームを操作したいなら現実的な有力候補。
+* <strong>Amazon Echo Show 5 (第3世代) / Nest Hub Max</strong>：それぞれ「ベッドサイドのコンパクトな置き型時計」「大画面での動画視聴・見守りカメラ」といった特定の明確な目的がある場合にのみ選ぶべき。</p>
+<hr />
+<h2>1. Google Nest Hub vs Echo Show 徹底比較：今買うべきスマートディスプレイの現実解</h2>
+<p>スマートディスプレイの導入を検討する際、多くの人が直面するのが「Google系にするか、Amazon系にするか」という選択の悩みです。さらに、2027年に向けたGoogle Nestアプリの終了やGeminiへの移行といったエコシステムの過渡期にある今、どのモデルを選ぶべきかは判断が分かれています。</p>
+<p>主要な4モデル（Google Nest Hub 第2世代、Google Nest Hub Max、Amazon Echo Show 8 第3世代、Amazon Echo Show 5 第3世代）の仕様、実際の使い勝手、そして購入時の実質価格の視点を整理した比較表を作成しました。</p>
+<h3>比較表：Google Nest Hub vs Amazon Echo Show シリーズ</h3>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Google Nest Hub (第2世代)</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Google Nest Hub Max</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Amazon Echo Show 8 (第3世代)</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Amazon Echo Show 5 (第3世代)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>画面サイズ・解像度</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">7インチ (1024×600)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">10インチ (1280×800)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">8インチ (HD)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">5.5インチ</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>参考価格帯 / 実質価格の狙い目</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">定価約11,000円前後<br>セール・ポイント還元で8,000円台〜</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">定価約28,000円前後<br>中古やセールでの実質価格を要確認</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">定価約22,980円<br>大型セール時30%〜50%OFF多数</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">定価約12,980円<br>タイムセール等で大幅値引きあり</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>コア機能・対応エコシステム</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Google Home / Nest<br>Soliチップによる睡眠トラッキング</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Google Home / Nest<br>カメラ搭載（見守り・通話対応）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Alexa / Zigbee / Matter対応<br>空間オーディオ対応スピーカー</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Alexa<br>コンパクトなベッドサイド向け</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>最大の強み</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Googleフォトのフォトフレーム機能が優秀。睡眠センサー（カメラなし）が便利</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">大画面でのYouTube視聴や、外出先からの見守りカメラ機能</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">セール時の高いコスパ。スマートホームの操作反応がキビキビ動く</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">省スペースで置きやすい。朝のアラームや簡易的な時計代わりに最適</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>弱み・注意点</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">カメラ非搭載のためビデオ通話不可。2027年以降のOS・アプリ移行への動向注視が必要</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">発売からの年数が経過。価格と今後のGoogleエコシステムのアップデート方針の見極めが必要</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ホーム画面にAmazonの広告やおすすめが挟まることがある</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">画面が小さく、斜めからの視認性や長時間の文字閲覧には不向き</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>向いている人</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">寝室やリビングで時計やGoogleフォトのスライドショー、睡眠管理をしたい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">キッチンやリビングで動画を楽しきたい、簡易的な見守りカメラも兼ねたい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">プライムビデオを流したり、キビキビ動くスマートホームのハブを安く買いたい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">デスク周りや寝室のベッドサイドに、邪魔にならない時計兼端末が欲しい人</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>2. Google Nest Hubシリーズの実情とリアルな評判（良い点・悪い点）</h2>
+<h3>Google Nest Hub (第2世代)：フォトフレームとカメラなし睡眠トラッキングの価値</h3>
+<p>Google Nest Hub (第2世代)の最大の特徴は、7インチのディスプレイと<strong>カメラ非搭載</strong>という仕様です。Soliチップ（レーダー技術）を搭載しており、本体にカメラを向けられる抵抗感がないまま、ジェスチャー操作や「睡眠モニター（Sleep Sensing）」によるいびき・睡眠の質のトラッキングが可能です。</p>
+<ul>
+<li><strong>良い点（実際の口コミ）</strong>: 「Googleフォトとの連携が圧倒的に自然。放っておくだけで思い出の写真がスライドショー表示され、デジタルフォトフレームとして最高」「カメラなしで寝室のいびきや無呼吸の傾向がわかるのが面白い」といった声が多く寄せられています。</li>
+<li><strong>悪い点（不満点）</strong>: 「YouTube以外の動画配信サービス（NetflixやAmazonプライムなど）の操作性や対応アプリが制限的で物足りない」「7インチはキッチンでレシピを見るには少し文字が小さく感じる」といった意見があります。</li>
+</ul>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Google Nest Hub（第2世代）</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">カメラ非搭載で寝室にも置きやすい。Googleフォトのスライドショーと睡眠トラッキングが優秀な一台。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 定価約11,000円前後（セール・ポイント還元で8,000円台〜）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 寝室やリビングで時計やフォトフレームとして使いたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FGoogle%2520Nest%2520Hub%2520%25E7%25AC%25AC2%25E4%25B8%2596%25E4%25BB%25A3%2520%25E3%2583%2581%25E3%2583%25A3%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%2520%25E3%2583%2581%25E3%2583%25A7%25E3%2583%25BC%25E3%2582%25AF%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DGoogle%2520Nest%2520Hub%2520%25E7%25AC%25AC2%25E4%25B8%2596%25E4%25BB%25A3%2520%25E3%2583%2581%25E3%2583%25A3%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%2520%25E3%2583%2581%25E3%2583%25A7%25E3%2583%25BC%25E3%2582%25AF" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>Google Nest Hub Max：大画面と見守りカメラ機能の現状</h3>
+<p>10インチの大型画面とステレオスピーカーを搭載したGoogle Nest Hub Maxは、YouTubeや動画視聴の迫力が向上しているほか、カメラを搭載することでGoogle Duo等でのビデオ通話や、外出先からの自宅の見守りカメラ機能を利用できます。
+ただし、発売からの年数が経過しているため、セールや中古市場での価格変動、今後のGoogleエコシステムのアップデート方針への適合性を慎重に見極める必要があります。</p>
+<h3>ユーザーから挙がる「2027年以降の不安」</h3>
+<p>Googleユーザーの間で最も懸念されているのが、2027年に向けた「Nestアプリ」の終了や「Gemini for Home」への移行というニュースです。既存端末が即座に使えなくなるわけではありませんが、今後のOSサポートや機能変更の動向については注視しておく必要があります。</p>
+<hr />
+<h2>3. Amazon Echo Showシリーズの実情とリアルな評判（良い点・悪い点）</h2>
+<h3>Amazon Echo Show 8 (第3世代)：空間オーディオとスマートホームのキビキビ感</h3>
+<p>空間オーディオ対応のスピーカーを搭載したEcho Show 8 (第3世代)は、音楽再生や動画ストリーミング（Prime Videoなど）のエンタメ性能が高く評価されています。自動色彩調整機能や、前面カメラによるスマートホームハブ（Zigbee / Matter対応）としての機能も強化されています。</p>
+<ul>
+<li><strong>良い点（実際の口コミ）</strong>: 「セールの割引率が大きく、実質価格で考えるとコスパが非常に高い」「Prime Videoをキッチンや寝室で流すサブディスプレイとして重宝している」「スマートホームのコントロールパネルとしてキビキビ動く」といった高評価が目立ちます。</li>
+<li><strong>悪い点（不満点）</strong>: 「ホーム画面にAmazonのおすすめや広告的な表示、不要なニュースフィードが差し込まれるのが鬱陶しい（設定でオフにしても戻ることがある）」「音声アシスタントのAlexaが、Googleに比べて言い回しの認識でとんちんかんな返事をすることがある」といった不満の声が上がっています。</li>
+</ul>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Amazon Echo Show 8（第3世代）</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">空間オーディオ対応でPrime Videoも快適。キビキビ動くスマートホームのコントロールパネル。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 定価約22,980円（大型セール時の割引やポイント還元を要確認）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: エンタメもスマートホーム操作もバランス良くコスパ重視で求めたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEcho%2520Show%25208%2520%25E7%25AC%25AC3%25E4%25B8%2596%25E4%25BB%25A3%2520%25E3%2583%2581%25E3%2583%25A3%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%2520%25E3%2582%25B0%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A3%25E3%2583%25BC%25E3%2583%259B%25E3%2583%25AF%25E3%2582%25A4%25E3%2583%2588%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DEcho%2520Show%25208%2520%25E7%25AC%25AC3%25E4%25B8%2596%25E4%25BB%25A3%2520%25E3%2583%2581%25E3%2583%25A3%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%2520%25E3%2582%25B0%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A3%25E3%2583%25BC%25E3%2583%259B%25E3%2583%25AF%25E3%2582%25A4%25E3%2583%2588" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>Amazon Echo Show 5 (第3世代)：ベッドサイド・玄関向けのコンパクト仕様</h3>
+<p>5.5インチのコンパクトなボディを持つEcho Show 5 (第3世代)は、ベッドサイドや狭いデスク、玄関の置き型モニターとして導入しやすいモデルです。スピーカー性能が前世代から向上している一方、画面が小さいため長時間の動画視聴や詳細な文字情報の閲覧には不向きであり、「時計＋音声操作のアシスタント端末」としての割り切りが必要です。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Amazon Echo Show 5（第3世代）</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">コンパクトなボディで置き場所を選ばない。朝のアラームや簡易的な時計・ニュース確認に最適。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 定価約12,980円（タイムセール等で大幅値引きあり）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: デスク周りやベッドサイドに邪魔にならないサブ端末が欲しい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEcho%2520Show%25205%2520%25E7%25AC%25AC3%25E4%25B8%2596%25E4%25BB%25A3%2520%25E3%2583%2581%25E3%2583%25A3%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%2520%25E3%2583%2581%25E3%2583%25A3%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%25B0%25E3%2583%25AC%25E3%2583%25BC%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DEcho%2520Show%25205%2520%25E7%25AC%25AC3%25E4%25B8%2596%25E4%25BB%25A3%2520%25E3%2583%2581%25E3%2583%25A3%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%2520%25E3%2583%2581%25E3%2583%25A3%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%25B0%25E3%2583%25AC%25E3%2583%25BC" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 180px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>4. 我が家のスマートホーム運用から見えるエコシステムの得手不全</h2>
+<p>自宅のスマートホーム運用において、音声アシスタントやスマートディスプレイの使い勝手には明確な得手不全があります。例えば、我が家のように多数のスマート家電を導入している環境では、Google Home系は部屋グループの認識が非常に賢く、「エアコンつけて」と言えばその部屋のエアコンだけを的確に起動してくれます。</p>
+<p>一方のAlexa（Echo系）は、スマートホームスキルとの連携においてシーリングライトの「常夜灯」にするなど細かい操作指示まで音声で通る強みがありますが、グループ単位の聞き取りでは少し融通が利かない場面もあります。スマートディスプレイをどう配置するかは、こうしたエコシステムの特性とオーナーが何を優先するかで変わります。</p>
+<hr />
+<h2>5. 定価で買うな！楽天・Yahoo!のポイント還元とセールで狙う「実質価格」の定石</h2>
+<p>スマートディスプレイは定価で購入すると割高感があるため、各ECモールのキャンペーンやポイント還元を組み合わせて「実質価格」を下げて入手するのが定石です。</p>
+<ul>
+<li><strong>Amazon（タイムセール祭り・プライムデー・ブラックフライデーなど）</strong>
+  Echo Showシリーズの割引率が最も高くなる場所です。定価の30%〜50%OFFで販売されることが多いため、基本的には大型セールのタイミングを狙って直販で購入するのが最も手間が少ない方法です。</li>
+<li><strong>楽天市場（お買い物マラソン・スーパーSALE・5と0の付く日）</strong>
+  家電量販店（コジマ、ビックカメラ、ヤマダデンキなど）が出店している公式ストアを活用します。お買い物マラソンの店舗数稼ぎや、SPU（スーパーポイントアッププログラム）、5と0の付く日のポイント4倍などを組み合わせることで、実質的な割引率をAmazonのセールと同等、あるいはそれ以上に引き下げることが可能です。</li>
+<li><strong>Yahoo!ショッピング（超PayPay祭・LYPプレミアム会員特典・5の付く日）</strong>
+  ソフトバンクユーザーやLYPプレミアム会員であれば、PayPayポイントの還元率が大幅に跳ね上がります。こちらも家電量販店系ショップが出品しているため、ポイント還元を含めた「実質価格」で比較すると、Amazonや楽天よりも安く購入できるケースが多々あります。</li>
+</ul>
+<hr />
+<h2>6. 購入前のチェックと現実解のまとめ</h2>
+<p>スマートディスプレイは、生活をドラマチックに変えるようなアイテムではありません。けれど、ベッドに入って音声でリビングの消し忘れた照明を落としたり、料理中にレシピや動画をパッと表示できたり、帰宅時に家族の写真が静かに流れている風景があるだけで、日常の小さなストレスや手間が着実に減っていきます。</p>
+<p>2027年のアプリ移行やエコシステムの動向など、気にするべきポイントが全くないわけではありません。しかし、だからといって様子見を続けるのも、今の便利な暮らしを先送りするだけになってしまいます。</p>
+<p>定価で安易に飛びつく必要はありません。Amazonの大型セールや、楽天市場・Yahoo!ショッピングのポイント還元をうまく利用しながら、ご自身の部屋の環境やエコシステムに合う1台を「実質価格」で賢く手に入れてみてください。</p>
+<hr />
+<h3>スマートディスプレイ購入前のよくある疑問（FAQ）</h3>
+<h4>Q1. Google Nestアプリが2027年に終了すると聞きましたが、今Nest Hubを買ってもすぐ使えなくなりますか？</h4>
+<p><strong>A. 端末や機能が即座に使えなくなるわけではありません。</strong>
+Googleはスマートホーム管理の基盤移行を進めており、従来の「Nestアプリ」や一部レガシーなバックエンド機能が終了・刷新されるスケジュールがアナウンスされています。しかし、Nest Hub本体のフォトフレーム機能、音声操作による家電連携、音楽再生などの基本機能は継続してサポートされる見込みです。とはいえ、今後のOSアップデートや新機能の追加においては制限が出る可能性もあるため、「現行の機能がそのまま長く動けば十分」という割り切りを持って選ぶのが現実的です。</p>
+<h4>Q2. Amazon Echo Showのホーム画面に表示される広告やおすすめニュースを消すことはできますか？</h4>
+<p><strong>A. 完全に非表示にすることは仕様上難しく、完全に消すのは不可能です。</strong>
+Echo Showシリーズの大きな不満点として挙げられるのが、ホーム画面に定期的に差し込まれるAmazonのおすすめ商品、プライムビデオの告知、不要なニュースフィードなどの表示です。設定から不要な項目をオフにすることで表示頻度を減らすことはできますが、アップデートや仕様変更で勝手に復活することもあるため、「完全なデジタル時計として使いたい人」や「広告がストレスになる人」にとっては注意が必要なポイントです。</p>
+<h4>Q3. キッチンでレシピを見たり動画を流したりするのに、画面サイズはどれがおすすめですか？</h4>
+<p><strong>A. 用途と設置スペースによって異なりますが、料理中なら最低でも8インチ以上が推奨です。</strong>
+7インチの「Google Nest Hub (第2世代)」や5.5インチの「Echo Show 5」は、文字情報やレシピを少し離れた場所から見るには画面が小さく、文字が潰れがちです。キッチンカウンターや作業台の片隅に置いて、レシピ動画やPrime Video、YouTubeをストレスなく視聴したいのであれば、画面が見やすくステレオスピーカーの音質も良い「Amazon Echo Show 8 (第3世代)」や「Google Nest Hub Max」を選ぶ方が実用的です。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）やYahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_switchbot-motion-sensor-pro-vs-standard.jpg" alt="SwitchBot人感センサーProは買い？通常版との違いと「トイレ・書斎で消える」を解決する設置の落とし穴"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>SwitchBot人感センサーProは買い？通常版との違いと「トイレ・書斎で消える」を解決する設置の落とし穴</h3><p>書斎やトイレでの「勝手に消灯」に悩んでいませんか？ミリ波レーダー搭載の「Pro」と通常版の違いを徹底比較。ストレスを解消する適材適所の選び方と、賢い購入タイミングを解説します。</p><a class="read" href="2026-11-30_switchbot-motion-sensor-pro-vs-standard.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_alexa-vs-google-home-switchbot-hub.jpg" alt="AlexaとGoogle Homeはどっちが買い？SwitchBot連携と実売価格・経済圏で選ぶ最適解"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>AlexaとGoogle Homeはどっちが買い？SwitchBot連携と実売価格・経済圏で選ぶ最適解</h3><p>スマートホーム導入で迷いがちなAlexa、Google Home、SwitchBotの選び方を徹底比較。ネット不通への備えや物理UI、各経済圏のポイント還元まで網羅し、あなたの家に最適な正解を分かりやすく解説します。</p><a class="read" href="2026-11-30_alexa-vs-google-home-switchbot-hub.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_google-nest-hub-vs-echo-show-smart-display-guide.jpg" alt="Google Nest HubとEcho Showはどれが正解？生活が変わるスマートディスプレイ選び"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>Google Nest HubとEcho Showはどれが正解？生活が変わるスマートディスプレイ選び</h3><p>玄関やリビングに置くべきスマートディスプレイ・ハブはどれか。Google、Amazon、SwitchBotの主要4製品を比較し、生活動線の変化やリアルなデメリットを正直に解説します。</p><a class="read" href="2026-11-30_google-nest-hub-vs-echo-show-smart-display-guide.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、SwitchBot・Google Nest・Alexa等のスマートホーム実運用レビューを毎日アップデート。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
