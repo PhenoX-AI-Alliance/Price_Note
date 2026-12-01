@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="トイレや書斎で突然照明が消えるストレスを根本解決する「SwitchBot 人感センサーPro」。ミリ波レーダーによる静止中・呼吸検知の実力と、通常版との明確な使い分けを徹底解説します。">
+<link rel="icon" href="data:,">
+<title>SwitchBot人感センサーProの実機レビュー：消えないミリ波でトイレのストレスから解放されるか｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>スマートホーム</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">スマートホーム</span>
+    <h1>SwitchBot人感センサーProの実機レビュー：消えないミリ波でトイレのストレスから解放されるか</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-01</b></span>
+      <span>カテゴリ: <b>スマートホーム</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#SwitchBot</span><span class="tag-chip">#スマートホーム</span><span class="tag-chip">#人感センサーPro</span><span class="tag-chip">#IoT家電</span><span class="tag-chip">#QOL向上</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-01_switchbot-human-sensor-pro-review.jpg" alt="SwitchBot人感センサーProの実機レビュー：消えないミリ波でトイレのストレスから解放されるか"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>トイレでスマホに夢中になっている最中、突然「パッと」照明が消えて真っ暗になる。あるいは、寝室で本を読んでいる最中に少し動かなかっただけで、天井の明かりが容赦なく落とされる――。スマートホーム化を進める中で、この「赤外線センサー（PIR）の限界」に直面した人は少なくないはずだ。動かないと不在とみなされるジレンマを解消するため、SwitchBotが投入したのが「人感センサーPro」である。ミリ波レーダーの搭載により、静止中の人体や呼吸まで捉えるという本機は、本当に家中のすべての場所に導入すべきなのでしょうか。</p>
+<h2>結論 — 先に言います</h2>
+<ul>
+<li><strong>トイレ・書斎・寝室</strong>など、部屋に「留まって静止する場所」には、迷わず「SwitchBot 人感センサーPro（参考価格：4,980円）」を選ぶのが正解。一度導入すると、従来の赤外線センサーには戻れなくなるレベルの快適さがある。</li>
+<li><strong>廊下・玄関・階段</strong>など、人が「通過するだけ」の場所にはオーバースペック。従来の人感センサー（通常版）で十分コストパフォーマンスを発揮する。</li>
+<li><strong>全員が全部買う必要はありません。</strong> 自宅の「一番のイライラポイント」がどこにあるかで、導入の有無をピンポイントで判断するのが最も賢い選択だ。</li>
+</ul>
+<hr />
+<h2>1. 導入すると毎日の生活（QOL）がどう変わるのか：リアルな利用シーン3選</h2>
+<p>スマートホームをどれほど自動化しても、センサーが原因で生活リズムが狂う瞬間というのは意外とストレスになるものだ。「トイレで本やスマホに没頭していたら、突然照明がプツリと消えて真っ暗になる」「書斎で考え事やデスクワークに集中している最中、体動が少ないと判定されて明かりが落ちる」という現象は、赤外線（PIR）センサーを採用した従来型スマートホームの宿命だった。</p>
+<p>この「動かないと消灯する」というジレンマを解消するProの導入で、日々のルーティンは次のように変わる。</p>
+<h3>① トイレでの長居・スマホ時間が「完全ノーメンテ」になる</h3>
+<p>便座に座ってニュースやSNSをチェックしている時、従来型センサーだと数分で照明が落ちていた。Proのミリ波レーダーはわずかな呼吸の動きすら捉えるため、どれほどじっとしていても明かりが消えない。スイッチを探す手間や、センサーに向けて腕を振る無駄な動作がゼロになり、空間が完全に自分に寄り添ってくれる感覚を得られる。</p>
+<h3>② 書斎やデスクワーク中の「不意の暗闇」が消える</h3>
+<p>パソコンの画面を見つめながら考え事をしている時など、デスク周辺で上半身をほとんど動かさない時間は意外と多いものだ。Proを導入すれば、タイピングを止めて熟考している最中でも照明や空調が維持されるため、思考のフローが途切れない。</p>
+<h3>③ 寝室での読書タイムが快適に</h3>
+<p>ベッドや布団に入って本を読んでいる最中、微動だにせず集中していると電気が落ちてしまうストレスがあった。寝室の滞在エリアにProを置いておくことで、リラックスした状態を保ったままシームレスに明かりのコントロールが維持される。我が家の長期運用の現場でも、結局のところ自動化の成否を握るのは、こうしたセンサーの適材適所による安定稼働だ。</p>
+<hr />
+<h2>2. 通常版とProの明確な違い：スペックと向き不向きの比較</h2>
+<p>スマートホームのセンサー選びで最も重要なのは、「何を検知できるか」の解像度である。</p>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">SwitchBot 人感センサー（通常版）</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">SwitchBot 人感センサーPro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>検知方式</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">赤外線（PIR）＋照度センサー</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">赤外線（PIR）＋照度センサー ＋ <strong>ミリ波レーダー</strong></td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>静止検知</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">不可（一定時間動かないと消灯）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>可能</strong>（呼吸や微小な動きを検知）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>設置場所の向き不向き</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">通路、玄関、階段など「動きがある場所」向き</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">トイレ、デスク周り、寝室など「留まる・座る場所」向き</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>価格帯</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">2,000円〜2,500円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">4,980円（税込）</td>
+</tr>
+</tbody>
+</table></div>
+<p>従来型は温度変化を伴う「大きな動き」がなければ反応しないため、椅子に座って作業をしていたり、トイレでじっとしていたりすると「不在」と判定されてしまう。これが「トイレでの謎のダンス（明かりを再点灯させるために手を振る動作）」を生む原因だった。</p>
+<p>一方のProが搭載するミリ波レーダーは、電波の反射を利用して<strong>呼吸などのごくわずかな生体運動</strong>まで捉える。これにより、「じっとしていても明かりが消えない」環境が物理的に実現する。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot 人感センサーPro</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">ミリ波レーダー搭載で静止中も呼吸まで検知し、トイレや書斎での消灯ストレスを根本から解消するスマートセンサー。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約4,980円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: トイレやデスクワーク中、読書中に照明が勝手に消えて困っている人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E4%25BA%25BA%25E6%2584%259F%25E3%2582%25BB%25E3%2583%25B3%25E3%2582%25B5%25E3%2583%25BCPro%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=SwitchBot%20%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E4%25BA%25BA%25E6%2584%259F%25E3%2582%25BB%25E3%2583%25B3%25E3%2582%25B5%25E3%2583%25BCPro" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>3. 逆に「買わない方がいい人」「待つべき人」とありがちな落とし穴</h2>
+<p>どれほど性能が向上しても、すべての人にProが必要なわけではない。むしろ「全員が全部の部屋に導入すべき」と考えて予算をかけると、次のような後悔や落とし穴がある。</p>
+<h3>① 廊下や玄関、階段には「オーバースペック」で不要</h3>
+<p>人が通り過ぎるだけの場所には、約5,000円のProではなく、従来型（通常版）人感センサーで十分すぎます。通過エリアにまでProを配置するとコストが無駄にかさむため、「留まる場所」と「通過する場所」のメリハリをつけましょう。</p>
+<h3>② 「ゴースト検知」の調整に手間取るリスク</h3>
+<p>ミリ波レーダーは非常に高感度であるがゆえに、壁の材質、ガラス窓の反射、あるいはカーテンの揺れなどまで拾ってしまうことがある。「誰もいないのに、電波が反射して在室判定が続き、照明がつきっぱなしになる」というトラブルが起きるため、設置後はアプリ側で感度や検知エリアを数日かけて微調整する手間が必要です。</p>
+<h3>③ すべての部屋に一気に導入しようとする予算のジレンマ</h3>
+<p>家中の部屋をProで固めようとすると、センサー代だけでかなりの出費になります。「一番のイライラポイントはどこか」を冷静に見極め、まずは1台だけ導入して自宅の電波環境やクセを確かめるのが賢明だ。</p>
+<hr />
+<h2>4. よくある疑問（FAQ）：導入前に解消すべき5つの疑問</h2>
+<h3>Q1. ペット（犬や猫）を飼っている部屋でもミリ波レーダーは誤検知しませんか？</h3>
+<p>ペットの大きさや動きの頻度によって誤検知のリスクはゼロではありません。ミリ波レーダーは非常に感度が高いため、床面近くに設置すると小型犬や猫の動きでも「在室」と判定してしまうことがあります。ペットがいる部屋で使用する場合は、センサーの設置高さを高めにする、あるいはアプリ側で検知エリアや感度を低めに調整するセットアップが必要です。</p>
+<h3>Q2. トイレや書斎のドアを閉めきっていても電波は透過しますか？</h3>
+<p>木造のドアや一般的な内装壁であれば、ミリ波レーダーの電波は多少減衰するものの透過して検知することがあります。ただし、金属製のドアや厚いコンクリート壁、特殊な断熱材が入っている場所では電波が遮断されます。基本的には「センサーを設置している同一空間内での静止検知」を主目的として設計されているため、部屋の外から検知させるような使い方は推奨されません。</p>
+<h3>Q3. 通常版の赤外線センサーと混ぜて家中に配置する場合、アプリでの管理は複雑になりませんか？</h3>
+<p>SwitchBotアプリ上で一元管理できるため、複雑化する心配はありません。「SwitchBot ハブ2」などの母艦デバイスを介して、通常版とProを同じアプリ内でグループ分けやシーン設定に組み込めます。「廊下は通常版が反応したら点灯」「トイレはProが静止検知している間は消灯しない」といった異なる条件のオートメーションも、スマホ画面から直感的に構築可能です。</p>
+<h3>Q4. 電池持ちは通常版と比べてどのくらい違いますか？</h3>
+<p>ミリ波レーダーを常時稼働させる性質上、電池の消耗は通常版の赤外線センサーよりも早くなる傾向があります。設置環境や検知頻度、設定（ミリ波の感度やスキャン間隔）によって変動するため一概には言えませんが、頻繁に人が出入りする場所や常にミリ波をONにする設定では、通常版よりもバッテリー交換の頻度が高くなる点を想定しておきましょう。</p>
+<h3>Q5. Amazonではなく、楽天市場やYahoo!ショッピングで購入するメリットはどこにありますか？</h3>
+<p>最大のメリットは、各ECモールのポイント還元キャンペーンを狙うことで「実質価格」を大幅に下げられる点です。楽天市場のお買い物マラソンやスーパーSALE、Yahoo!ショッピングの「5のつく日」やLYPプレミアム会員特典等を組み合わせれば、15〜20%程度のポイント還元を受けられるケースが多く、スマート電球やハブとのまとめ買いにも適しています。</p>
+<hr />
+<h2>5. 楽天市場・Yahoo!ショッピングでの実質価格とお得な買い方</h2>
+<p>SwitchBot 人感センサーProの公式定価は4,980円（税込）だが、単品でそのまま購入するのはややもったいない買い方だ。楽天市場およびYahoo!ショッピングの経済圏を活用することで、実質的なコストを大きく抑えることができる。</p>
+<ul>
+<li><strong>楽天市場で買う場合（お買い物マラソン・スーパーSALEの活用）</strong><ul>
+<li><strong>狙い目</strong>: 複数ショップの買いまわり（ショップ数に応じたポイントアップ）や、毎月「0と5の付く日」のエントリー。</li>
+<li><strong>実質価格の目安</strong>: 定価4,980円に対し、SPU（楽天の各種サービス利用）や買いまわりを達成すれば、15%〜20%相当のポイント還元が狙え、実質4,000円前後までコストを下げられる。「SwitchBot ハブ2」やスマート電球など、他のスマートホーム製品と一緒に購入して買いまわり店舗数を稼ぐのが定石だ。</li>
+</ul>
+</li>
+<li><strong>Yahoo!ショッピングで買う場合（PayPayポイント還元の活用）</strong><ul>
+<li><strong>狙い目</strong>: 「5のつく日」キャンペーン、日曜日特典、LYPプレミアム会員の特典付与。</li>
+<li><strong>実質価格の目安</strong>: ソフトバンクユーザーやLYPプレミアム会員であれば、還元率が大きく跳ね上がる。こちらも実質4,000円前後、あるいはそれ以下の負担で購入できるタイミングが存在するため、普段利用している経済圏に合わせてストアを選ぶのが賢明だ。</li>
+</ul>
+</li>
+</ul>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot ハブ2</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">温湿度計・スマートリモコン機能に加え、Matter対応でSwitchBotセンサー類を統括するスマートホームの司令塔。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約8,000〜9,000円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: SwitchBotの各種センサーや家電をまとめてスマート化したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E3%2583%258F%25E3%2583%25962%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=SwitchBot%20%E3%83%8F%E3%83%962&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E3%2583%258F%25E3%2583%25962" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>購入前に必ず確認すべきチェックリスト</h2>
+<ol>
+<li><strong>設置予定の場所は本当に「滞在する場所」か？</strong>
+   * 廊下や玄関、階段などの通過エリアであれば、約5,000円のProではなく2,000円台の通常版で十分。「トイレ」「書斎のデスク」「寝室のベッド周辺」など、じっとしていて消灯に悩まされている場所かどうか再確認してください。</li>
+<li><strong>自宅に「ハブ」となるデバイスはあるか？</strong>
+   * SwitchBotのセンサー類をスマートホームのオートメーションに連動させるには、「SwitchBot ハブ2」などの司令塔が必要です。単体でセンサーを買うだけでは機能が制限されるため、ハブを持っていない場合はセット購入を検討しましょう。</li>
+<li><strong>設置後の「感度調整」を許容できるか？</strong>
+   * ミリ波レーダーは高感度ゆえに、環境によっては「ゴースト検知（誰もいないのに反応し続ける）」が起きる場合があります。設置後にスマホアプリから感度や検知範囲を微調整する手間が発生することを想定しておいてください。</li>
+<li><strong>公式ストアおよびキャンペーン情報の確認</strong>
+   * 楽天市場・Yahoo!ショッピングの各公式ストアにおいて、現在開催中のポイントアップキャンペーン（お買い物マラソンや5のつく日など）のエントリーを済ませているか、購入直前に必ずチェックしましょう。</li>
+</ol>
+<p>SwitchBot 人感センサーProは、すべての部屋にバラまくための決定版というわけではない。しかし、「トイレや書斎で明かりが消えるストレス」を日々感じてきた人にとっては、間違いなく投資対効果の高い選択肢だ。</p>
+<p>「通過する場所には通常版、留まる場所にはPro」という適材適所の布陣を組み、まずは一番不便を感じている場所に1台だけ導入してみるのがおすすめだ。楽天市場やYahoo!ショッピングのポイント還元やセール時期を上手に活用しながら、日々の小さなイライラを解消してみてほしい。自分の生活スタイルや予算に合うと感じたタイミングが、導入のベストなタイミングだ。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-12-01_switchbot-motion-sensor-pro-review.jpg" alt="SwitchBot人感センサーProは買いか？通常版との違いと「消えない」感動・落とし穴を徹底レビュー"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-12-01</span></div><h3>SwitchBot人感センサーProは買いか？通常版との違いと「消えない」感動・落とし穴を徹底レビュー</h3><p>「トイレや書斎で照明が勝手に消える」ストレスを解消するSwitchBot人感センサーPro。ミリ波レーダーによる静止検知の凄さと、購入前に知っておくべき誤検知・設置の落とし穴を、通常版との比較を交えて本音でレビューします。</p><a class="read" href="2026-12-01_switchbot-motion-sensor-pro-review.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-01_switchbot-lock-ultra-face-recognition-review.jpg" alt="SwitchBot ロックUltraの顔認証は鍵代わりになる？賃貸設置のリスクと後悔しない選び方"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-12-01</span></div><h3>SwitchBot ロックUltraの顔認証は鍵代わりになる？賃貸設置のリスクと後悔しない選び方</h3><p>「両手が塞がって鍵が出せない！」そんなストレスを解消するSwitchBot ロックUltra。顔認証パッドの利便性から、賃貸での設置リスク、失敗しない機種選びまで、本音で徹底レビューします。</p><a class="read" href="2026-12-01_switchbot-lock-ultra-face-recognition-review.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-11-30_switchbot-circulator-ceiling-light-review.jpg" alt="SwitchBot製品は買って正解？サーキュレーターから加湿器まで本音レビュー"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-11-30</span></div><h3>SwitchBot製品は買って正解？サーキュレーターから加湿器まで本音レビュー</h3><p>SwitchBotの定番スマート家電4製品を徹底検証。コードレスサーキュレーターやシーリングライトのメリット・デメリット、メンテナンスの注意点、楽天・Yahoo!の賢い買い時を実用主義の視点から解説します。</p><a class="read" href="2026-11-30_switchbot-circulator-ceiling-light-review.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、SwitchBot・Google Nest・Alexa等のスマートホーム実運用レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
