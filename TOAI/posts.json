@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-24h-ai-server-cost-and-heat",
+    "filename": "2026-12-01_mini-pc-24h-ai-server-cost-and-heat.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-01_mini-pc-24h-ai-server-cost-and-heat.html",
+    "title": "ミニPCを24時間AIサーバーにする電気代と発熱の罠。Mac miniとRyzen機の実用損益分岐点",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "自宅にローカルLLM用AIサーバーを24時間常駐させるミニPCの運用コストを徹底検証。M6 Mac miniとRyzen機の実質電気代、メモリの罠、損益分岐点を包み隠さず解説します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "Ryzen",
+      "AIサーバー"
+    ],
+    "image_rel": "assets/2026-12-01_mini-pc-24h-ai-server-cost-and-heat.jpg",
+    "published_date": "2026-12-01",
+    "published_at": "2026-12-01 19:36:23",
+    "products_count": 3
+  },
+  {
     "slug": "core-ultra-358h-vs-ryzen-ai-mini-pc-local-llm",
     "filename": "2026-12-01_core-ultra-358h-vs-ryzen-ai-mini-pc-local-llm.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-01_core-ultra-358h-vs-ryzen-ai-mini-pc-local-llm.html",
