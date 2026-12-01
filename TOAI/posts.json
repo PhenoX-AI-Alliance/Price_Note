@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-minipc-bestbuy-guide",
+    "filename": "2026-12-02_local-llm-minipc-bestbuy-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-02_local-llm-minipc-bestbuy-guide.html",
+    "title": "ローカルLLM用ミニPCの現実解：Ryzen AIとMac mini失敗しない選び方",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "ローカルLLMを自宅で快適に動かすためのミニPC・Mac miniの選び方を徹底解説。メモリの壁、ベアボーンの落とし穴、予算別のベストバイを誠実に検証します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "Ryzen AI",
+      "Ollama"
+    ],
+    "image_rel": "assets/2026-12-02_local-llm-minipc-bestbuy-guide.jpg",
+    "published_date": "2026-12-02",
+    "published_at": "2026-12-02 04:41:06",
+    "products_count": 3
+  },
+  {
     "slug": "tapo-smart-camera-review-cost-performance",
     "filename": "2026-12-02_tapo-smart-camera-review-cost-performance.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-02_tapo-smart-camera-review-cost-performance.html",
