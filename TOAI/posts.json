@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-comparison-ryzen-vs-mac-mini",
+    "filename": "2026-12-01_local-llm-mini-pc-comparison-ryzen-vs-mac-mini.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-01_local-llm-mini-pc-comparison-ryzen-vs-mac-mini.html",
+    "title": "ローカルLLM用ミニPC比較：Ryzen AI搭載機 vs Mac mini、後悔しない選び方",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "OllamaでGemmaやLlamaを動かしたい。でも、どのPCが最適？コスパのGMKtec、静音のMac mini、プロ用のMinisforum。スペック表と実用速度の観点から、失敗しないための「買い」の境界線を本音でレビューします。",
+    "tags": [
+      "MiniPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Mac mini",
+      "Ollama"
+    ],
+    "image_rel": "assets/2026-12-01_local-llm-mini-pc-comparison-ryzen-vs-mac-mini.jpg",
+    "published_date": "2026-12-01",
+    "published_at": "2026-12-01 11:50:16",
+    "products_count": 3
+  },
+  {
     "slug": "switchbot-human-sensor-pro-review",
     "filename": "2026-12-01_switchbot-human-sensor-pro-review.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-01_switchbot-human-sensor-pro-review.html",
