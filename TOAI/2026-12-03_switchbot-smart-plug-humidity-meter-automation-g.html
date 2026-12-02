@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="SwitchBotスマートプラグや温湿度計を使った失敗しない自動化レシピと予算別ベストバイを解説。電気代の見える化や古い家電の後付け操作で、無理なく快適なスマートホーム生活を始める方法を紹介します。">
+<link rel="icon" href="data:,">
+<title>SwitchBot・温湿度計で失敗しない自動化と節電レシピ【予算別】｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>スマートホーム</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">スマートホーム</span>
+    <h1>SwitchBot・温湿度計で失敗しない自動化と節電レシピ【予算別】</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-03</b></span>
+      <span>カテゴリ: <b>スマートホーム</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#SwitchBot</span><span class="tag-chip">#スマートホーム</span><span class="tag-chip">#スマートプラグ</span><span class="tag-chip">#温湿度計</span><span class="tag-chip">#節電</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-03_switchbot-smart-plug-humidity-meter-automation-g.jpg" alt="SwitchBot・温湿度計で失敗しない自動化と節電レシピ【予算別】"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>「なんとなく家電のつけっぱなしが気になるけれど、スマートホーム化は設定が難しそう……」そんなモヤモヤを抱えていませんか？</p>
+<p>SwitchBotのスマートプラグ（電力計測対応）や温湿度計は、古い家電を後付けで自動化し、日々の電気代の無駄を可視化するのに非常に便利なアイテムです。しかし、やみくもに機器を買い集めても、生活スタイルに合わなければただのガジェットの肥やしになってしまいます。今回は、失敗しがちな設定の罠や、他社製品（TP-Link Tapoなど）との違いを整理し、あなたの予算と目的に本当に合うベストバイの構成を解説します。</p>
+<blockquote>
+<p><strong>【結論 — 先に言います】</strong>
+- <strong>今すぐ全部は要らない</strong>: 自宅のWi-Fi環境や「通電するだけで動く古い家電があるか」を事前に確認しないと、プラグが無駄になります。まずは入門コースから試すのが正解です。
+- <strong>ルーターの電源管理は厳禁</strong>: スマホから遠隔再起動しようとWi-Fiルーターをプラグに繋ぐと自爆（オフにした瞬間二度と戻せない）します。
+- <strong>買い時はセールとポイント還元</strong>: 定価で買うと損をします。Amazonのセールや楽天市場のお買い物マラソン（SPU・ポイント還元）を利用した「実質価格」で判断しましょう。</p>
+</blockquote>
+<hr />
+<h2>予算別・用途別ベストバイ構成</h2>
+<p>まずは予算と目的に応じた構成案です。価格は記事作成・調査時点におけるセールやポイント還元を考慮した「実質価格」の目安となります。</p>
+<h3>【入門：3,000円コース】まずは自動化を試す</h3>
+<ul>
+<li><strong>構成</strong>: SwitchBot スマートプラグ プラグミニ × 1 ＋ 温湿度計（スタンダード） × 1</li>
+<li><strong>狙い</strong>: ハブを介さず、スマホとBluetooth通信できる範囲で自動化を体感する。</li>
+<li><strong>ポイント</strong>: 「室温が上がったらサーキュレーターをON」といった室内完結のルーティンを構築できます。まずは特定の家電をタイマー制御するだけで、消し忘れ防止という小さな節電から始められます。</li>
+</ul>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot スマートプラグ プラグミニ</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">電力計測とスケジュール機能で古い家電の電気代を見える化。スマホから手軽に節電対策を始められます。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 1,500円〜1,980円前後（セール時変動あり）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 家電の消し忘れや電気代が気になる人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E3%2582%25B9%25E3%2583%259E%25E3%2583%25BC%25E3%2583%2588%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B0%2520%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B0%25E3%2583%259F%25E3%2583%258B%2520%25E9%259B%25BB%25E5%258A%259B%25E8%25A8%2588%25E6%25B8%25AC%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://af.moshimo.com/af/c/click?a_id=5930733&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DSwitchBot%2520%25E3%2582%25B9%25E3%2583%259E%25E3%2583%25BC%25E3%2583%2588%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B0%2520%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B0%25E3%2583%259F%25E3%2583%258B%2520%25E9%259B%25BB%25E5%258A%259B%25E8%25A8%2588%25E6%25B8%25AC" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E3%2582%25B9%25E3%2583%259E%25E3%2583%25BC%25E3%2583%2588%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B0%2520%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B0%25E3%2583%259F%25E3%2583%258B%2520%25E9%259B%25BB%25E5%258A%259B%25E8%25A8%2588%25E6%25B8%25AC" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>【バランス：10,000円コース】外出先からも管理する</h3>
+<ul>
+<li><strong>構成</strong>: SwitchBot ハブミニ（Matter対応） ＋ プラグミニ × 2 ＋ 温湿度計Pro</li>
+<li><strong>狙い</strong>: 家全体の家電をクラウド経由で一元管理する。</li>
+<li><strong>ポイント</strong>: 現在のスマートホーム運用の標準的な構成です。ハブがあれば外出先からの操作が可能になり、温湿度計Proの大きな画面で家族全員が部屋の状況を把握できます。</li>
+</ul>
+<h3>【妥協なし：25,000円〜コース】AI連携と全館空調管理</h3>
+<ul>
+<li><strong>構成</strong>: SwitchBot ハブ4 ＋ 温湿度計Pro（複数台） ＋ プラグミニ（複数台） ＋ 防水温湿度計</li>
+<li><strong>狙い</strong>: 最新のハブ4によるAI音声制御と、屋外環境まで含めた高度な自動化。</li>
+<li><strong>ポイント</strong>: 「少し暑い」といった曖昧な指示での空調制御や、ヒートショック対策などQOLを徹底的に高めたい場合に適しています。</li>
+</ul>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot 温湿度計 Pro</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">大画面で視認性が高く、複数箇所の温湿度を同時に表示。エアコン自動化のトリガーに最適です。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 3,480円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 部屋ごとの温度管理を徹底したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E6%25B8%25A9%25E6%25B9%25BF%25E5%25BA%25A6%25E8%25A8%2588%2520Pro%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://af.moshimo.com/af/c/click?a_id=5930733&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DSwitchBot%2520%25E6%25B8%25A9%25E6%25B9%25BF%25E5%25BA%25A6%25E8%25A8%2588%2520Pro" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E6%25B8%25A9%25E6%25B9%25BF%25E5%25BA%25A6%25E8%25A8%2588%2520Pro" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>スマートプラグと温湿度計を導入すると、生活（QOL）はこう変わる</h2>
+<h3>朝の「布団から出る億劫さ」が和らぐ</h3>
+<p>寒い冬の朝、リビングのエアコンやセラミックヒーターにSwitchBotスマートプラグを接続します。起床時間の15分前に自動で通電するようにタイマーを設定するか、起きた瞬間にスマホからオンにします。
+布団から出てリビングに行った瞬間にはすでに部屋が暖まっており、「エアコンが効くまでブルブル震える」という朝のストレスがなくなります。電気毛布の消し忘れ防止にも直結します。</p>
+<h3>古い家電の「電気代のムダ」が見える化される</h3>
+<p>プラグミニの電力計測機能を使い、サーキュレーターや除湿機、古い家電の消費電力をスマホで常時チェックします。「この除湿機、つけっぱなしにすると結構電気代がかかるな」とグラフで視覚的に把握できます。
+なんとなくつけっぱなしにしていた家電に対する意識変わり、電気代の無駄打ちを自然と減らせるようになります。また、家電が稼働し終わったら（消費電力が下がったら）スマホに通知を飛ばす設定も可能で、洗濯乾燥機などの見に行く手間が省けます。</p>
+<h3>室温に応じた「全自動の空気循環」で快適性をキープ</h3>
+<p>温湿度計（スタンダードまたはPro）とスマートプラグを連携させ、「室温が28度を超えたらサーキュレーターをON、25度を下回ったらOFF」というルールを構築します。
+暑い・寒いの体感に合わせて自分でスイッチをパチパチ押す必要がゼロになります。ペットを飼っている家庭や、寝室の温度管理において「気づいたら暑くなりすぎていた」という事態を防ぎます。</p>
+<hr />
+<h2>主要製品のスペック・実売価格比較（SwitchBot vs Tapo）</h2>
+<p>スマートホーム化による節電や家電の自動化を検討する際、「どの製品をどの組み合わせで買えばいいのか」迷いやすいポイントです。ここでは、人気の「SwitchBotスマートプラグ プラグミニ」「SwitchBot 温湿度計」に加え、ライバルとなる「TP-Link Tapo P110M」を並べ、価格帯や機能の違いを整理しました。</p>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較軸</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">SwitchBot スマートプラグ プラグミニ</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">TP-Link Tapo P110M</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">SwitchBot 温湿度計（スタンダード / Pro / 防水）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>参考価格帯</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">定価1,980円前後<br>（セール時：1,500〜1,780円前後）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">1,400〜1,600円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">スタンダード/防水：約1,980円<br>Pro：約3,480円</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>通信・エコシステム</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Bluetooth / Wi-Fi (2.4GHz)<br>SwitchBotエコシステム</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Wi-Fi (2.4GHz) / Matter対応<br>Apple HomeKit / Google等</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Bluetooth（遠隔確認にはハブが必要）<br>防水モデルは屋外対応</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>電力計測</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">あり（リアルタイム計測・履歴対応）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">あり（詳細な消費電力グラフ）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">- （温湿度・気圧の計測）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>強み</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">スマホから直接設定可能。同メーカーの温湿度計やハブとの連携がスムーズ。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Matter規格対応で他社プラットフォームへの統合が安定。価格が安め。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Proは視認性が高く2箇所同時表示可。防水モデルは外気温チェックに便利。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>弱み・注意点</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">横幅により隣のコンセントと干渉する場合あり。Wi-Fiルーターの電源を繋ぐと遠隔操作不能になる罠も。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">SwitchBot等の他社センサーをトリガーにする場合、Matter環境の設定が必要。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">単体では外出先からスマホで数値を見られない（ハブが別途必要）。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>向いている人</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">SwitchBotアプリで家電の自動化や電気代の可視化を手軽に始めたい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Apple HomeやGoogle Home中心で、安価にスマートプラグを導入したい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">部屋ごとの温湿度を管理し、エアコン等の自動ON/OFFのトリガーにしたい人</td>
+</tr>
+</tbody>
+</table></div>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">TP-Link Tapo P110M</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">Matter規格対応でApple HomeやGoogle Homeにもスムーズに統合できるコスパ重視のスマートプラグ。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 1,400円〜1,600円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 他社プラットフォームで安くプラグを導入したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FTP-Link%2520Tapo%2520P110M%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://af.moshimo.com/af/c/click?a_id=5930733&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTP-Link%2520Tapo%2520P110M" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DTP-Link%2520Tapo%2520P110M" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>知っておくべき「落とし穴」と絶対にやってはいけない失敗</h2>
+<p>スマートホーム運用歴の長いユーザーほど、以下の「罠」を避けるための対策を講じています。</p>
+<h3>【致命傷】ルーターの電源をスマートプラグに繋ぐと自爆する罠</h3>
+<p>「外出先からルーターを強制再起動できるようにしよう」と、Wi-Fiルーターの電源プラグをスマートプラグに差してオフにする人がいますが、これは<strong>絶対にやってはいけない失敗</strong>です。オフにした瞬間に自宅のWi-Fiが切れ、二度とオンラインに戻せなくなるため、物理的にコンセントを抜き差しするはめになります。</p>
+<h3>クラウド障害と「通電するだけの家電」という物理的制限</h3>
+<p>SwitchBot等のシステムはクラウドサーバーを介して動作するため、万が一サーバー障害が起きた際、一時的にスケジュール通りに動かなくなることがあります。ペットのヒーターなど「絶対に止まってはいけない・誤作動してはいけない重要機器」には、スマートプラグを使わないのが安全な運用です。
+また、電子ボタン式の炊飯器やコーヒーメーカー、リモコン操作が必須の最新エアコンなどは、スマートプラグで電源のオン・オフを切り替えても動きません。物理的に「カチッ」とスイッチが入ったまま固定できる古い扇風機やライト、電気毛布などがなければ、プラグの使い道がありません。</p>
+<h3>Wi-Fi 2.4GHz帯の壁と、セール・ポイント還元を見極める買い時</h3>
+<p>これらスマート家電の多くは2.4GHz帯専用です。最新のWi-Fi 6/7ルーターで5GHz帯メインで運用している環境だと、初期設定時にスマホとルーターの接続周波数でつまづくケースが多々あります。
+また、SwitchBot製品は定価とセール価格の差が非常に大きいのが特徴です。Amazonブラックフライデーや楽天の「お買い物マラソン」期間外に定価で買うのは損です。特に楽天ユーザーは、ポイント還元率が高いタイミングを狙うことで、実質価格をAmazonのセール価格以下に抑えられる逆転現象がよく起きます。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">SwitchBot ハブミニ (Matter対応)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">外出先からの家電操作や温湿度計のデータ確認に必須。赤外線リモコンもこれ1台に集約できます。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 4,000円〜5,000円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 外出先から家電や室温をコントロールしたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSwitchBot%2520%25E3%2583%258F%25E3%2583%2596%25E3%2583%259F%25E3%2583%258B%2520Matter%25E5%25AF%25BE%25E5%25BF%259C%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://af.moshimo.com/af/c/click?a_id=5930733&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DSwitchBot%2520%25E3%2583%258F%25E3%2583%2596%25E3%2583%259F%25E3%2583%258B%2520Matter%25E5%25AF%25BE%25E5%25BF%259C" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSwitchBot%2520%25E3%2583%258F%25E3%2583%2596%25E3%2583%259F%25E3%2583%258B%2520Matter%25E5%25AF%25BE%25E5%25BF%259C" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>よくある疑問（FAQ）</h2>
+<h3>Q1. ハブなしでスマートプラグや温湿度計単体でも使えますか？</h3>
+<p><strong>A. 一部機能は使えますが、外出先からの操作や遠隔確認にはハブ（またはWi-Fi接続機能）が必須です。</strong>
+* <strong>SwitchBot スマートプラグ プラグミニ</strong>：BluetoothとWi-Fiの両方を内蔵しているため、スマホとプラグが直接通信できる範囲（室内）であれば、ハブなしでもタイマー設定やON/OFF操作が可能です。ただし、外出先から操作するにはSwitchBotハブが必要になります。
+* <strong>SwitchBot 温湿度計（スタンダード・Pro等）</strong>：Bluetooth通信のみを搭載しているため、室内の数値をスマホで確認するにはBluetoothの電波が届く距離にいる必要があります。外出先から温度を確認したり、エアコン自動化のトリガーとして安定稼働させたりするには、同じくハブが必須となります。</p>
+<h3>Q2. 電力計測はどのくらい正確ですか？電気代の計算に使えますか？</h3>
+<p><strong>A. 電気代の「大まかな目安」としては非常に優秀ですが、電力会社の検定電力量計のような厳密な精度はありません。</strong>
+プラグの電力計測機能は、接続している家電のおおよその消費電力や電気代を視覚化する目的で作られています。数ワット未満の微小な待機電力などは正確に計測されないケースや誤差が出ることがあるため、「どの家電が電気を多く消費しているか」を把握するための目安として活用するのが正しいアプローチです。</p>
+<h3>Q3. クラウドサーバー障害が起きたとき、設定したスケジュールはどうなりますか？</h3>
+<p><strong>A. SwitchBot等のクラウド依存型製品では、サーバー障害時にタイマーや自動化が一時的に実行されなくなるリスクがあります。</strong>
+インターネット回線やメーカーのクラウドサーバーにトラブルが発生した場合、クラウド側で処理されるオートメーションやスケジュールが遅延・停止する可能性があります。そのため、ペットのヒーターなど「絶対に止まってはいけない重要機器」の制御には、Matter規格などを活用したローカル（自宅内）制御を併用するのが安全な運用とされています。</p>
+<hr />
+<h2>まとめ：まずは小さく始めて、自分のライフスタイルに合わせよう</h2>
+<p>スマートホーム化は、すべての部屋や家電を一度にスマートにする必要はありません。まずは「朝, 布団から出る前にエアコンをつけておきたい」「サーキュレーターの消し忘れをなくしたい」といった、ご自身の生活の中で一番小さなストレスや無駄を解消することから始めてみてください。</p>
+<p>予算や目的に合わせた組み合わせ（入門・バランス・妥協なし）を参考に、Amazonのセール時期や楽天市場のポイントアップデーを活用すれば、思っている以上に手頃な投資で日々の快適性と節電効果を手に入れられます。無理に高価なフルセットを揃える必要はありません。ご自身のライフスタイルにしっくり来る構成から選んでみてください。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-12-02_switchbot-hub-4-review-matter-comparison.jpg" alt="SwitchBot ハブ4は買いか？「Hello, Kata」の音声操作とMatter混在運用の現実解"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-12-02</span></div><h3>SwitchBot ハブ4は買いか？「Hello, Kata」の音声操作とMatter混在運用の現実解</h3><p>最新のSwitchBot ハブ4は、スマートスピーカーなしで音声操作ができる画期的なデバイス。しかし、2万円という価格に見合う価値はあるのか？他社製品との比較や、失敗しないための注意点、最もお得な買い方まで本音でレビューします。</p><a class="read" href="2026-12-02_switchbot-hub-4-review-matter-comparison.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-02_switchbot-human-sensor-pro-review.jpg" alt="SwitchBot人感センサーProは買い？通常版との違いとミリ波の実力を徹底検証"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-12-02</span></div><h3>SwitchBot人感センサーProは買い？通常版との違いとミリ波の実力を徹底検証</h3><p>書斎やトイレで電気が消えるストレスにサヨナラ。SwitchBot人感センサーProのミリ波レーダーによる在室判定は本当に使えるのか、通常版や上位のAqara FP2と比較しながら正直にレビューします。</p><a class="read" href="2026-12-02_switchbot-human-sensor-pro-review.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-02_google-nest-hub-vs-echo-show-buying-guide.jpg" alt="Google Nest Hubは今買うべき？アプリ終了・Gemini移行の不安と後悔しない選び方"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2026-12-02</span></div><h3>Google Nest Hubは今買うべき？アプリ終了・Gemini移行の不安と後悔しない選び方</h3><p>Google Nestアプリの終了やGeminiへの移行が囁かれる今、スマートディスプレイは買いなのか？睡眠モニターやフォトフレームとしての実力、Amazon Echo Showとの比較、そして「買って後悔する人」の条件まで、本音で徹底検証します。</p><a class="read" href="2026-12-02_google-nest-hub-vs-echo-show-buying-guide.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
