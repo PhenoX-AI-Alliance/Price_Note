@@ -1,5 +1,24 @@
 [
   {
+    "slug": "ryzen-mini-pc-local-llm-guide",
+    "filename": "2026-12-03_ryzen-mini-pc-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-03_ryzen-mini-pc-local-llm-guide.html",
+    "title": "中古RyzenミニPCは2026年のローカルLLM入門機としてアリか？賢い買い方と注意点",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "Ryzen 7000番台ミニPCでローカルLLMは動くのか？実用性と注意点をプロが解説。セールやポイント還元を駆使した賢い選び方と、導入前に知るべき「BIOS設定の壁」まで本音でレビューします。",
+    "tags": [
+      "MiniPC",
+      "ローカルLLM",
+      "Ryzen",
+      "ガジェットレビュー",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-03_ryzen-mini-pc-local-llm-guide.jpg",
+    "published_date": "2026-12-03",
+    "published_at": "2026-12-03 03:53:31",
+    "products_count": 2
+  },
+  {
     "slug": "minipc-egpu-oculink-usb4-guide",
     "filename": "2026-12-03_minipc-egpu-oculink-usb4-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-03_minipc-egpu-oculink-usb4-guide.html",
