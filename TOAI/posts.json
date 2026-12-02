@@ -1,5 +1,24 @@
 [
   {
+    "slug": "raspberry-pi-5-ai-hat-vs-mini-pc",
+    "filename": "2026-12-02_raspberry-pi-5-ai-hat-vs-mini-pc.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-02_raspberry-pi-5-ai-hat-vs-mini-pc.html",
+    "title": "Raspberry Pi 5 + AI HAT+は「ロマン」か「実用」か？ミニPCとの性能・コスパ比較で見えた真実",
+    "category": "PCパーツ・ガジェット",
+    "summary": "Raspberry Pi 5とAI HAT+でローカルLLM環境を作りたい。しかし、その選択は本当に正解でしょうか？高騰するラズパイの価格とミニPCのコスパを徹底比較。失敗しないための「買い方」と「用途別・最適解」をプロの視点で解説します。",
+    "tags": [
+      "Raspberry Pi 5",
+      "ローカルLLM",
+      "ミニPC",
+      "AIアクセラレータ",
+      "スマートホーム"
+    ],
+    "image_rel": "assets/2026-12-02_raspberry-pi-5-ai-hat-vs-mini-pc.jpg",
+    "published_date": "2026-12-02",
+    "published_at": "2026-12-02 13:40:04",
+    "products_count": 3
+  },
+  {
     "slug": "minipc-barebone-vs-prebuilt-ddr5-price-trend",
     "filename": "2026-12-02_minipc-barebone-vs-prebuilt-ddr5-price-trend.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-02_minipc-barebone-vs-prebuilt-ddr5-price-trend.html",
