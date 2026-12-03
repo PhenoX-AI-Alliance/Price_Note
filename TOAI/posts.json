@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-24h-ai-server-pitfalls",
+    "filename": "2026-12-04_mini-pc-24h-ai-server-pitfalls.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-04_mini-pc-24h-ai-server-pitfalls.html",
+    "title": "24時間AIサーバーをミニPCで組む落とし穴：発熱・騒音・電気代のリアル",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "省電力なミニPCやMac miniで24時間AIサーバーを運用する際の落とし穴を徹底解説。発熱、騒音、メモリ不足のリスクと、失敗しないための選び方と賢い買い方を実機比較とともに紹介します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "AIサーバー",
+      "Mac mini",
+      "静音PC"
+    ],
+    "image_rel": "assets/2026-12-04_mini-pc-24h-ai-server-pitfalls.jpg",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 02:58:50",
+    "products_count": 3
+  },
+  {
     "slug": "minipc-egpu-oculink-usb4-review",
     "filename": "2026-12-04_minipc-egpu-oculink-usb4-review.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-04_minipc-egpu-oculink-usb4-review.html",
