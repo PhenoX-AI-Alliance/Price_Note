@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-vs-mac-mini",
+    "filename": "2026-12-03_local-llm-mini-pc-vs-mac-mini.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-03_local-llm-mini-pc-vs-mac-mini.html",
+    "title": "ローカルLLMは8GBで動く？Ryzen AI vs M6 Mac mini どっちが正解か徹底比較",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "「プライバシーを守るためにローカルLLMを動かしたい」そんな欲求に応えるのは、省電力なMac miniか、大容量メモリのRyzen搭載ミニPCか。2026年の最新スペックと実用性を、電気代・コスパ・失敗しない選び方の観点から本音でレビューします。",
+    "tags": [
+      "ローカルLLM",
+      "ミニPC",
+      "Mac mini",
+      "Ryzen AI",
+      "AIエージェント"
+    ],
+    "image_rel": "assets/2026-12-03_local-llm-mini-pc-vs-mac-mini.jpg",
+    "published_date": "2026-12-03",
+    "published_at": "2026-12-03 10:23:58",
+    "products_count": 2
+  },
+  {
     "slug": "raspberry-pi-5-ai-hat-vs-mini-pc-local-ai",
     "filename": "2026-12-03_raspberry-pi-5-ai-hat-vs-mini-pc-local-ai.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-03_raspberry-pi-5-ai-hat-vs-mini-pc-local-ai.html",
