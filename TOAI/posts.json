@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-selection-guide",
+    "filename": "2026-12-05_mini-pc-local-llm-selection-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-05_mini-pc-local-llm-selection-guide.html",
+    "title": "Ryzen AI 9・Core UltraミニPCでローカルLLMは動く？失敗しない選び方と3機種比較",
+    "category": "PCパーツ・ガジェット",
+    "summary": "最新のRyzen AI 9やCore Ultra搭載ミニPC。一見魅力的なスペックですが、ローカルLLM運用ではメモリ不足や熱問題が牙をむきます。失敗しないための選び方と、MINISFORUM・Beelink・ASUSの3モデルを徹底比較。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Beelink",
+      "MINISFORUM"
+    ],
+    "image_rel": "assets/2026-12-05_mini-pc-local-llm-selection-guide.jpg",
+    "published_date": "2026-12-05",
+    "published_at": "2026-12-05 07:58:26",
+    "products_count": 3
+  },
+  {
     "slug": "minipc-power-cooling-solutions",
     "filename": "2026-12-05_minipc-power-cooling-solutions.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-05_minipc-power-cooling-solutions.html",
