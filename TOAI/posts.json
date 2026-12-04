@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-minipc-32gb-vs-64gb",
+    "filename": "2026-12-04_local-llm-minipc-32gb-vs-64gb.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-04_local-llm-minipc-32gb-vs-64gb.html",
+    "title": "メモリ高騰中のローカルLLM向けミニPC。32GBと64GBどっちが買い？",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "世界的なメモリ高騰のなか、ローカルLLMや画像生成を動かすミニPCで32GBと64GBのどちらを選ぶべきかを生活目線で徹底検証。Mac miniやMINISFORUM、Beelinkの3機種から現実的な正解を探ります。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "MINISFORUM",
+      "Beelink"
+    ],
+    "image_rel": "assets/2026-12-04_local-llm-minipc-32gb-vs-64gb.jpg",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 23:36:50",
+    "products_count": 3
+  },
+  {
     "slug": "mini-pc-desk-setup-optimization",
     "filename": "2026-12-04_mini-pc-desk-setup-optimization.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-04_mini-pc-desk-setup-optimization.html",
