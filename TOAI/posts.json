@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-ssd-cooling-guide",
+    "filename": "2026-12-04_mini-pc-ssd-cooling-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-04_mini-pc-ssd-cooling-guide.html",
+    "title": "ミニPCでローカルLLMを爆速化！熱暴走を防ぐSSDと冷却パーツの賢い選び方",
+    "category": "PCパーツ・ガジェット",
+    "summary": "ミニPCでのローカルLLM運用や重いデータ転送で起きる速度低下と熱暴走。その原因はSSDの選び方と冷却不足にあります。実用的なDRAM搭載SSDと薄型ヒートシンクの組み合わせ術を解説します。",
+    "tags": [
+      "ミニPC",
+      "SSD",
+      "ローカルLLM",
+      "冷却対策",
+      "ガジェット"
+    ],
+    "image_rel": "assets/2026-12-04_mini-pc-ssd-cooling-guide.jpg",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 17:02:52",
+    "products_count": 3
+  },
+  {
     "slug": "zotac-cm5-pico-vs-raspberry-pi-5-comparison",
     "filename": "2026-12-04_zotac-cm5-pico-vs-raspberry-pi-5-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-04_zotac-cm5-pico-vs-raspberry-pi-5-comparison.html",
