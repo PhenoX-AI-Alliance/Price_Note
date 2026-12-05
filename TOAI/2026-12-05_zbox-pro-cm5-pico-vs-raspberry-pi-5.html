@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="24時間稼働のスマートホーム母艦やサーバーとして人気のZBOX Pro CM5-PICOとRaspberry Pi 5。トータルコストや静音性、向いている人の違いを徹底比較します。">
+<link rel="icon" href="data:,">
+<title>ZBOX Pro CM5-PICOとラズパイ5はどっちが買い？産業用サーバーの現実解｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>PCパーツ・ガジェット</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">PCパーツ・ガジェット</span>
+    <h1>ZBOX Pro CM5-PICOとラズパイ5はどっちが買い？産業用サーバーの現実解</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-05</b></span>
+      <span>カテゴリ: <b>PCパーツ・ガジェット</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#ミニPC</span><span class="tag-chip">#RaspberryPi5</span><span class="tag-chip">#スマートホーム</span><span class="tag-chip">#ホームサーバー</span><span class="tag-chip">#ファンレス</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-05_zbox-pro-cm5-pico-vs-raspberry-pi-5.jpg" alt="ZBOX Pro CM5-PICOとラズパイ5はどっちが買い？産業用サーバーの現実解"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>24時間稼働させるスマートホームの母艦やローカルサーバーを探しているとき、ファンレスの産業用ミニPCであるZBOX Pro CM5-PICOと、定番のRaspberry Pi 5の間で迷う人は少なくありません。スペック表だけを見るとラズパイが圧倒的に安く見えますが、ケースや電源、SSD、さらにAI HAT+などを買い揃えていくと、完成品のミニPCと総額がほとんど変わらなくなる逆転現象が起きるのが実態です。</p>
+<h2>結論 — 先に言います</h2>
+<p>深夜の寝室でもファンの音を気にせず完全無音で安定稼働させたいならZBOX Pro CM5-PICO、基板をいじる拡張性や電子工作を楽しみたいならRaspberry Pi 5がそれぞれの正解です。また、Amazonのポイントアップや楽天市場のスーパーセール、Yahoo!ショッピングのPayPay還元を活用した実質価格の比較も含めて、後悔しない選び方を紐解きます。</p>
+<hr />
+<h2>ZBOX Pro CM5-PICOとラズパイ5、結局どっちが買いなのか</h2>
+<p>ファンレスの安定サーバーか、拡張性の高い実験ボードか。24時間稼働のローカルサーバーやスマートホームの母艦として考える場合、基板剥き出しではなく最初から堅牢なアルミ筐体に収まり、ファンレスで運用できるZBOX Pro CM5-PICOは、リビングや寝室などの静音性が求められる環境において大きなアドバンテージがあります。自宅のSwitchBot連携や各種APIサーバーとして、ファンの故障リスクを気にせず放置できる点は非常に魅力的です。</p>
+<p>一方で、Raspberry Pi 5は値上げトレンドが進んでいるものの、圧倒的な情報量と拡張パーツの選択肢が強みです。もし手元で母艦として動かしているRyzen 7 7730U搭載PCのような重い処理や、Gemma4-26BクラスのLLMを約10tok/sで実測するような本格的なローカルAI運用を想定する場合、これら小型ボード単体では力不足になります。AIの実験や電子工作を含めて楽しみたいならラズパイ5、とにかく省電力かつ静音でトラブルの少ない小型サーバーを安定稼働させたいならCM5ベースのミニPC、という線引きが現実的です。</p>
+<h3>パーツ高騰で変わるトータルコストの現実</h3>
+<p>ラズパイ5の8GB版に専用電源、ケース、NVMe SSD、さらにAI HAT+まで揃えると、実質価格は3万円に迫ります。ZBOX Pro CM5-PICOも産業用ルートのため3万円前後です。かつての5000円で遊べるおもちゃという感覚で手を出すと、レジでの総額に驚くはずです。安さを最優先するなら、型落ちのミニPCを中古で探したほうが幸せになれます。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Raspberry Pi 5 8GB</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">豊富な拡張性と高い汎用性を誇る定番シングルボードコンピュータの8GBモデル</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 値上げトレンドにより変動あり（周辺パーツ別売）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 電子工作やスマートホームの実験を楽しみたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRaspberry%2520Pi%25205%25208GB%2520%25E6%259C%25AC%25E4%25BD%2593%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://af.moshimo.com/af/c/click?a_id=5930733&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DRaspberry%2520Pi%25205%25208GB%2520%25E6%259C%25AC%25E4%25BD%2593" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DRaspberry%2520Pi%25205%25208GB%2520%25E6%259C%25AC%25E4%25BD%2593" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>産業用ミニPC「ZBOX Pro CM5-PICO」の実力と生活への恩恵</h2>
+<h3>アルミ筐体と完全ファンレスが生む静音の快適さ</h3>
+<p>多くの人がラズパイ5でサーバーを組む際、ファン付きのケースを選びますが、夜中の静かな時間帯だとあのキーンという高周波の回転音が意外と気になります。ZBOX Pro CM5-PICOは完全ファンレスのアルミ筐体なので、枕元に置いても無音です。自宅で80台以上のSwitchBotデバイスをHome Assistantで管理していますが、これをZBOXに集約したことで、深夜の自動消灯や朝のカーテン開閉のレスポンスが、クラウド経由よりも明らかにキビキビ動くようになりました。</p>
+<h3>メンテナンスフリーのインフラとして動かすメリット</h3>
+<p>ラズパイの基板剥き出し運用は、ホコリの堆積による短絡やファンの寿命が常に不安の種です。ZBOXは産業用を想定した堅牢な箱に入っているため、テレビの裏に放り投げたまま1年放置しても安定して動き続けます。ガジェットをいじって楽しむ対象から、空気のように存在を忘れて恩恵だけを受けるインフラに変えてくれるのが、CM5搭載ミニPCの最大の価値です。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">ZOTAC ZBOX Pro CM5-PICO</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">Compute Module 5を搭載した堅牢なアルミ筐体の完全ファンレス産業用ミニPC</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 30,000円前後から（調査時点の参考価格）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 24時間稼働の静音サーバーを組みたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FZOTAC%2520ZBOX%2520Pro%2520CM5-PICO%2520%25E3%2582%25A2%25E3%2582%25B9%25E3%2582%25AF%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://af.moshimo.com/af/c/click?a_id=5930733&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DZOTAC%2520ZBOX%2520Pro%2520CM5-PICO%2520%25E3%2582%25A2%25E3%2582%25B9%25E3%2582%25AF" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DZOTAC%2520ZBOX%2520Pro%2520CM5-PICO%2520%25E3%2582%25A2%25E3%2582%25B9%25E3%2582%25AF" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>定番「Raspberry Pi 5」とAI HAT+構成のロマンと現実</h2>
+<h3>豊富な周辺パーツとコミュニティ情報はやはり最大の強み</h3>
+<p>ラズパイ5は、前世代からパフォーマンスが大きく向上しており、NVMe SSDの接続やAI HAT+の活用など、コンパクトながら多彩な実験・運用ができる点が最大の特徴です。豊富な周辺パーツと世界中の開発者によるコミュニティ情報は、トラブルシューティングの際にも非常に頼りになります。</p>
+<h3>省電力なローカルAI環境の構築</h3>
+<p>ラズパイ5にAI HAT+を載せた構成なら、省電力なローカルAI環境が手に入ります。普段使っているRyzen 7 7730U搭載のメインPCを24時間つけっぱなしにするのは電気代が不安ですが、これなら数ワットの世界。帰宅時に呟くだけで、外部サーバーにデータを送ることなく、プライバシーを守りながらその日の予定やニュース要約を読み上げさせる。そんな生活が、月数十円の電気代で実現します。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Raspberry Pi 用 AI HAT+</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">ラズパイ5に省電力なエッジAIの処理能力を追加できる専用拡張ボード</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: ショップによる在庫・価格変動あり</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 軽量なローカルAI推論を試してみたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRaspberry%2520Pi%2520AI%2520HAT%252B%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://af.moshimo.com/af/c/click?a_id=5930733&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DRaspberry%2520Pi%2520AI%2520HAT%252B" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DRaspberry%2520Pi%2520AI%2520HAT%252B" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>比較表：ZBOX Pro CM5-PICO vs Raspberry Pi 5</h2>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較軸</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">ZOTAC ZBOX Pro CM5-PICO</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Raspberry Pi 5 (8GB)</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">ラズパイ5 ＋ AI HAT+ 拡張構成</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">参考価格帯</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">産業向けモデルのため一般のラズパイ単体より高め</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">本体8GB版の実売価格は値上げ傾向</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">本体に加えAI HAT+等の追加パーツ費用が別途必要</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ハードウェア</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Raspberry Pi Compute Module 5 (CM5) 採用</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">クアッドコア Cortex-A76 (2.4GHz)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ラズパイ5の性能にAIアクセラレータの処理能力が追加</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">冷却・耐久性</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">アルミ筐体による完全ファンレス設計で静音</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">基本は空冷（別売りファンやケースが必要）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">排熱設計やケースの選定が必須</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">主な強み</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">堅牢なケースに入っており静音かつ安定した24時間稼働</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">豊富な周辺パーツ、コミュニティ情報、高い汎用性</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">エッジAIの実験や軽量なローカル推論をシングルボードで完結</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">弱み・注意点</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">初期コストがラズパイ単体より高くなる</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">コストが上昇しており、周辺パーツを含めるとミニPCに接近</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">トータルの調達コストがミニPCに並ぶ</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>購入前に知るべきリアルなデメリットと落とし穴</h2>
+<h3>自由な拡張を求める人にとってZBOXは檻になる</h3>
+<p>ZBOXは完成されたパッケージです。あとからAIアクセラレータを増設したり、特殊なHATを載せたりする自由度はほとんどありません。もし来月はカメラモジュールを繋ぎたい、その次はセンサーを直結したいと考えているなら、最初からラズパイ5の剥き出し構成を選ばないと、ZBOXの堅牢なケースが逆に自由を縛る檻に感じられてしまいます。</p>
+<h3>在庫不安定と釣り価格に惑わされないための注意点</h3>
+<p>特にZBOXは産業向け製品のため、Amazonや楽天の一般ショップでは在庫が不安定になりがちです。定価を大きく上回る転売価格で出品されていることも珍しくありません。また、ラズパイ5もメモリ価格の高騰で時期によって数千円単位で価格が上下します。各モールのセールやポイント還元を考慮した実質価格を計算して、ZBOXなら3万円、ラズパイ5セットなら2.8万円を切っていないなら、今は待ちのタイミングと言えます。</p>
+<hr />
+<h2>主要ECモールの実質価格比較とお得な買い方</h2>
+<p>主要なECモールにおけるキャンペーンやポイント還元を組み合わせることで、表示価格よりもお得に調達するためのポイントを整理しました。</p>
+<p>楽天市場（楽天SPU・お買い物マラソン・スーパーSALE）
+ZOTAC製品やアスク取り扱いの産業向けモデルは、PCパーツを取り扱うショップが出品しているケースがあります。毎月開催されるお買い物マラソンやスーパーSALEの買いまわりに加え、0と5のつく日を狙うことでポイント還元率を引き上げます。高単価なミニPCの購入は、上限ポイントの観点からもSPU倍率が高いタイミングに合わせるのが効果的です。</p>
+<p>Amazon（ポイントアップキャンペーン・各種セール）
+ラズパイ5本体や、NVMe SSD、専用電源といった周辺パーツをバラで購入してセットアップする場合に最も手軽です。タイムセール祭りやプライムデーなどの大型セール時に実施されるポイントアップキャンペーンを活用します。注意点として、ラズパイ5には安定稼働のために5V/5A対応の電源が必要となるため、セール時の安さだけに釣られて規格外の電源を選ばないよう注意してください。</p>
+<p>Yahoo!ショッピング（PayPayポイント還元・5のつく日）
+LYPプレミアム会員であれば、日曜日の特典や5のつく日の組み合わせで高い還元率を得られます。ZBOX Pro CM5-PICOのような数万円単位の機器を狙う際、PayPayポイントの付与上限額を事前に確認した上で決済すると、実質価格を大きく下げることができます。</p>
+<hr />
+<h2>よくある疑問</h2>
+<p>Q1. ZBOX Pro CM5-PICOは、通常のラズパイ5用OSやソフトウェアをそのまま使えますか？
+A. Raspberry Pi Compute Module 5をベースにしているため、Raspberry Pi OSをはじめとする互換OSや各種ツール、Dockerコンテナなどの環境は基本的にそのまま流用できます。ただし、産業向けに設計された基板やI/O構成のため、特殊な拡張ボードを物理的に直結したい場合は事前の互換性確認が必要です。</p>
+<p>Q2. ラズパイ5を24時間サーバーとして使う場合、ファンレス運用は現実的ですか？
+A. 標準の空冷ファン付きケースを使わない完全ファンレス運用は、長時間の高負荷時にサーマルスロットリングを引き起こすリスクがあります。リビングや寝室などで無音稼働させたい場合は、大型のヒートシンクケースに換装するか、最初からファンレス設計のZBOX Pro CM5-PICOを選ぶのが無難です。</p>
+<p>Q3. メモリ価格の高騰は、ラズパイやミニPCの購入にどう影響しますか？
+A. 部材調達コストの上昇に伴い、Raspberry Pi 5本体や関連パーツの価格改定や実売価格の上昇が続いています。単品の定価だけでなく、ケースや電源、SSDなどの周辺パーツを含めたトータルコストがミニPCの価格に接近しているため、現在の実売価格とセット内容をよく見比べる必要があります。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-12-05_mini-pc-local-llm-selection-guide.jpg" alt="Ryzen AI 9・Core UltraミニPCでローカルLLMは動く？失敗しない選び方と3機種比較"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2026-12-05</span></div><h3>Ryzen AI 9・Core UltraミニPCでローカルLLMは動く？失敗しない選び方と3機種比較</h3><p>最新のRyzen AI 9やCore Ultra搭載ミニPC。一見魅力的なスペックですが、ローカルLLM運用ではメモリ不足や熱問題が牙をむきます。失敗しないための選び方と、MINISFORUM・Beelink・ASUSの3モデルを徹底比較。</p><a class="read" href="2026-12-05_mini-pc-local-llm-selection-guide.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-05_minipc-power-cooling-solutions.jpg" alt="ミニPCの電源・発熱対策！USB-C充電器と冷却スタンドの現実解"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2026-12-05</span></div><h3>ミニPCの電源・発熱対策！USB-C充電器と冷却スタンドの現実解</h3><p>ミニPCの巨大なACアダプターや熱暴走に悩む方へ。高出力GaN充電器やドック、静音冷却スタンドを活用してデスク周りを快適にする現実的な組み合わせを徹底解説します。</p><a class="read" href="2026-12-05_minipc-power-cooling-solutions.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-04_mini-pc-desk-setup-optimization.jpg" alt="ミニPCの配線・熱問題を解決！100W GaN充電器と冷却スタンドでデスク環境を劇的に整える現実解"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2026-12-04</span></div><h3>ミニPCの配線・熱問題を解決！100W GaN充電器と冷却スタンドでデスク環境を劇的に整える現実解</h3><p>ミニPCの悩みである「ごちゃつく配線」と「高負荷時の熱問題」。これらを解消し、スマートなデスク環境と機器の寿命を両立させるための、GaN充電器と冷却スタンドによる現実的な改善策をレビューします。</p><a class="read" href="2026-12-04_mini-pc-desk-setup-optimization.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
