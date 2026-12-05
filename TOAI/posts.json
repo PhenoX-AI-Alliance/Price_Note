@@ -1,5 +1,24 @@
 [
   {
+    "slug": "raspberry-pi-5-ai-hat-plus-local-llm-review",
+    "filename": "2026-12-06_raspberry-pi-5-ai-hat-plus-local-llm-review.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-06_raspberry-pi-5-ai-hat-plus-local-llm-review.html",
+    "title": "ラズパイ5にAI HAT+は買いか？ローカルLLM運用の現実とミニPC比較",
+    "category": "PCパーツ・ガジェット",
+    "summary": "ラズパイ5にAI HAT+を載せてローカルLLMは動くのか。カタログスペックのロマンと、発熱や周辺パーツ総額を含めた実運用の現実を、x86ミニPCとの比較を交えて本音でレビューします。",
+    "tags": [
+      "RaspberryPi5",
+      "ローカルLLM",
+      "ミニPC",
+      "ガジェット",
+      "スマートホーム"
+    ],
+    "image_rel": "assets/2026-12-06_raspberry-pi-5-ai-hat-plus-local-llm-review.jpg",
+    "published_date": "2026-12-06",
+    "published_at": "2026-12-06 04:53:32",
+    "products_count": 4
+  },
+  {
     "slug": "minipc-egpu-dock-vs-high-end-mini-pc",
     "filename": "2026-12-06_minipc-egpu-dock-vs-high-end-mini-pc.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-06_minipc-egpu-dock-vs-high-end-mini-pc.html",
