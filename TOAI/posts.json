@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mac-mini-vs-windows-mini-pc",
+    "filename": "2026-12-07_local-llm-mac-mini-vs-windows-mini-pc.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-07_local-llm-mac-mini-vs-windows-mini-pc.html",
+    "title": "GPUなしでローカルLLMは動く？Mac mini M6 vs WindowsミニPC 徹底比較",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "プライバシーを守るローカルLLM。Mac mini M6のユニファイドメモリか、WindowsミニPCの拡張性か。スペック表では見えない「メモリの罠」と「推論速度の現実」を、実用性とコストの両面から徹底比較します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "WindowsミニPC",
+      "AIデバイス"
+    ],
+    "image_rel": "assets/2026-12-07_local-llm-mac-mini-vs-windows-mini-pc.jpg",
+    "published_date": "2026-12-07",
+    "published_at": "2026-12-07 00:55:21",
+    "products_count": 3
+  },
+  {
     "slug": "raspberry-pi-5-vs-industrial-mini-pc-server",
     "filename": "2026-12-06_raspberry-pi-5-vs-industrial-mini-pc-server.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-06_raspberry-pi-5-vs-industrial-mini-pc-server.html",
