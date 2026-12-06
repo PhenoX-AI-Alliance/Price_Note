@@ -1,5 +1,24 @@
 [
   {
+    "slug": "ryzen-mini-pc-local-llm-guide",
+    "filename": "2026-12-07_ryzen-mini-pc-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-07_ryzen-mini-pc-local-llm-guide.html",
+    "title": "Ryzen 7ミニPCでローカルLLMは動く？スペック表の罠と失敗しない選び方",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "カタログスペックのTOPS値に惑わされていませんか？Ryzen 7搭載ミニPCでローカルLLMを動かす際、本当に必要なのはNPUの数値ではなく「メモリ容量」と「冷却性能」です。実機検証から見えた、失敗しないための選び方とおすすめ3機種を徹底解説します。",
+    "tags": [
+      "ミニPC",
+      "Ryzen AI",
+      "ローカルLLM",
+      "ガジェットレビュー",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-07_ryzen-mini-pc-local-llm-guide.jpg",
+    "published_date": "2026-12-07",
+    "published_at": "2026-12-07 05:33:11",
+    "products_count": 3
+  },
+  {
     "slug": "best-ga-n-charger-anker-cio-ugreen-comparison",
     "filename": "2026-12-07_best-ga-n-charger-anker-cio-ugreen-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-07_best-ga-n-charger-anker-cio-ugreen-comparison.html",
