@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="ノートPCとスマホを同時充電できる人気の65WクラスGaN充電器。Anker、CIO、UGREENの3大ブランドを徹底比較し、購入前に知っておくべき瞬断や発熱の落とし穴、賢いセールの狙い目を本音で解説します。">
+<link rel="icon" href="data:,">
+<title>Anker・CIO・UGREENの65W充電器はどれが買い？リアルな落とし穴と選び方｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>スマホ・モバイル</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">スマホ・モバイル</span>
+    <h1>Anker・CIO・UGREENの65W充電器はどれが買い？リアルな落とし穴と選び方</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-06</b></span>
+      <span>カテゴリ: <b>スマホ・モバイル</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#GaN充電器</span><span class="tag-chip">#Anker</span><span class="tag-chip">#CIO</span><span class="tag-chip">#UGREEN</span><span class="tag-chip">#デスク環境</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-06_anker-cio-ugreen-65w-gan-charger-comparison.jpg" alt="Anker・CIO・UGREENの65W充電器はどれが買い？リアルな落とし穴と選び方"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>ノートPCとスマートフォンを1台の充電器にまとめて、デスク周りをすっきりさせたい。そう考えてAnker、CIO、UGREENの65Wから67WクラスGaN充電器を探している人は多いはずです。しかし、スペック表だけを見て選ぶと、後からケーブルを挿したときの瞬断や、電源タップでの物理的干渉といった思わぬ落とし穴に直面します。</p>
+<h2>結論 — 先に言います</h2>
+<p>結論を言えば、ブランドの安心感と質感を重視するならAnker Prime Wall Charger (67W, 3 ports, GaN)、サイズとスマートなポート構成を狙うならCIO NovaPort TRIO 65W2、初期投資を極力抑えて実用性を取るならUGREEN Nexode 65W PD充電器がそれぞれの選択肢になります。</p>
+<p>価格やサイズ、コンセント周りの環境に合わせて選ぶのが後悔しないコツですが、どの製品を選ぶ場合でも、複数ポート同時使用時の電力再配分による瞬断や、組み合わせるケーブルの品質による発熱トラブルを知っておく必要があります。</p>
+<p>この充電器を導入すると、日常の充電ストレスがどう変わるか</p>
+<p>ごちゃごちゃしがちなデスク周りや持ち歩き用の荷物を整理する上で、65W出力のマルチポート充電器がもたらす生活の変化には次のようなものがあります。</p>
+<ol>
+<li>
+<p>カバンの中身とデスクの上が、これ1台で軽くなる
+これまでノートPC用とスマホ用で2つ持ち歩いていた大型の純正アダプターを、65Wクラスのコンパクトな充電器1つにまとめられるようになります。外出先のカフェやオフィスのフリーアドレス席でも、コンセント1口だけでPCへの給電とスマホの急速充電を同時にこなせるため、配線を探す手間や荷物の重さが一気に軽減されます。</p>
+</li>
+<li>
+<p>自宅の定位置で挿しっぱなしの充電基地ができる
+リビングのローテーブルやベッドサイドのコンセントにこれを挿しておけば、帰宅してすぐにノートPCを繋ぎつつ、横でワイヤレスイヤホンやタブレットを同時に充電できます。複数の充電器をコンセントに挿しっぱなしにしてタコ足配線になるのを防げるため、掃除の時や見た目のすっきり感が大きく向上します。</p>
+</li>
+<li>
+<p>複数のガジェットを夜間にまとめて効率よく満タンにできる
+寝る前にスマートフォン、モバイルバッテリー、ワイヤレスイヤホンなどをまとめて繋いでおけば、朝にはすべてが完了しています。朝の慌ただしい時間に充電し忘れていたと慌てることが減り、日中のバッテリー切れに対する不安から解放されます。</p>
+</li>
+</ol>
+<p>買ってから後悔しないために知っておくべき3つの落とし穴</p>
+<p>どの製品を選ぶ場合でも、事前に知っておかないと失敗しやすいポイントがいくつかあります。</p>
+<ol>
+<li>
+<p>後からケーブルを挿したときの瞬断（再接続挙動）
+ノートPCを充電している状態で、後からスマートフォンを同じ充電器に挿したとき、接続が一度プツッと途切れてから再び充電が始まる現象に戸惑うことがあります。65Wから67Wクラスのマルチポート充電器は、新しいデバイスが挿入されるたびに内部の制御ICが総電力を計算し直し、各ポートへの割り振りを瞬時に再配分する仕様になっています。そのため、ノートPC側に一時的な給電断が発生し、画面のバックライトがチラついたり警告音が鳴ったりすることがあります。故障ではなく仕様ですが、この挙動を知らないと作業中に不安を覚える原因になります。</p>
+</li>
+<li>
+<p>ケーブル選びを誤ると発熱やトラブルの元になる
+柔らかいシリコンケーブルや便利な巻き取り式ケーブルを使ってデスク周りをすっきりさせようとする人は多いですが、許容電流値を確認せずに極端に細いケーブルや品質の低いノーブランド品を使用すると、充電器本体やコネクタ部分に過度な発熱を引き起こす原因になります。充電器側が発熱を検知して出力を強制的に絞ったり、最悪の場合はパーツが熱変形したりするトラブルは、充電器の性能不足ではなく組み合わせるケーブルの選定ミスであることが少なくありません。ノートPCを安定して動かすためには、適切な許容ワット数に対応したケーブルを選ぶことが不可欠です。</p>
+</li>
+<li>
+<p>コンセントや電源タップの物理的干渉
+本体に一定の体積や重量があるため、壁のコンセントや横並びの電源タップに挿した際に、隣の差込口を塞いでしまったり、自重で少しずつ抜け落ちてきたりする物理的な問題が起きやすい点にも注意が必要です。特にUGREENのモデルは他社同等クラスと比べてやや体積があるため、設置場所のスペースに余裕がない環境では、他のプラグと干渉して使えなくなるという初歩的な設置ミスに直面することがあります。</p>
+</li>
+</ol>
+<p>主要3製品の比較とそれぞれの特徴</p>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Anker Prime Wall Charger (67W)</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">CIO NovaPort TRIO 65W2</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">UGREEN Nexode 65W</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">参考価格帯</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約8,490円<br>（セール時 約4,390〜5,990円）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約6,000円台前半〜中盤<br>（セール時 実質5,000円台前半）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約4,000円〜5,000円台<br>（クーポン適用でさらに手頃）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ポート構成</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">USB-C × 2<br>USB-A × 1</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">USB-C × 3</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">USB-C × 2<br>USB-A × 1</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">本体サイズ・重量</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約50×38×29mm<br>約132g</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">世界最小クラスのコンパクト設計<br>シボ加工による傷防止仕様</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">他社同等クラスより一回り大きめ<br>重量によるコンセント保持に注意</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">主なメリット</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">所有欲を満たす質感とPrimeシリーズの安心感。折りたたみプラグの扱いやすさ。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">複数のType-Cポートと独自の電力自動割り当て機能。ガジェットポーチ内で傷がつきにくい。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">圧倒的なコストパフォーマンス。発熱コントロールが比較的優秀で予算を抑えられる。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">主なデメリット・落とし穴</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">定価では高価。後からケーブルを追加挿しした際の瞬断（再接続挙動）に注意。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">長時間高負荷時の発熱がやや高いとの指摘あり。機器相性による速度低下の可能性。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">本体サイズが大きく、壁面や電源タップで隣のコンセントを塞ぐ物理的干渉のリスク。</td>
+</tr>
+</tbody>
+</table></div>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Anker Prime Wall Charger (67W, 3 ports, GaN)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">高級感ある質感と折りたたみプラグを備えたAnkerのハイスペック充電器。セール時の購入が狙い目。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約8,490円 / セール時約4,390円〜5,990円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 質感やブランドの安心感を重視する人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FAnker%2520Prime%2520Wall%2520Charger%252067W%25203%2520ports%2520GaN%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://af.moshimo.com/af/c/click?a_id=5930733&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DAnker%2520Prime%2520Wall%2520Charger%252067W%25203%2520ports%2520GaN" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DAnker%2520Prime%2520Wall%2520Charger%252067W%25203%2520ports%2520GaN" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<p>各製品の詳細と向いている人</p>
+<p>Anker Prime Wall Charger (67W, 3 ports, GaN)
+Primeシリーズならではの高級感ある質感と、折りたたみ式プラグの扱いやすさが特徴です。3ポートを備え、安定した出力が得られます。所有欲を満たす質感やブランドの安心感を重視し、Amazonのタイムセールや大型セールのタイミングを狙って購入できる人に向いています。定価では高価なため、セール時を待つのが前提となります。</p>
+<p>CIO NovaPort TRIO 65W2
+世界最小クラスを謳うコンパクトさと、独自の電力自動割り当て機能が魅力です。表面のシボ加工により、ガジェットポーチの中で他の機器を傷つけにくい工夫がされています。サイズ感を最優先し、複数のType-Cポートでガジェット周りをスマートにまとめたい人に向いています。ただし、長時間高負荷時の発熱や、機器相性による速度低下の可能性についてはあらかじめ理解しておく必要があります。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">CIO NovaPort TRIO 65W2</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">世界最小クラスのコンパクトさと独自の電力自動割り当てでガジェット周りをすっきりさせる3ポート充電器。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約6,000円台前半〜中盤 / セール時実質5,000円台前半</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: サイズ感を最優先しType-Cでまとめたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FCIO%2520NovaPort%2520TRIO%252065W2%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://af.moshimo.com/af/c/click?a_id=5930733&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DCIO%2520NovaPort%2520TRIO%252065W2" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DCIO%2520NovaPort%2520TRIO%252065W2" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<p>UGREEN Nexode 65W PD充電器
+圧倒的なコストパフォーマンスと、比較的優秀な発熱コントロールが強みです。初期投資をできるだけ抑えつつ、ノートPCとスマホを同時に充電したい人に向いています。ただし、本体サイズがやや大きいため、電源タップや壁面コンセントでの物理的な干渉や保持力には注意が必要です。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">UGREEN Nexode 65W PD充電器</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">優れたコストパフォーマンスと手頃な価格でノートPCとスマホの同時充電を手軽に始められる1台。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約4,000円〜5,000円台</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 初期投資をできるだけ抑えて導入したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUGREEN%2520Nexode%252065W%2520PD%25E5%2585%2585%25E9%259B%25BB%25E5%2599%25A8%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://af.moshimo.com/af/c/click?a_id=5930733&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DUGREEN%2520Nexode%252065W%2520PD%25E5%2585%2585%25E9%259B%25BB%25E5%2599%25A8" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DUGREEN%2520Nexode%252065W%2520PD%25E5%2585%2585%25E9%259B%25BB%25E5%2599%25A8" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<p>経済圏・セールの実質価格と賢い買い方</p>
+<p>ガジェット選びにおいて本体の定価だけで判断するのはもったいない。Amazonのタイムセール祭りやプライムデー、ブラックフライデーなどの大型セールでは、AnkerやUGREENの製品に20パーセント前後の割引クーポンが発行されることが多い。</p>
+<p>Anker Prime Wall Chargerは定価が約8,490円と高価だが、セールのタイミングを狙えば4千円台後半から5千円台で購入できるケースが多い。一方、UGREENはもともとの実売価格が4千円台と手頃であり、セールやクーポンを組み合わせると3千円台に突入することもある。CIOのNovaPort TRIO 65W2も、Amazonや楽天市場の直販セールや買い回りイベントでのポイント還元を含めると、実質5千円台前半が狙い目となる。</p>
+<p>楽天市場のお買い物マラソンやスーパーSALE、あるいはYahoo!ショッピングの5のつく日を活用する場合、単体の値引き額だけでなくポイント還元率を加味した実質価格で比較することが、賢く購入するための現実的な判断軸になる。</p>
+<p>よくある疑問</p>
+<p>Q. ノートPCとスマホを同時に充電すると、スマホの充電が極端に遅くなりませんか？
+A. 65Wから67Wクラスの充電器は、複数ポートを使用すると内部の制御ICによって電力が自動的に割り振られます。例えば、USB-C1ポート目がノートPCへ約45Wから48W、2ポート目がスマホ等へ約15Wから20Wといった配分になるのが一般的です。スマホ単体で充電する場合と比較すれば充電速度は落ちますが、一般的なスマートフォンやタブレットを実用的なスピードで充電するには十分な電力が確保されます。</p>
+<p>Q. 充電器本体がかなり熱くなりますが、故障ではないですか？
+A. GaNを採用した小型高出力充電器は、物理的に本体サイズが小さいため、高負荷時に表面温度が上がりやすくなります。国際的な安全規格の許容範囲内で設計されているため基本的に問題ありませんが、真夏の室内や通気性の悪い場所などで長時間高負荷をかけ続けると想定以上の発熱を招くことがあります。触れないほど熱い、異臭がするなどの異常を感じた場合は直ちに使用を中止してください。</p>
+<p>Q. 純正の充電器と比べて、バッテリーの寿命や機器への悪影響はありませんか？
+A. 適切なPD規格に準拠し、PSEマークなどの安全基準をクリアした信頼できるメーカーの製品であれば、機器への悪影響や極端なバッテリー寿命の低下を心配する必要はほとんどありません。ただし、複数ポート使用時の電力再配分による瞬間的な給電断や、品質の劣るケーブルとの組み合わせによる発熱リスクには注意してください。</p>
+<p>購入前に必ず確認すべきチェックリスト</p>
+<ul>
+<li>コンセント周りの物理的スペースを測ったか
+電源タップの形状や壁のコンセント位置を確認し、特に本体がやや大きめのUGREENなどを挿した際に、隣の差込口やスイッチを塞がないか事前にスペースをイメージしてください。</li>
+<li>手持ちのケーブルの仕様を確認したか
+最大65Wの出力を安全に引き出すため、利用予定のUSB-Cケーブルが65W以上の給電に対応しているかを確認してください。細すぎるケーブルや劣化ケーブルは発熱やトラブルの原因になります。</li>
+<li>今すぐ必要か、次のセールまで待てるか
+定価で購入すると割高になる製品が含まれているため、現在開催中または直近に予定されている大型セールやクーポン配布の有無を確認し、予算を抑えられるタイミングを見極めてください。</li>
+</ul>
+<p>どの製品を選ぶ場合でも、自分のデスク環境やコンセントの配置、そして手持ちのデバイスとの組み合わせをイメージすることが大切です。ご自身の予算や利用スタイルに合わせて、納得のいく1台を選んでみてください。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-12-06_tag-comparison-airtag-xiaomi-anker.jpg" alt="AirTag・Xiaomi・Anker紛失防止タグ比較：どれが買い？"></div><div class="article-in"><div class="article-meta"><span class="cat">スマホ・モバイル</span><span class="date">2026-12-06</span></div><h3>AirTag・Xiaomi・Anker紛失防止タグ比較：どれが買い？</h3><p>毎朝の鍵や財布探しから解放されたい方へ。Apple AirTag、Xiaomi Tag、Anker Eufyの精度や対応OS、リアルなデメリットを徹底比較し、あなたに最適な1台を提案します。</p><a class="read" href="2026-12-06_tag-comparison-airtag-xiaomi-anker.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-06_airtag-vs-switchbot-tag-review.jpg" alt="AirTagとSwitchBotはどれが買い？紛失防止タグの現実と選び方"></div><div class="article-in"><div class="article-meta"><span class="cat">スマホ・モバイル</span><span class="date">2026-12-06</span></div><h3>AirTagとSwitchBotはどれが買い？紛失防止タグの現実と選び方</h3><p>Apple AirTag第2世代、SwitchBotカード型トラッカー、Belkinウォレットスタンドの3製品を徹底比較。スマホ環境や持ち物の形に合わせた現実的な選び方と損しない買い時を解説します。</p><a class="read" href="2026-12-06_airtag-vs-switchbot-tag-review.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-05_multi-point-anc-earphones-reality-check.jpg" alt="マルチポイントとノイキャン対応イヤホンの落とし穴：仕事と日常を快適にする現実的な選び方"></div><div class="article-in"><div class="article-meta"><span class="cat">スマホ・モバイル</span><span class="date">2026-12-05</span></div><h3>マルチポイントとノイキャン対応イヤホンの落とし穴：仕事と日常を快適にする現実的な選び方</h3><p>PCとスマホの接続切り替えに悩む方へ。マルチポイントとノイズキャンセリング対応イヤホンのスペック表には載っていない落とし穴や、Apple・Sony・Ankerの現実的な選び方を徹底解説します。</p><a class="read" href="2026-12-05_multi-point-anc-earphones-reality-check.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
