@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>ローカルLLM用ミニPCはメモリ帯域で選ぶ。ACEMAGIC F5A（32GB）を実質96,566円で買った｜価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.75;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 10px;border-radius:999px}
+.nav a:hover{background:var(--chip)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* hero */
+.hero{padding:28px 0 8px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(28px,5.4vw,46px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%, #f3caca 62%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 62%, #5a2b2b 62%)}}
+.lede{font-size:17px;color:var(--muted);max-width:44em;margin:0 0 18px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:20px}
+.meta-row b{color:var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:22px;align-items:stretch}
+.hero-photo{border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2}
+.verdict{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow)}
+.verdict h2{font-size:15px;margin:0;letter-spacing:.06em}
+.verdict .big{font-family:"Shippori Mincho",serif;font-size:21px;line-height:1.5;font-weight:700}
+.verdict p{margin:0;font-size:14px;color:var(--muted)}
+.verdict ul{margin:0;padding-left:1.2em;font-size:14px}
+.verdict ul li{margin:4px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:10px;font-weight:900;font-size:15px;text-decoration:none;border:0;cursor:pointer}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{filter:brightness(1.12)}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0 6px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat .num{font-family:"Shippori Mincho",serif;font-size:clamp(20px,3vw,27px);font-weight:800;line-height:1.2}
+.stat .num small{font-size:13px;font-weight:700}
+.stat .lbl{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5}
+
+/* sections */
+section{padding:38px 0 6px}
+.sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:20px}
+.sec-head h2{font-family:"Shippori Mincho",serif;font-size:clamp(21px,3.4vw,28px);margin:0;font-weight:800}
+.sec-head p{margin:0;font-size:13px;color:var(--muted)}
+
+/* filters */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;cursor:pointer;min-height:40px}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sort-note{font-size:12px;color:var(--muted);margin-left:auto;align-self:center}
+
+/* product cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow)}
+.card.best{border:2px solid var(--red)}
+.card-top{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tag{font-size:11px;font-weight:900;padding:4px 9px;border-radius:999px;background:var(--chip);letter-spacing:.04em}
+.tag.best-tag{background:var(--red);color:#fff}
+.tag.warn{background:var(--amber-bg);color:var(--amber)}
+.tag.ok{background:#e3f2ee;color:var(--teal)}
+@media (prefers-color-scheme: dark){.tag.ok{background:#12312c}}
+.card h3{margin:0;font-size:18px;line-height:1.45}
+.card-photo{border-radius:10px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.card-photo img{width:100%;aspect-ratio:16/10;object-fit:contain;padding:10px}
+.specs{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:13.5px;margin:0}
+.specs dt{color:var(--muted);font-weight:700}
+.specs dd{margin:0}
+.price-row{display:flex;align-items:baseline;gap:10px;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+.price{font-family:"Shippori Mincho",serif;font-size:28px;font-weight:800}
+.price small{font-size:14px}
+.shop{font-size:12px;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin:0}
+.card .btn{width:100%}
+.link-note{font-size:11px;color:var(--muted);text-align:center;margin:-4px 0 0}
+.dead-link{margin:0;padding:12px 14px;border:1.5px dashed var(--line);border-radius:10px;text-align:center;font-weight:700;font-size:14px;color:var(--muted);background:var(--surface2)}
+
+/* bf report */
+.report-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow)}
+.report-lead{margin:0 0 16px;font-size:14.5px}
+.report-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.report-table th,.report-table td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top;line-height:1.6}
+.report-table th{font-size:12px;color:var(--muted);white-space:nowrap}
+.report-table td:first-child{font-weight:700}
+.report-box h3{margin:20px 0 8px;font-size:16px}
+.report-points{margin:0;padding-left:1.3em;font-size:14.5px}
+.report-points li{margin:8px 0}
+
+/* chart */
+.chart-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.chart-box h3{margin:0 0 4px;font-size:16px}
+.chart-box p{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.bar-row{display:grid;grid-template-columns:170px 1fr 92px;gap:10px;align-items:center;margin:9px 0;font-size:13px}
+.bar-row .name{font-weight:700;line-height:1.4}
+.bar-track{background:var(--surface2);border-radius:6px;height:22px;overflow:hidden}
+.bar-fill{height:100%;border-radius:6px;background:var(--teal)}
+.bar-fill.red{background:var(--red)}
+.bar-fill.gray{background:#9aa3ad}
+.bar-row .val{text-align:right;font-weight:900;font-variant-numeric:tabular-nums}
+
+/* calculator */
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.calc h3{margin:0 0 6px;font-size:17px}
+.calc p{font-size:14px;color:var(--muted);margin:0 0 14px}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:14px}
+.seg button{flex:1;background:var(--surface);border:0;padding:10px 6px;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink);min-height:44px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.calc label{font-size:13px;font-weight:700;display:block;margin:12px 0 4px}
+.calc input[type="number"]{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:16px}
+.calc-result{background:var(--surface2);border-radius:12px;padding:18px}
+.calc-result .total{font-family:"Shippori Mincho",serif;font-size:34px;font-weight:800;line-height:1.2}
+.calc-result .breakdown{font-size:13.5px;color:var(--muted);margin:8px 0}
+.calc-result .judge{font-weight:900;font-size:15px;margin-top:10px}
+.calc-result .judge.bad{color:var(--red)}
+.calc-result .judge.good{color:var(--teal)}
+
+/* articles */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article .cat{font-size:11px;font-weight:900;color:var(--red);letter-spacing:.08em}
+.article h3{margin:0;font-size:16.5px;line-height:1.55}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal)}
+.article .read::after{content:" →"}
+
+/* roles */
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.role{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.role h3{margin:0 0 10px;font-size:16px}
+.role h3 span{color:var(--red)}
+.role ul{list-style:none;margin:0;padding:0}
+.role li{padding:9px 0 9px 30px;position:relative;font-size:14.5px;border-bottom:1px dashed var(--line)}
+.role li:last-child{border-bottom:0}
+.role li::before{content:"✓";position:absolute;left:2px;top:9px;font-weight:900;color:var(--teal)}
+.role li small{display:block;color:var(--muted);font-size:12.5px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.step .no{font-family:"Shippori Mincho",serif;font-size:26px;font-weight:800;color:var(--red)}
+.step h3{margin:4px 0 6px;font-size:15.5px}
+.step p{margin:0;font-size:13.5px;color:var(--muted)}
+
+footer{margin-top:44px;border-top:1px solid var(--line);padding:22px 0 34px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:60em}
+
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:13px 20px;border-radius:12px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:50;max-width:92vw;text-align:center;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr}
+  .roles{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .calc{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:110px 1fr 78px;font-size:12px}
+  .report-table thead{display:none}
+  .report-table,.report-table tbody,.report-table tr,.report-table td{display:block;width:100%}
+  .report-table tr{padding:10px 0;border-bottom:1px solid var(--line)}
+  .report-table td{border-bottom:0;padding:2px 0}
+  .nav{display:none}
+  .sec-head{flex-direction:column;gap:2px}
+}
+</style>
+</head>
+<body>
+<div class="disclosure">当サイトはアフィリエイト広告を利用しています。価格は調査時点のものです。</div>
+<header class="topbar"><div class="wrap topbar-in">
+  <a class="brand" href="../index.html" style="text-decoration:none">価格<span>ノート</span><small>PRICE NOTE</small></a>
+  <nav class="nav">
+    <a href="../index.html#compare">比較表</a>
+    <a href="../index.html#calc">計算機</a>
+    <a href="../index.html#articles">読みもの</a>
+  </nav>
+  <span class="pr-badge">PR</span>
+</div></header>
+<main class="wrap">
+
+  <section id="article-local-llm-minipc">
+<div class="sec-head"><h2>ローカルLLM用ミニPCはメモリ帯域で選ぶ。ACEMAGIC F5A（32GB）を実質96,566円で買った</h2><p>ミニPC・ローカルLLM ｜ 2026-12-10作成</p></div>
+<div class="report-box">
+<p class="report-lead">ローカルLLMをミニPCで回したいなら、見るべきはCPUのコア数でもNPUのTOPSでもなく、<b>メモリ帯域（バンド幅）</b>です。運営者はACEMAGIC F5A（Ryzen 7 H 255、32GB+1TB）を楽天スーパーSALEで<b>104,220円・7,654ポイント還元、実質約96,566円</b>で買いました。尖った構成ではありませんが、LPDDR5オンボードの帯域で結構なトークンスピードが出ると予測しています。実測は到着後（12月11日配送予定）に追記します。予測と実測は分けて書きます。</p>
+<h3>要点</h3>
+<ul class="report-points">
+<li><b>ローカルLLMの生成速度はほぼ「メモリ帯域 ÷ モデルサイズ」で決まります。</b>帯域が最重要ですが、わかっていない人が多いところです。</li>
+<li><b>ミニPCではグラボ（dGPU）は論外。</b>唯一の代替はNPUですが、NPU搭載モデルとの価格差が酷く、コスパでは帯域の太い通常APUが勝ちます。</li>
+<li>F5Aの32GBモデルはLPDDR5オンボードで<b>理論帯域約102GB/s</b>。DDR5 SO-DIMM 2枚（約90GB/s）やDDR4 2枚（約51GB/s）より速い構成です。</li>
+<li>購入記録（一次情報）：楽天市場で104,220円・送料無料、獲得予定7,654ポイント、<b>実質約96,566円</b>。Amazonブラックフライデー時の同構成119,998円（二次情報）より楽天が安かった。</li>
+<li>24GBモデルもありますが、<b>ローカルLLMでは32GBが重要</b>。メモリはオンボードで増設できないので、容量は買う時に決まります。</li>
+</ul>
+<h3>なぜ帯域か：1トークンごとにモデル全体を読み直す</h3>
+<p>LLMの文章生成は、1トークン出すたびにモデル全体の重みをメモリから読み直す処理です。だから生成速度の上限は、だいたい<b>メモリ帯域 ÷ モデルサイズ</b>で決まります。CPUの演算性能やGPUのシェーダー数より先に、帯域が天井になります。</p>
+<table class="report-table">
+<thead><tr><th>メモリ構成</th><th>理論帯域</th><th>8B Q4（約4.9GB）の理論上限</th></tr></thead>
+<tbody>
+<tr><td><b>LPDDR5-6400（128bit、F5A 32GB）</b></td><td><b>約102.4GB/s</b></td><td><b>約20tok/s</b></td></tr>
+<tr><td>DDR5-5600 SO-DIMM 2枚</td><td>約89.6GB/s</td><td>約18tok/s</td></tr>
+<tr><td>DDR4-3200 SO-DIMM 2枚</td><td>約51.2GB/s</td><td>約10tok/s</td></tr>
+</tbody>
+</table>
+<p>実効速度は理論上限の6〜8割程度が目安です。海外レビューの集計（二次情報）でも、Radeon 780M＋32GBメモリのミニPCで8B Q4が18〜25tok/s程度とされています。14Bクラス（Q4で約9GB）でも理論上限は約11tok/sで、実用範囲に入ってきます。逆にDDR4機では同じモデルでも半分近くまで落ちます。メモリ容量（載るかどうか）と帯域（速さ）の両方で、LPDDR5オンボードの32GBが効いてきます。</p>
+<h3>なぜグラボ／NPUではないか</h3>
+<p>デスクトップならグラボのVRAM帯域（数百GB/s〜）が圧勝ですが、ミニPCには入りません。OCuLinkで外付けGPUを付ける手はありますが、GPUとドックの代金で本体価格を簡単に超えます。</p>
+<p>残る代替はNPUです。ただしRyzen AI 9 HX 370級のNPU搭載ミニPCは本体価格が跳ね上がり、帯域の太い通常APU機との価格差が酷い。しかもNPUでLLMを回すソフトウェア環境はまだ発展途上で、Ollamaやllama.cppの成熟度ではiGPU（780M）経由の方が確実です。「NPU搭載」という看板に何万円も払うより、帯域と容量にお金を使う方が、ローカルLLM用途では合理的です。</p>
+<h3>ACEMAGIC F5Aの構成と購入記録</h3>
+<table class="report-table">
+<thead><tr><th>項目</th><th>内容（販売ページ確認）</th></tr></thead>
+<tbody>
+<tr><td>CPU</td><td>AMD Ryzen 7 H 255（Zen4、8コア/16スレッド、最大4.9GHz、NPU非搭載）</td></tr>
+<tr><td>GPU</td><td>AMD Radeon 780M</td></tr>
+<tr><td>メモリ</td><td><b>32GB LPDDR5オンボード（増設不可）</b></td></tr>
+<tr><td>ストレージ</td><td>1TB NVMe SSD（M.2 2280スロット3基）</td></tr>
+<tr><td>端子</td><td>USB4×2（40Gbps）、OCuLink（外付けGPU可）、HDMI 2.1、DP 2.1、4画面8K対応</td></tr>
+<tr><td>ネットワーク</td><td>デュアル2.5G LAN、Wi-Fi 6E、Bluetooth 5.2</td></tr>
+<tr><td>OS・保証</td><td>Windows 11 Pro、保証1年</td></tr>
+<tr><td>サイズ</td><td>130×130×62mm、約650g</td></tr>
+</tbody>
+</table>
+<p>購入記録は運営者の一次情報です。2026年12月9日深夜、楽天スーパーSALE期間中に楽天市場のyundoostoreで32GB+1TBモデルを<b>104,220円・送料無料</b>で購入し、獲得予定ポイントは7,654ポイント。ポイント込みの実質は<b>約96,566円</b>です。買い回りはしていないので、マラソン系の上乗せなしでこの価格でした。配送は12月11日予定です。</p>
+<p>比較すると、Amazonブラックフライデー時の同構成（32GB+1TB）は119,998円でした（二次情報）。今回は楽天の方が1万5千円以上安く、ポイントも付きました。セールと経済圏で結論が変わる典型例です。</p>
+<h3>同格機との比較</h3>
+<table class="report-table">
+<thead><tr><th>機種</th><th>メモリ</th><th>理論帯域</th><th>価格（確認時点・性質）</th></tr></thead>
+<tbody>
+<tr><td><b>ACEMAGIC F5A（H 255）</b></td><td>32GB LPDDR5オンボード</td><td>約102GB/s</td><td><b>104,220円・実質約96,566円（購入記録・一次情報）</b></td></tr>
+<tr><td>Beelink SER9 Pro+（H 255）</td><td>32GB LPDDR5Xオンボード</td><td>約102GB/s級</td><td>海外$839（二次情報）。同格だが国内流通が薄い</td></tr>
+<tr><td>MINISFORUM AI X1-255</td><td>32GB DDR5 SO-DIMM</td><td>約90GB/s</td><td>価格未確認。同じCPUでも帯域で劣る</td></tr>
+<tr><td>GMKtec K16（7735HS）</td><td>32GB LPDDR5オンボード</td><td>約102GB/s級</td><td>94,599円（2026-11-28直接確認）／86,449円（12-02二次情報）。安いがGPUが680Mで一世代前</td></tr>
+<tr><td>GMKtec EVO-X2</td><td>96GB LPDDR5X</td><td>別クラス</td><td>BF時218,585円（二次情報）。70B級を狙うならこちらだが価格も別クラス</td></tr>
+</tbody>
+</table>
+<p>同格のBeelink SER9 Pro+はスペック上は互角ですが、国内で安定して買える流通が薄く、価格も海外$839（二次情報）とF5Aの実質価格より高い。MINISFORUM AI X1-255はメモリ交換ができる代わりにDDR5 SO-DIMMで帯域が約1割落ちます。GMKtec K16は帯域こそ同級ですが、GPUが680MでCPUも一世代前。国内で今買える範囲では、F5A 32GBが帯域・容量・価格のバランスで一番きれいに収まります。</p>
+<h3>注意点</h3>
+<ul class="report-points">
+<li><b>メモリはオンボードで増設不可。</b>24GBモデルとの価格差で迷ったら、ローカルLLM用途では32GBを選んでください。載せられるモデルサイズがそのまま変わります。</li>
+<li><b>保証は1年</b>です。AceMagic/NiPoGi系は故障時に返品・返金対応を受けた実績が運営者にもありますが、長期保証ではありません。自己責任の範囲でどうぞ。</li>
+<li><b>トークン速度はまだ予測です。</b>実機到着後にOllama等で実測し、この記事に追記します。予測と実測を混同しないのが価格ノートの約束です。</li>
+<li>価格はセール期間中の購入記録です。通常価格や他店価格は購入前に販売ページで構成（32GB+1TBかどうか）を必ず照合してください。24GBモデルの表示価格に釣られないこと。</li>
+</ul>
+<h3>購入リンク</h3>
+<ul class="report-points">
+<li><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FACEMAGIC%2520F5A%2520H255%252032GB%2F&link_type=text" target="_blank" rel="nofollow sponsored noopener">ACEMAGIC F5A H255 32GB（楽天市場で探す）</a></li>
+<li><a href="https://www.amazon.co.jp/s?k=ACEMAGIC%20F5A%20Ryzen%207%20H%20255%2032GB&tag=noc2-22" target="_blank" rel="nofollow sponsored noopener">ACEMAGIC F5A Ryzen 7 H 255 32GB（Amazonで探す）</a></li>
+<li><a href="https://px.a8.net/svt/ejp?a8mat=4BIMKV+G0X1YQ+5W12+60H7M" target="_blank" rel="nofollow sponsored noopener">GMKtec公式ストア（K16・EVO-X2はこちら。A8経由で3,000円割引・公式ストア表示）</a></li>
+<li><a href="https://px.a8.net/svt/ejp?a8mat=4BIMKX+4BE5O2+5O6K+5Z6WY" target="_blank" rel="nofollow sponsored noopener">MINISFORUM公式ストア</a></li>
+</ul>
+<p>※価格は2026年12月9日深夜の購入記録（一次情報）と、各行に明記した時点・性質の情報です。ポイント込み実質価格は運営者の獲得予定ポイントで計算しており、経済圏により変わります。帯域とトークン速度は理論値・概算で、実測は到着後に追記します。当記事はアフィリエイト広告を含む場合があります。Amazonのアソシエイトとして、価格ノートは適格販売により収入を得ています。</p>
+</div>
+</section>
+
+<p style="margin:26px 0 40px"><a href="../index.html#articles">← 読みもの一覧に戻る</a>｜<a href="../index.html">価格ノート トップへ</a></p>
+<p style="margin:0 0 40px;font-size:12.5px"><a href="../about.html">運営者情報・広告表記・プライバシーポリシー</a></p>
+</main>
+</body>
+</html>
