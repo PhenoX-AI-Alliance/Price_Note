@@ -1,5 +1,24 @@
 [
   {
+    "slug": "minisforum-deg2-egpu-dock-review",
+    "filename": "2026-12-12_minisforum-deg2-egpu-dock-review.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-12_minisforum-deg2-egpu-dock-review.html",
+    "title": "MINISFORUM DEG2は買いか？外付けGPUドックのロマンと現実的な落とし穴",
+    "category": "PCパーツ・ガジェット",
+    "summary": "ミニPCのグラフィック性能を劇的に引き上げる「MINISFORFORM DEG2」。OCuLinkとThunderbolt 5対応という夢の拡張性を持つ一方で、電源別売りや配線の複雑さといった「覚悟」が必要な一面も。後悔しないための選び方を徹底解説します。",
+    "tags": [
+      "MINISFORUM",
+      "eGPU",
+      "ミニPC",
+      "OCuLink",
+      "Thunderbolt5"
+    ],
+    "image_rel": "assets/2026-12-12_minisforum-deg2-egpu-dock-review.jpg",
+    "published_date": "2026-12-12",
+    "published_at": "2026-12-12 03:14:11",
+    "products_count": 3
+  },
+  {
     "slug": "raspberry-pi-5-llm-reality-check",
     "filename": "2026-12-12_raspberry-pi-5-llm-reality-check.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-12_raspberry-pi-5-llm-reality-check.html",
