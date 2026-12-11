@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-best-selection",
+    "filename": "2026-12-12_mini-pc-local-llm-best-selection.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-12_mini-pc-local-llm-best-selection.html",
+    "title": "ローカルLLMを動かすミニPCの現実解：32GBメモリ・NPU・価格で選ぶベストバイ3選",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "クラウドの料金やプライバシーを気にせず、手元でAIを動かしたい。そんなニーズに応える「32GBメモリ搭載ミニPC」の決定版を比較。拡張性のMINISFORUM、静音のBeelink、安定のMac mini M4から、あなたの用途に最適な1台を見つけましょう。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen",
+      "Apple M4",
+      "AIガジェット"
+    ],
+    "image_rel": "assets/2026-12-12_mini-pc-local-llm-best-selection.jpg",
+    "published_date": "2026-12-12",
+    "published_at": "2026-12-12 04:29:56",
+    "products_count": 3
+  },
+  {
     "slug": "minisforum-deg2-egpu-dock-review",
     "filename": "2026-12-12_minisforum-deg2-egpu-dock-review.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-12_minisforum-deg2-egpu-dock-review.html",
