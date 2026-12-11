@@ -1,5 +1,24 @@
 [
   {
+    "slug": "raspberry-pi-5-llm-reality-check",
+    "filename": "2026-12-12_raspberry-pi-5-llm-reality-check.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-12_raspberry-pi-5-llm-reality-check.html",
+    "title": "Raspberry Pi 5でローカルLLMは動く？AI HAT+と実力、ミニPCとの現実的な比較",
+    "category": "PCパーツ・ガジェット",
+    "summary": "Raspberry Pi 5でローカルLLMを動かすのは実用的か？価格高騰する16GBモデルの現状とAI HAT+の役割、そしてミニPCと比較した際の本当の適正用途を正直に解説します。",
+    "tags": [
+      "RaspberryPi5",
+      "ローカルLLM",
+      "ミニPC",
+      "スマートホーム",
+      "ガジェットレビュー"
+    ],
+    "image_rel": "assets/2026-12-12_raspberry-pi-5-llm-reality-check.jpg",
+    "published_date": "2026-12-12",
+    "published_at": "2026-12-12 02:08:04",
+    "products_count": 3
+  },
+  {
     "slug": "smart-lighting-hue-vs-tapo-switchbot",
     "filename": "2026-12-12_smart-lighting-hue-vs-tapo-switchbot.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-12_smart-lighting-hue-vs-tapo-switchbot.html",
