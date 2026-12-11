@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-memory-guide",
+    "filename": "2026-12-12_mini-pc-local-llm-memory-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-12_mini-pc-local-llm-memory-guide.html",
+    "title": "メモリ高騰に負けるな！ローカルLLM用ミニPC選び：32GB/64GB構成の現実解と失敗しない買い方",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "メモリ価格が高騰する今、ローカルLLM環境の構築は一筋縄ではいきません。ベアボーン選びの罠を回避し、32GB・64GB構成で後悔しないための「本当に使える」3機種を徹底比較。静音性、拡張性、推論速度の観点から、あなたの用途に最適な一台を提案します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen",
+      "Mac mini",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-12_mini-pc-local-llm-memory-guide.jpg",
+    "published_date": "2026-12-12",
+    "published_at": "2026-12-12 05:39:35",
+    "products_count": 3
+  },
+  {
     "slug": "mini-pc-local-llm-best-selection",
     "filename": "2026-12-12_mini-pc-local-llm-best-selection.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-12_mini-pc-local-llm-best-selection.html",
