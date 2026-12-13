@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-guide",
+    "filename": "2026-12-13_local-llm-mini-pc-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-13_local-llm-mini-pc-guide.html",
+    "title": "24時間ローカルLLMを動かすミニPC選び｜発熱・電気代・メモリ32GBの壁を突破する最適解",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "自分専用のAI母艦を構築したい。そんな願いを叶えるミニPC選びの現実を徹底解説。カタログスペックに惑わされない、メモリ容量・熱対策・電気代・拡張性のリアルな判断基準を伝えます。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "AI母艦",
+      "Mac mini",
+      "MINISFORUM"
+    ],
+    "image_rel": "assets/2026-12-13_local-llm-mini-pc-guide.jpg",
+    "published_date": "2026-12-13",
+    "published_at": "2026-12-13 11:54:16",
+    "products_count": 3
+  },
+  {
     "slug": "local-llm-mini-pc-comparison-mac-vs-windows",
     "filename": "2026-12-13_local-llm-mini-pc-comparison-mac-vs-windows.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-13_local-llm-mini-pc-comparison-mac-vs-windows.html",
