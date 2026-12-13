@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-hardware-selection-guide",
+    "filename": "2026-12-14_local-llm-hardware-selection-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_local-llm-hardware-selection-guide.html",
+    "title": "ローカルLLM環境の現実解｜スペック表の数字に騙されないための失敗しない選び方",
+    "category": "PCパーツ・ガジェット",
+    "summary": "「AI対応」の文字だけで選んでいませんか？ローカルLLM環境構築で後悔しないために、Raspberry Piから高性能ミニPCまで、実運用における推論速度とコストの現実を徹底比較。カタログスペックの裏側にある真実を解説します。",
+    "tags": [
+      "ローカルLLM",
+      "ミニPC",
+      "Raspberry Pi",
+      "AIハードウェア",
+      "ガジェットレビュー"
+    ],
+    "image_rel": "assets/2026-12-14_local-llm-hardware-selection-guide.jpg",
+    "published_date": "2026-12-14",
+    "published_at": "2026-12-14 01:21:54",
+    "products_count": 3
+  },
+  {
     "slug": "smartphone-storage-magsafe-ssd-vs-card-reader",
     "filename": "2026-12-14_smartphone-storage-magsafe-ssd-vs-card-reader.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_smartphone-storage-magsafe-ssd-vs-card-reader.html",
