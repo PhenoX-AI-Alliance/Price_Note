@@ -1,5 +1,24 @@
 [
   {
+    "slug": "raspberry-pi-5-local-llm-guide",
+    "filename": "2026-12-14_raspberry-pi-5-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_raspberry-pi-5-local-llm-guide.html",
+    "title": "Raspberry Pi 5でローカルLLMは動く？AI HAT+の現実と失敗しないための「最適解」",
+    "category": "PCパーツ・ガジェット",
+    "summary": "Raspberry Pi 5とAI HAT+でローカルLLM環境を構築したい。しかし、スペックだけで選ぶと後悔します。本記事では、最新の価格動向を踏まえ、8GB/16GBモデルの実力と、より賢い「中古ミニPC」という現実的な選択肢を徹底比較します。",
+    "tags": [
+      "Raspberry Pi 5",
+      "ローカルLLM",
+      "AI HAT+",
+      "ミニPC",
+      "スマートホーム"
+    ],
+    "image_rel": "assets/2026-12-14_raspberry-pi-5-local-llm-guide.jpg",
+    "published_date": "2026-12-14",
+    "published_at": "2026-12-14 07:21:19",
+    "products_count": 4
+  },
+  {
     "slug": "keyboard-comparison-hhkb-mx-keys-keychron",
     "filename": "2026-12-14_keyboard-comparison-hhkb-mx-keys-keychron.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_keyboard-comparison-hhkb-mx-keys-keychron.html",
