@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-memory-guide",
+    "filename": "2026-12-13_mini-pc-local-llm-memory-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-13_mini-pc-local-llm-memory-guide.html",
+    "title": "ミニPCでローカルLLMは動く？32GBモデルの限界と後悔しない選び方",
+    "category": "PCパーツ・ガジェット",
+    "summary": "「デスクを占領せずにAIを動かしたい」その夢、ミニPCで実現できます。しかし、メモリ容量や熱設計を誤ると、購入直後に“使い物にならない”事態に。32GBモデルの現実と、失敗しないための3モデル比較を徹底解説します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "AI開発",
+      "Beelink",
+      "Minisforum"
+    ],
+    "image_rel": "assets/2026-12-13_mini-pc-local-llm-memory-guide.jpg",
+    "published_date": "2026-12-13",
+    "published_at": "2026-12-13 23:34:42",
+    "products_count": 3
+  },
+  {
     "slug": "mini-pc-barebone-vs-prebuilt-cost-analysis",
     "filename": "2026-12-13_mini-pc-barebone-vs-prebuilt-cost-analysis.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-13_mini-pc-barebone-vs-prebuilt-cost-analysis.html",
