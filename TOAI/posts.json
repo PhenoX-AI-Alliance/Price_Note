@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-vs-mac-mini-local-llm-32gb",
+    "filename": "2026-12-14_mini-pc-vs-mac-mini-local-llm-32gb.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_mini-pc-vs-mac-mini-local-llm-32gb.html",
+    "title": "DDR5高騰の今、32GBミニPCとM6 Mac miniでローカルLLMを動かす現実解",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "メモリ価格が高騰する中、ローカルLLM環境の構築は「32GB」がひとつの境界線です。Apple M6 Mac miniか、コスパ重視のWindowsミニPCか。失敗しないための選び方と、後悔しないための落とし穴を徹底解説します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "Windows PC",
+      "AI環境構築"
+    ],
+    "image_rel": "assets/2026-12-14_mini-pc-vs-mac-mini-local-llm-32gb.jpg",
+    "published_date": "2026-12-14",
+    "published_at": "2026-12-14 15:53:41",
+    "products_count": 3
+  },
+  {
     "slug": "philips-hue-vs-switchbot-vs-tapo-smart-lighting",
     "filename": "2026-12-14_philips-hue-vs-switchbot-vs-tapo-smart-lighting.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_philips-hue-vs-switchbot-vs-tapo-smart-lighting.html",
