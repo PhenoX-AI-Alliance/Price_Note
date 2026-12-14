@@ -1,5 +1,24 @@
 [
   {
+    "slug": "ryzen-mini-pc-local-llm-comparison",
+    "filename": "2026-12-14_ryzen-mini-pc-local-llm-comparison.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_ryzen-mini-pc-local-llm-comparison.html",
+    "title": "Ryzen 7搭載ミニPCでローカルLLMを動かす！実力派3機種の速度・静音性比較レビュー",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "OllamaやGemmaなどのローカルLLMを、デスク上のミニPCで動かす。Ryzen 7搭載のMinisforum、GMKtec、Beelinkの3機種を徹底比較。拡張性・コスパ・静音性のどれを取るべきか、後悔しないための選び方を伝えます。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen",
+      "AI PC",
+      "ガジェットレビュー"
+    ],
+    "image_rel": "assets/2026-12-14_ryzen-mini-pc-local-llm-comparison.jpg",
+    "published_date": "2026-12-14",
+    "published_at": "2026-12-14 22:13:51",
+    "products_count": 3
+  },
+  {
     "slug": "thunderbolt-5-ssd-vs-mini-pc-heat-management",
     "filename": "2026-12-14_thunderbolt-5-ssd-vs-mini-pc-heat-management.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_thunderbolt-5-ssd-vs-mini-pc-heat-management.html",
