@@ -1,5 +1,24 @@
 [
   {
+    "slug": "ryzen-mini-pc-local-llm-guide",
+    "filename": "2026-12-14_ryzen-mini-pc-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_ryzen-mini-pc-local-llm-guide.html",
+    "title": "中古RyzenミニPCはローカルLLM入門にアリかナシか？主要3モデルと経済圏別最安値",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "メモリ高騰の2026年、型落ちRyzen 7000番台ミニPCでローカルLLMはどこまで動くのか。MINISFORUM、Beelink、GMKtecの3モデル比較と、賢い経済圏別の選び方を本音で解説します。",
+    "tags": [
+      "MiniPC",
+      "Ryzen",
+      "ローカルLLM",
+      "自作PC",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-14_ryzen-mini-pc-local-llm-guide.jpg",
+    "published_date": "2026-12-14",
+    "published_at": "2026-12-14 23:27:55",
+    "products_count": 3
+  },
+  {
     "slug": "local-llm-mini-pc-lifestyle",
     "filename": "2026-12-14_local-llm-mini-pc-lifestyle.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_local-llm-mini-pc-lifestyle.html",
