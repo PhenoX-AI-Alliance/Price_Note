@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-comparison-m4-vs-ryzen",
+    "filename": "2026-12-15_local-llm-mini-pc-comparison-m4-vs-ryzen.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-15_local-llm-mini-pc-comparison-m4-vs-ryzen.html",
+    "title": "ローカルLLM用ミニPC選び：Mac mini M4かRyzen AIか？実測速度とメモリ帯域の現実解",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "「自分だけのAI」をデスクに。カタログスペックのNPU性能に惑わされない、ローカルLLM実行におけるメモリ帯域と拡張性の真実を徹底比較。Mac mini M4、Beelink、MINISFORUMから、あなたの用途に最適な1台を導き出します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Mac mini M4",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-15_local-llm-mini-pc-comparison-m4-vs-ryzen.jpg",
+    "published_date": "2026-12-15",
+    "published_at": "2026-12-15 08:38:21",
+    "products_count": 3
+  },
+  {
     "slug": "smart-home-setup-guide-alexa-vs-google",
     "filename": "2026-12-15_smart-home-setup-guide-alexa-vs-google.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-15_smart-home-setup-guide-alexa-vs-google.html",
