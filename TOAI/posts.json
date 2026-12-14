@@ -1,5 +1,24 @@
 [
   {
+    "slug": "minipc-llm-nvme-ssd-thermal-guide",
+    "filename": "2026-12-14_minipc-llm-nvme-ssd-thermal-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_minipc-llm-nvme-ssd-thermal-guide.html",
+    "title": "ミニPCのLLM速度が落ちる原因はSSD？発熱とDRAMで見極める失敗しないストレージ選び",
+    "category": "PCパーツ・ガジェット",
+    "summary": "ローカルLLMのモデル読み込みが遅い、書き込み中に速度が落ちる……その原因はSSDの熱とDRAM不足かもしれません。ミニPC環境で後悔しないための、高速外付けケースとハイエンドSSDの選び方をプロの視点で解説します。",
+    "tags": [
+      "ミニPC",
+      "NVMe SSD",
+      "ローカルLLM",
+      "外付けケース",
+      "ガジェットレビュー"
+    ],
+    "image_rel": "assets/2026-12-14_minipc-llm-nvme-ssd-thermal-guide.jpg",
+    "published_date": "2026-12-14",
+    "published_at": "2026-12-14 20:19:06",
+    "products_count": 3
+  },
+  {
     "slug": "65w-gan-charger-silicon-cable-guide",
     "filename": "2026-12-14_65w-gan-charger-silicon-cable-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-14_65w-gan-charger-silicon-cable-guide.html",
