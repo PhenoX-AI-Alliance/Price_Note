@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-vs-mac-mini-local-llm-guide",
+    "filename": "2026-12-16_mini-pc-vs-mac-mini-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_mini-pc-vs-mac-mini-local-llm-guide.html",
+    "title": "Ryzen AI vs M6 Mac mini｜ローカルLLM用ミニPC選びで後悔しないための「メモリ帯域」と「実質価格」の正解",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "生成AIをオフラインで動かす「ローカルLLM」環境。スペック表の数字だけで選ぶと、メモリ不足や速度不足で後悔します。Ryzen搭載ミニPCとM6 Mac mini、どちらがあなたのAIライフに最適か、実測性能とコストの観点から徹底比較します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "Ryzen AI",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-16_mini-pc-vs-mac-mini-local-llm-guide.jpg",
+    "published_date": "2026-12-16",
+    "published_at": "2026-12-16 05:43:49",
+    "products_count": 3
+  },
+  {
     "slug": "desk-setup-docking-station-guide",
     "filename": "2026-12-16_desk-setup-docking-station-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_desk-setup-docking-station-guide.html",
