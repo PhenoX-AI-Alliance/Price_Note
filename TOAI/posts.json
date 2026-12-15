@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-vs-mac-mini-m6-local-llm",
+    "filename": "2026-12-16_mini-pc-vs-mac-mini-m6-local-llm.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_mini-pc-vs-mac-mini-m6-local-llm.html",
+    "title": "GPUなしミニPC vs M6 Mac mini｜ローカルLLMを快適に動かすための「メモリ帯域」選び",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "高騰するGPUの価格に代わる、ミニPCでのローカルLLM運用。スペック表のCPU性能ではなく「メモリ帯域」こそが推論速度の鍵を握ります。Mac mini M6とWindows系ミニPC、どちらがあなたのAI母艦にふさわしいのか、実用性とコストの観点から徹底比較します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "AI PC",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-16_mini-pc-vs-mac-mini-m6-local-llm.jpg",
+    "published_date": "2026-12-16",
+    "published_at": "2026-12-16 02:12:08",
+    "products_count": 3
+  },
+  {
     "slug": "smart-lock-comparison-switchbot-sesame-qrio",
     "filename": "2026-12-16_smart-lock-comparison-switchbot-sesame-qrio.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_smart-lock-comparison-switchbot-sesame-qrio.html",
