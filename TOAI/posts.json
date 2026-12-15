@@ -1,5 +1,24 @@
 [
   {
+    "slug": "ryzen-mini-pc-local-llm-guide",
+    "filename": "2026-12-15_ryzen-mini-pc-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-15_ryzen-mini-pc-local-llm-guide.html",
+    "title": "中古Ryzen 7000番台ミニPCはローカルLLM入門にアリか？失敗しない選び方と3モデル比較",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "クラウド不要の自分専用AI環境。Ryzen 7000番台搭載ミニPCは、Radeon 780Mの性能によりローカルLLM入門機として現実的な選択肢です。しかし、ベアボーンの罠やメモリ容量、保証リスクなど、安さの裏に潜む注意点も。失敗しないための比較と選び方を解説します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen",
+      "AI環境構築",
+      "ガジェットレビュー"
+    ],
+    "image_rel": "assets/2026-12-15_ryzen-mini-pc-local-llm-guide.jpg",
+    "published_date": "2026-12-15",
+    "published_at": "2026-12-15 12:48:42",
+    "products_count": 3
+  },
+  {
     "slug": "keyboard-sound-damping-comparison",
     "filename": "2026-12-15_keyboard-sound-damping-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-15_keyboard-sound-damping-comparison.html",
