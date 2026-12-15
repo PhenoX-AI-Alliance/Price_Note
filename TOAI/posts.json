@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-selection-guide",
+    "filename": "2026-12-16_local-llm-mini-pc-selection-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_local-llm-mini-pc-selection-guide.html",
+    "title": "ミニPCでローカルLLMを動かす現実解：メモリ帯域とNPU・iGPUで後悔しない選び方",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "「自分の手元でAIを動かしたい」その夢、ミニPCで実現できます。しかし、安易なスペック選びはメモリ不足の絶望を招きます。本記事では、MINISFORUM、Beelink、Apple Mac miniの3機種を徹底比較。後悔しないためのメモリ帯域と拡張性の選び方をプロの…",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Mac mini",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-16_local-llm-mini-pc-selection-guide.jpg",
+    "published_date": "2026-12-16",
+    "published_at": "2026-12-16 04:35:07",
+    "products_count": 3
+  },
+  {
     "slug": "echo-show-8-vs-google-nest-hub-comparison",
     "filename": "2026-12-16_echo-show-8-vs-google-nest-hub-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_echo-show-8-vs-google-nest-hub-comparison.html",
