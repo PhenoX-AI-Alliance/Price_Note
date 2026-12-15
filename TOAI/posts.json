@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-comparison-guide",
+    "filename": "2026-12-15_mini-pc-local-llm-comparison-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-15_mini-pc-local-llm-comparison-guide.html",
+    "title": "ミニPCでローカルLLMは動く？スペック表のTOPSに騙されない選び方と実測の現実",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "カタログのAIスコア（TOPS）だけでミニPCを選んでいませんか？ローカルLLMの生成速度を左右するのはNPUではなく「メモリ帯域」です。最新のRyzen AI搭載機からIntel Core Ultra機まで、失敗しないための選び方と3機種の徹底比較をお届けします。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "AI PC",
+      "ガジェットレビュー"
+    ],
+    "image_rel": "assets/2026-12-15_mini-pc-local-llm-comparison-guide.jpg",
+    "published_date": "2026-12-15",
+    "published_at": "2026-12-15 20:15:15",
+    "products_count": 3
+  },
+  {
     "slug": "thunderbolt-5-ssd-case-guide-2",
     "filename": "2026-12-15_thunderbolt-5-ssd-case-guide-2.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-15_thunderbolt-5-ssd-case-guide-2.html",
