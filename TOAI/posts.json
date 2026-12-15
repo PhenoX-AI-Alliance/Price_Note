@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-guide-2024",
+    "filename": "2026-12-15_mini-pc-local-llm-guide-2024.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-15_mini-pc-local-llm-guide-2024.html",
+    "title": "DDR5高騰の今、32GBミニPCでローカルLLMを動かす現実的な予算と狙い目3機種",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "メモリ価格高騰により、ミニPCでのローカルLLM環境構築は「後からの増設」が難しくなっています。本記事では、Mac mini M6、MINISFORUM、Beelinkの3機種を徹底比較。失敗しないための選び方と、今の予算で後悔しないための最適解を提示します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "AI環境構築",
+      "Mac mini",
+      "Ryzen"
+    ],
+    "image_rel": "assets/2026-12-15_mini-pc-local-llm-guide-2024.jpg",
+    "published_date": "2026-12-15",
+    "published_at": "2026-12-15 11:06:46",
+    "products_count": 3
+  },
+  {
     "slug": "m6-mac-mini-vs-ryzen-minipc-buying-guide",
     "filename": "2026-12-15_m6-mac-mini-vs-ryzen-minipc-buying-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-15_m6-mac-mini-vs-ryzen-minipc-buying-guide.html",
