@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-selection-guide",
+    "filename": "2026-12-17_local-llm-mini-pc-selection-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-17_local-llm-mini-pc-selection-guide.html",
+    "title": "ローカルLLMを24時間動かすミニPC選び：M6 Mac mini vs Ryzen機、失敗しない現実解",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "自宅にAIサーバーを構築したい。でも発熱や電気代、メモリ不足が心配……。2026年の最新市場を踏まえ、Mac mini M6からRyzen搭載機まで、用途・予算別に「本当に買うべき一台」を本音で比較・検証します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "Beelink",
+      "AIサーバー"
+    ],
+    "image_rel": "assets/2026-12-17_local-llm-mini-pc-selection-guide.jpg",
+    "published_date": "2026-12-17",
+    "published_at": "2026-12-17 07:01:04",
+    "products_count": 3
+  },
+  {
     "slug": "docking-station-comparison-anker-belkin-sanwa",
     "filename": "2026-12-17_docking-station-comparison-anker-belkin-sanwa.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-17_docking-station-comparison-anker-belkin-sanwa.html",
