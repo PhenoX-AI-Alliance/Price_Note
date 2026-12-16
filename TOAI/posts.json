@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-vs-mac-mini",
+    "filename": "2026-12-16_local-llm-mini-pc-vs-mac-mini.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_local-llm-mini-pc-vs-mac-mini.html",
+    "title": "ローカルLLMを24時間動かす！ミニPC vs Mac mini 徹底比較：発熱・騒音・電気代の現実解",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "プライバシーを守りつつAIを常駐させたい。そんなローカルLLM環境構築の鍵は、スペック表ではなく「発熱・騒音・電気代」の現実を知ることです。Ryzen搭載ミニPCとMac mini、どちらがあなたのAIライフに最適か、本音で比較・検証します。",
+    "tags": [
+      "ミニPC",
+      "Mac mini",
+      "ローカルLLM",
+      "AIハードウェア",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-16_local-llm-mini-pc-vs-mac-mini.jpg",
+    "published_date": "2026-12-16",
+    "published_at": "2026-12-16 15:19:24",
+    "products_count": 2
+  },
+  {
     "slug": "mini-pc-barebone-vs-complete-model-guide",
     "filename": "2026-12-16_mini-pc-barebone-vs-complete-model-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_mini-pc-barebone-vs-complete-model-guide.html",
