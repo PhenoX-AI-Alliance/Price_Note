@@ -1,5 +1,24 @@
 [
   {
+    "slug": "ryzen-7000-mini-pc-local-llm-guide",
+    "filename": "2026-12-16_ryzen-7000-mini-pc-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_ryzen-7000-mini-pc-local-llm-guide.html",
+    "title": "中古Ryzen 7000番台ミニPCはローカルLLM入門にアリか？メモリ帯域と実運用の真実",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "高騰するメモリ価格の中、型落ちのRyzen 7000番台ミニPCがローカルLLMの入門機として注目されています。Radeon 780Mの性能や拡張性、実際の推論速度から、後悔しないための選び方と賢い買い方を徹底検証。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen",
+      "AI入門",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-16_ryzen-7000-mini-pc-local-llm-guide.jpg",
+    "published_date": "2026-12-16",
+    "published_at": "2026-12-16 11:48:48",
+    "products_count": 3
+  },
+  {
     "slug": "alexa-vs-google-home-smart-home-guide",
     "filename": "2026-12-16_alexa-vs-google-home-smart-home-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_alexa-vs-google-home-smart-home-guide.html",
