@@ -1,5 +1,24 @@
 [
   {
+    "slug": "raspberry-pi-5-llm-vs-mini-pc",
+    "filename": "2026-12-16_raspberry-pi-5-llm-vs-mini-pc.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_raspberry-pi-5-llm-vs-mini-pc.html",
+    "title": "Raspberry Pi 5でローカルLLMは動く？16GB・AI HAT+の罠と賢い選び方",
+    "category": "PCパーツ・ガジェット",
+    "summary": "Raspberry Pi 5の16GBモデルやAI HAT+は、果たしてローカルLLMの解なのか？スペック表では見えないメモリ帯域の壁や価格高騰の現実、そしてN100搭載ミニPCとの比較から、失敗しないための「賢い選択」を徹底検証します。",
+    "tags": [
+      "Raspberry Pi",
+      "ローカルLLM",
+      "スマートホーム",
+      "エッジAI",
+      "ミニPC"
+    ],
+    "image_rel": "assets/2026-12-16_raspberry-pi-5-llm-vs-mini-pc.jpg",
+    "published_date": "2026-12-16",
+    "published_at": "2026-12-16 09:58:02",
+    "products_count": 3
+  },
+  {
     "slug": "magsafe-smartphone-stand-guide",
     "filename": "2026-12-16_magsafe-smartphone-stand-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-16_magsafe-smartphone-stand-guide.html",
