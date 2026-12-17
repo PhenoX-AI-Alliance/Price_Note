@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-comparison",
+    "filename": "2026-12-17_local-llm-mini-pc-comparison.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-17_local-llm-mini-pc-comparison.html",
+    "title": "ミニPCでローカルLLMは動く？Core Ultra・Ryzen・Mac miniの現実解を徹底比較",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "高価なGPUなしでローカルLLM環境を構築したい方へ。Ryzen AI、Apple Silicon、Intel Core i9搭載ミニPCの3モデルを実用目線で比較。メモリの壁や騒音、拡張性の落とし穴を避け、後悔しない1台を選ぶための現実的なガイドです。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Apple Silicon",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-17_local-llm-mini-pc-comparison.jpg",
+    "published_date": "2026-12-17",
+    "published_at": "2026-12-17 10:38:35",
+    "products_count": 3
+  },
+  {
     "slug": "matter-switchbot-philips-hue-integration-guide",
     "filename": "2026-12-17_matter-switchbot-philips-hue-integration-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-17_matter-switchbot-philips-hue-integration-guide.html",
