@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-vs-mac-mini-guide",
+    "filename": "2026-12-18_local-llm-mini-pc-vs-mac-mini-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-18_local-llm-mini-pc-vs-mac-mini-guide.html",
+    "title": "ローカルLLMはミニPCで動く？Ryzen AI・Mac mini M5 Proの現実的な選択肢と失敗しないメモリ選び",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "「手元でAIを動かしたい」その夢、スペック選びを間違えると後悔します。メモリ容量・帯域・発熱のリアルな課題を整理し、BeelinkやMac mini、最新Ryzen AI搭載機から、あなたの用途に最適な一台を見極めるための判断基準を提示します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Mac mini",
+      "AI環境構築"
+    ],
+    "image_rel": "assets/2026-12-18_local-llm-mini-pc-vs-mac-mini-guide.jpg",
+    "published_date": "2026-12-18",
+    "published_at": "2026-12-18 04:42:49",
+    "products_count": 4
+  },
+  {
     "slug": "flexispot-e7-vs-fixed-desk-comparison",
     "filename": "2026-12-18_flexispot-e7-vs-fixed-desk-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-18_flexispot-e7-vs-fixed-desk-comparison.html",
