@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-guide-2024",
+    "filename": "2026-12-18_local-llm-mini-pc-guide-2024.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-18_local-llm-mini-pc-guide-2024.html",
+    "title": "DDR5高騰に負けない！ローカルLLM用32GBミニPC選び：失敗しないためのベストバイ3選",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "メモリ価格が高騰する今、ローカルLLM環境を構築するための「32GB構成」のミニPC選びは一筋縄ではいきません。ベアボーンの罠を避け、拡張性や静音性、コスパの観点から後悔しないための最新モデル3選を徹底比較します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen",
+      "Mac mini",
+      "AIガジェット"
+    ],
+    "image_rel": "assets/2026-12-18_local-llm-mini-pc-guide-2024.jpg",
+    "published_date": "2026-12-18",
+    "published_at": "2026-12-18 02:53:15",
+    "products_count": 3
+  },
+  {
     "slug": "minisforum-deg2-egpu-review",
     "filename": "2026-12-18_minisforum-deg2-egpu-review.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-18_minisforum-deg2-egpu-review.html",
