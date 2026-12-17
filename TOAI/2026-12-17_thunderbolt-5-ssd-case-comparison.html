@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="ミニPCやMacの容量不足を解消する、最新のThunderbolt 5対応SSDケース。爆速なORICO X50と安定のTerraMaster、どちらがあなたの環境に最適か？熱対策や失敗しない選び方をプロの視点で解説します。">
+<link rel="icon" href="data:,">
+<title>Thunderbolt 5外付けSSDケースは買いか？ORICO・TerraMasterを徹底比較｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>PCパーツ・ガジェット</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">PCパーツ・ガジェット</span>
+    <h1>Thunderbolt 5外付けSSDケースは買いか？ORICO・TerraMasterを徹底比較</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-17</b></span>
+      <span>カテゴリ: <b>PCパーツ・ガジェット</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#Thunderbolt 5</span><span class="tag-chip">#外付けSSD</span><span class="tag-chip">#ミニPC</span><span class="tag-chip">#ストレージ拡張</span><span class="tag-chip">#ORICO</span><span class="tag-chip">#TerraMaster</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-17_thunderbolt-5-ssd-case-comparison.jpg" alt="Thunderbolt 5外付けSSDケースは買いか？ORICO・TerraMasterを徹底比較"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>ミニPCやMacのストレージ容量が足りなくなったとき、本体を買い替えるのではなく外付けケースで拡張したいと考える人は少なくない。近年、最大80Gbpsの転送速度を謳うThunderbolt 5対応のNVMe SSDケースが登場し、内蔵ストレージと変わらない感覚で大容量データを扱える環境が現実になりつつある。</p>
+<p>しかし、これらハイエンドモデルは誰にとっても正解ではない。実売価格や発熱の実態、そして見落としがちな「規格の落とし穴」を整理して、後悔しない選択肢を見つけよう。</p>
+<h2>結論 — 先に言います</h2>
+<p>現在のThunderbolt 5外付けSSDケースは、最先端のスピードをどうしても必要とする動画編集者やクリエイター向けのロマン枠だ。一般的なミニPCの容量不足をコストを抑えて解消したいだけであれば、すぐに飛びつく必要はない。</p>
+<p>今すぐ最新規格が必要でなければ、大型セールの値下がりを待つか、USB4やThunderbolt 4対応モデルを選ぶのが現実的な着地点となる。ただし、動画素材の読み込みや大容量プロジェクトの直接編集において、内蔵SSD並みのレスポンスを外付けで確保したい人にとっては、セール時の価格下落を狙うことで強力な選択肢に化ける。</p>
+<h2>ミニPCの容量不足に悩む人にとっての現実的な選択肢</h2>
+<p>ストレージの空き容量が数ギブバイトを切ると、OSのアップデートや動画編集ソフトのキャッシュ保存に支障が出る。ここで高速な外付けSSDケースは強力な解決策になる。</p>
+<p>特に動画編集で大量の素材を読み込む際や、プロジェクトファイルをそのまま外付けドライブ上で動かすような使い方では、Thunderbolt 5やUSB4の帯域が真価を発揮する。内蔵ストレージの換装が難しいミニPCやノートPCであっても、高速な外付けケースを接続することで作業スペースを劇的に広げられる。</p>
+<p>一方で、用途がWebブラウジングやドキュメント作成中心なら、Thunderbolt 5は過剰投資だ。コストを抑えたいなら、通常のUSB 3.2 Gen2対応ポータブルSSDを選ぶ方が実用的である。</p>
+<p>また、接続するPCのポートがThunderbolt 4までしか対応していない場合、どれほど高価なケースを買っても本来の速度は出ない。手元の環境に合わせた選択が求められる。</p>
+<h2>ORICO X50とTerraMaster D1シリーズの立ち位置</h2>
+<p>現在、市場で注目を集める2つのブランドを比較する。</p>
+<p>ORICO X50は、最大80GbpsのThunderbolt 5に対応するハイエンドモデルだ。定価は2万円台半ばだが、Amazonなどのセール時期には1万円台後半まで値下がりする事例がある。最新規格のスピードをいち早く体感したい層向けだ。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">ORICO X50 Thunderbolt 5 M.2 NVMe SSDケース</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">最大80Gbpsの圧倒的スピードを誇るハイエンドモデル。セール時の価格下落を狙いたい人向け。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 16,000円〜24,000円前後（セール時変動あり）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 最新のThunderbolt 5環境で限界の速度を追求したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FORICO%2520X50%2520Thunderbolt%25205%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=ORICO%20X50%20Thunderbolt%205%20%E3%82%B1%E3%83%BC%E3%82%B9&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DORICO%2520X50%2520Thunderbolt%25205%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<p>一方、TerraMasterはNASメーカーとしての実績があり、D1 SSDシリーズは金属筐体の放熱設計と堅牢性が特徴。USB4やThunderbolt環境において、極端なオーバースペックを避けつつ安定動作を重視するユーザーから支持されている。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">TerraMaster D1 SSD / D1 SSD Plus 外付けケース</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">NASメーカー由来の堅牢な金属筐体で安定動作を重視。USB4やThunderbolt環境に最適。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: セール時割引あり（実売調査中）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 信頼性の高いメーカー製ケースで安全に運用したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FTerraMaster%2520D1%2520SSD%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=TerraMaster%20D1%20SSD%20%E3%82%B1%E3%83%BC%E3%82%B9&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DTerraMaster%2520D1%2520SSD%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>Thunderbolt 5 / 高速外付けSSDケース 比較表</h3>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">ORICO X50</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">TerraMaster D1 SSD</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">TerraMaster D1 SSD Plus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">主な対応規格</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Thunderbolt 5 (最大80Gbps)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Thunderbolt / USB4</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">USB4 (最大40Gbps)</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">参考価格帯</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">セール時1.3万〜1.6万円台</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">実売・セール時割引あり</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">実売・セール時割引あり</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">冷却・放熱設計</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">金属製筐体、サーマルパッド付属</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">堅牢な金属筐体設計</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">堅牢な金属筐体設計</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">強み</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">圧倒的な転送速度</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">安定性とビルドクオリティ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">コスパと汎用性のバランス</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">向いている人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">限界の速度を追求したい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">信頼性を重視する人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">USB4環境で高速化したい人</td>
+</tr>
+</tbody>
+</table></div>
+<h2>避けて通れない熱対策と発熱の実態</h2>
+<p>高速なデータ読み書きを行うと、SSD本体およびケースの表面温度は非常に高くなる。熱がこもると「サーマルスロットリング」が働き、転送速度が急激に低下する。製品仕様上の最大速度が出ない原因は、多くの場合この冷却性能にある。</p>
+<p>多くのケースには放熱用のヒートシンクやサーimalパッドが付属しているが、これらを正しく密着させることが重要だ。夏場の室温が高い環境や通気の悪い場所での運用は避け、デスク上の配置にも配慮が必要だ。</p>
+<h2>スペック表には載らない購入前の落とし穴</h2>
+<p>失敗しないために、以下の3点は必ずチェックしてほしい。</p>
+<ol>
+<li><strong>ホスト側の規格</strong>: 接続するPCがThunderbolt 5に対応しているか？</li>
+<li><strong>SSDの選定</strong>: 安価なDRAMレスSSDは、連続書き込み時に速度が急落する。高速ケースを使うなら、DRAMキャッシュ搭載の信頼できるNVMe SSDをセットで検討すべきだ。</li>
+<li><strong>ケーブルの品質</strong>: 手持ちの適当なUSB-Cケーブルでは、速度が出ないだけでなく接続切れの原因になる。必ず対応規格の高品質なケーブルを使用すること。</li>
+</ol>
+<h2>各種ECモールにおける実質価格の狙い方</h2>
+<p>これらの製品は定価で買うと割高だ。各モールのキャンペーンを賢く利用しよう。</p>
+<ul>
+<li><strong>Amazon</strong>: プライムデーやブラックフライデーでの大幅値引きを狙う。ハイエンドモデルが1万円台半ばになることもある。</li>
+<li><strong>楽天市場</strong>: お買い物マラソンやポイント還元率の高い日（5と0のつく日）を狙う。実質価格ではAmazonより安くなるケースも多い。</li>
+<li><strong>Yahoo!ショッピング</strong>: PayPay経済圏なら、5のつく日や日曜日の還元を活用するのが最も効率的だ。</li>
+</ul>
+<h2>よくある疑問と回答</h2>
+<p><strong>Q. Thunderbolt 5対応ケースに、古いケーブルを挿してもいい？</strong>
+A. 認識はしますが、速度は古い規格の限界まで落ちます。本来のポテンシャルを引き出すには、必ず対応した高品質なケーブルを使用してください。</p>
+<p><strong>Q. 本体が熱くなるのは故障？</strong>
+A. 高速転送時は金属筐体が熱を持つのは正常です。ただし、触れないほどの高熱になる場合は、通気性の良い場所への設置や、サーマルパッドの密着状態を確認してください。</p>
+<p><strong>Q. 事務作業目的でも買う価値はある？</strong>
+A. WordやExcel、写真の保存がメインならオーバースペックです。USB 3.2対応の安価なポータブルSSDの方が、コストパフォーマンスは圧倒的に高いです。</p>
+<h2>まとめ：賢いストレージ拡張計画のために</h2>
+<p>Thunderbolt 5外付けSSDケースは、ミニPCやMacの容量不足を劇的に解消する魅力的な選択肢だ。しかし、その性能を引き出すには「ホスト側の規格」「熱管理」「高品質なSSDとケーブル」という3つの条件が揃う必要がある。</p>
+<p>自身の作業内容と予算を冷静に見極め、セールやポイント還元を賢く活用して、最高の作業環境を手に入れよう。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-12-17_raspberry-pi-5-ai-hat-vs-mini-pc.jpg" alt="Raspberry Pi 5でローカルAIは動く？16GBモデルの罠と失敗しないための現実解"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2026-12-17</span></div><h3>Raspberry Pi 5でローカルAIは動く？16GBモデルの罠と失敗しないための現実解</h3><p>Raspberry Pi 5とAI HAT+でローカルLLMを動かしたい方へ。高騰する16GBモデルの罠や、性能の限界、そして「本当に買うべきはミニPCではないか？」という本音の比較検証をお届けします。</p><a class="read" href="2026-12-17_raspberry-pi-5-ai-hat-vs-mini-pc.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-17_raspberry-pi-5-local-llm-guide.jpg" alt="Raspberry Pi 5でローカルLLMは動く？16GBモデルの価格高騰と失敗しないための現実解"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2026-12-17</span></div><h3>Raspberry Pi 5でローカルLLMは動く？16GBモデルの価格高騰と失敗しないための現実解</h3><p>Raspberry Pi 5でローカルLLMを動かすロマンは、果たして実用的か？高騰する16GBモデルの罠と、AI HAT+の真価、そして後悔しないための「ミニPC」という現実的な選択肢を徹底比較。用途に合わせた賢い買い方を提案します。</p><a class="read" href="2026-12-17_raspberry-pi-5-local-llm-guide.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-17_minipc-egpu-oculink-usb4-reality.jpg" alt="ミニPCに外付けGPUはロマンか実用か？OCuLinkとUSB4対応ドックで挑む現実解"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2026-12-17</span></div><h3>ミニPCに外付けGPUはロマンか実用か？OCuLinkとUSB4対応ドックで挑む現実解</h3><p>ミニPCのグラフィック性能を上げる外付けGPUドックの現実解を検証。OCuLinkやUSB4接続のメリット、配線の手間や電源別売りといったデメリットを正直に解説します。</p><a class="read" href="2026-12-17_minipc-egpu-oculink-usb4-reality.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
