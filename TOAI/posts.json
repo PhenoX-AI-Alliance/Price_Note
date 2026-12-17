@@ -1,5 +1,24 @@
 [
   {
+    "slug": "matter-switchbot-philips-hue-integration-guide",
+    "filename": "2026-12-17_matter-switchbot-philips-hue-integration-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-17_matter-switchbot-philips-hue-integration-guide.html",
+    "title": "MatterでSwitchBotとPhilips Hueを混在させる現実解｜アプリ連携の落とし穴と失敗しないハブ選び",
+    "category": "スマートホーム",
+    "summary": "「メーカーが違ってもMatterで繋がる」という言葉の罠。SwitchBotやPhilips Hueを混在させる際、実際に直面するアプリの二重管理や機能制限のリアルと、トラブルを避けて各製品の性能を引き出すための「役割分担」による最強の構成術を解説します。",
+    "tags": [
+      "スマートホーム",
+      "Matter",
+      "SwitchBot",
+      "Philips Hue",
+      "Aqara"
+    ],
+    "image_rel": "assets/2026-12-17_matter-switchbot-philips-hue-integration-guide.jpg",
+    "published_date": "2026-12-17",
+    "published_at": "2026-12-17 10:02:27",
+    "products_count": 3
+  },
+  {
     "slug": "mac-mini-vs-ryzen-ai-mini-pc-local-llm",
     "filename": "2026-12-17_mac-mini-vs-ryzen-ai-mini-pc-local-llm.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-17_mac-mini-vs-ryzen-ai-mini-pc-local-llm.html",
