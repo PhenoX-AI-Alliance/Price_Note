@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-reality-check",
+    "filename": "2026-12-17_local-llm-mini-pc-reality-check.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-17_local-llm-mini-pc-reality-check.html",
+    "title": "ローカルLLMをミニPCで動かす現実：静音性・発熱・価格の罠を徹底検証",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "最新ミニPCでローカルLLMを動かす際の注意点を解説。スペック表の数字だけで選ぶと後悔する静音性や発熱の課題、実質価格を抑える賢い買い方まで、専門メディア視点で本音を伝えます。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "AI",
+      "Ryzen",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-17_local-llm-mini-pc-reality-check.jpg",
+    "published_date": "2026-12-17",
+    "published_at": "2026-12-17 19:12:38",
+    "products_count": 3
+  },
+  {
     "slug": "raspberry-pi-5-ai-hat-local-llm-review",
     "filename": "2026-12-17_raspberry-pi-5-ai-hat-local-llm-review.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-17_raspberry-pi-5-ai-hat-local-llm-review.html",
