@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-guide-ddr5",
+    "filename": "2026-12-18_local-llm-mini-pc-guide-ddr5.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-18_local-llm-mini-pc-guide-ddr5.html",
+    "title": "DDR5高騰に負けるな！ローカルLLM向けミニPC選び：32GB/64GB環境の罠と現実解",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "ローカルLLMを快適に動かすためのメモリ容量とコストのジレンマ。DDR5高騰の中で、ベアボーン版の罠やMac miniの制約、各モデルの真のコスパを徹底比較。失敗しないための「後悔しない選び方」を提案します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen",
+      "Mac mini",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-18_local-llm-mini-pc-guide-ddr5.jpg",
+    "published_date": "2026-12-18",
+    "published_at": "2026-12-18 06:32:16",
+    "products_count": 3
+  },
+  {
     "slug": "smart-home-matter-hub-comparison",
     "filename": "2026-12-18_smart-home-matter-hub-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-18_smart-home-matter-hub-comparison.html",
