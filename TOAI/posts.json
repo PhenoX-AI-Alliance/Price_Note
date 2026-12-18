@@ -1,5 +1,24 @@
 [
   {
+    "slug": "ryzen-ai-mini-pc-local-llm-review",
+    "filename": "2026-12-18_ryzen-ai-mini-pc-local-llm-review.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-18_ryzen-ai-mini-pc-local-llm-review.html",
+    "title": "Ryzen AI搭載ミニPCは本当に使える？スペック表の数字とローカルLLM実運用のリアルなギャップ",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "16コア、100TOPS超。カタログスペックに惹かれるRyzen AI搭載ミニPCですが、ローカルLLMを動かすには「メモリ帯域」と「熱」という大きな壁があります。後悔しないための選び方と、実運用での注意点を徹底検証。",
+    "tags": [
+      "ミニPC",
+      "Ryzen AI",
+      "ローカルLLM",
+      "GMKtec",
+      "Minisforum"
+    ],
+    "image_rel": "assets/2026-12-18_ryzen-ai-mini-pc-local-llm-review.jpg",
+    "published_date": "2026-12-18",
+    "published_at": "2026-12-18 16:33:52",
+    "products_count": 3
+  },
+  {
     "slug": "switchbot-vs-nature-remo-smart-remote-guide",
     "filename": "2026-12-18_switchbot-vs-nature-remo-smart-remote-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-18_switchbot-vs-nature-remo-smart-remote-guide.html",
