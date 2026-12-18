@@ -1,5 +1,24 @@
 [
   {
+    "slug": "matter-smart-home-multi-vendor-guide",
+    "filename": "2026-12-19_matter-smart-home-multi-vendor-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-19_matter-smart-home-multi-vendor-guide.html",
+    "title": "Aqara・SwitchBot・TapoをMatterで混在させる現実解｜メーカーの垣根を超えた「いいとこ取り」の作り方",
+    "category": "スマートホーム",
+    "summary": "Aqara、SwitchBot、Tapo。異なるメーカーの製品をMatterで繋ぎ、理想のスマートホームを作るための現実的な構成術を解説。全ての機能が同期するわけではない「ハマり穴」を理解し、各社の強みを活かした賢い選び方を紹介します。",
+    "tags": [
+      "スマートホーム",
+      "Matter",
+      "Aqara",
+      "SwitchBot",
+      "TP-Link Tapo"
+    ],
+    "image_rel": "assets/2026-12-19_matter-smart-home-multi-vendor-guide.jpg",
+    "published_date": "2026-12-19",
+    "published_at": "2026-12-19 03:25:13",
+    "products_count": 3
+  },
+  {
     "slug": "raspberry-pi-5-local-llm-guide",
     "filename": "2026-12-19_raspberry-pi-5-local-llm-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-19_raspberry-pi-5-local-llm-guide.html",
