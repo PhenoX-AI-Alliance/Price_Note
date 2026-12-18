@@ -1,5 +1,24 @@
 [
   {
+    "slug": "raspberry-pi-5-local-llm-guide",
+    "filename": "2026-12-19_raspberry-pi-5-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-19_raspberry-pi-5-local-llm-guide.html",
+    "title": "Raspberry Pi 5でローカルLLMは動く？8GB/16GBの限界と失敗しないための現実解",
+    "category": "PCパーツ・ガジェット",
+    "summary": "名刺サイズのボードでAIを動かすロマン。しかし、Raspberry Pi 5でのローカルLLM運用には「価格高騰」と「処理速度」という大きな壁があります。8GB/16GBモデルの選び方から、ミニPCとの比較、後悔しないための注意点まで、本音で解説します。",
+    "tags": [
+      "Raspberry Pi 5",
+      "ローカルLLM",
+      "エッジAI",
+      "電子工作",
+      "ガジェットレビュー"
+    ],
+    "image_rel": "assets/2026-12-19_raspberry-pi-5-local-llm-guide.jpg",
+    "published_date": "2026-12-19",
+    "published_at": "2026-12-19 02:48:55",
+    "products_count": 2
+  },
+  {
     "slug": "tapo-vs-switchbot-smart-camera-comparison",
     "filename": "2026-12-19_tapo-vs-switchbot-smart-camera-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-19_tapo-vs-switchbot-smart-camera-comparison.html",
