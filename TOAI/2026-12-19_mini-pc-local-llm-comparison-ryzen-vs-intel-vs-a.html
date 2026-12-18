@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="クラウドの制限なしにAIを動かしたい。そんな願いを叶えるミニPC選びで、スペック表の数字だけでは見えない「メモリ帯域」と「拡張性」の真実を徹底比較。失敗しないための現実的な選択肢を提案します。">
+<link rel="icon" href="data:,">
+<title>Ryzen AI vs Core Ultra vs M4｜ローカルLLM用ミニPCの現実解はどれ？｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>MiniPC・ローカルLLM</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">MiniPC・ローカルLLM</span>
+    <h1>Ryzen AI vs Core Ultra vs M4｜ローカルLLM用ミニPCの現実解はどれ？</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-19</b></span>
+      <span>カテゴリ: <b>MiniPC・ローカルLLM</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#ミニPC</span><span class="tag-chip">#ローカルLLM</span><span class="tag-chip">#Ryzen AI</span><span class="tag-chip">#Apple M4</span><span class="tag-chip">#AI PC</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-19_mini-pc-local-llm-comparison-ryzen-vs-intel-vs-a.jpg" alt="Ryzen AI vs Core Ultra vs M4｜ローカルLLM用ミニPCの現実解はどれ？"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>ローカルLLMを自分の手元で、クラウドの制限を気にせずサクサク動かしたい。そう考えてミニPCの導入を検討しているなら、カタログスペックの数値やAIの専門用語に惑わされて失敗しないための現実解を知っておく必要がある。</p>
+<p>特に最近のモデルは、AMDのRyzen AI、インテルのCore Ultra、そしてAppleシリコン（M4）と選択肢が分かれており、それぞれ得意分野が全く異なる。ここでは代表的な3機種をガチ比較し、実際の推論速度や発熱、運用時のリアルなメリット・デメリットを整理して、今どれを買うべきかの結論を示す。</p>
+<h2>結論 — 先に言います</h2>
+<p>結論から言えば、ローカルLLMの推論速度と将来的な拡張性のバランスを最優先するなら、Minisforum UM880 Pro / Plusが最も現実的な第一選択肢となる。</p>
+<p>一方で、ファンの音を気にせず圧倒的なトークン生成速度と静音性を求めるならApple Mac mini (M4)が有力な対抗馬であり、GMKtec NucBox K9は日常使いをメインにしつつ軽量なAIタスクを試すためのサブ機という位置づけが適当だ。</p>
+<hr />
+<h2>ミニPC ローカルLLM実用比較表</h2>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Minisforum UM880 Pro / Plus</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">GMKtec NucBox K9</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Apple Mac mini (M4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">CPU / NPU</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">AMD Ryzen 7 8845HS</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Intel Core Ultra 5 125H</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Apple M4チップ</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">実売価格帯</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約8万円〜11万円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約7.5万円〜9.5万円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約9.5万円〜 (メモリ増設不可)</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">LLM推論特性</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">統合メモリ・換装自由度が高い</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">NPUによる省電力AIが得意</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ユニファイドメモリの圧倒的速度</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">最大の強み</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">大容量メモリ換装・OCulink拡張</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">日常使いの安定性と手軽さ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">静音性・高効率な生成速度</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">弱み・注意点</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">高負荷時のファン音・ドライバ管理</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">本格運用にはメモリ帯域が不足</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">購入後のメモリ増設が不可能</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">向いている人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">拡張性を求めるヘビーユーザー</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ライトなAI体験・日常使い派</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">静音性と速度を求める実用派</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>1. Minisforum UM880 Pro / Plus：拡張性とメモリ換装の自由度をとるなら</h2>
+<p>MinisforumのUM880シリーズは、AMD Ryzen 7 8845HSとRadeon 780Mグラフィックスを搭載し、ローカルLLMの実行において非常にコストパフォーマンスが高い。</p>
+<p>自宅の母艦環境で検証している実体験として、専用のグラフィックボードを積まないCPU環境であっても、量子化された26Bクラスのモデルで十分に実用的なトークン生成速度を維持できるケースがある。ローカルLLMの動作において最もボトルネックになるのは、カタログ上のCPU性能以上にメモリの容量と帯域幅だ。</p>
+<p>この点、UM880 Pro / Plusは最大96GBなどの大容量メモリにあとから自分で換装できるため、よりパラメータ数の大きいモデルを試したくなった際にも柔軟に対応できる。また、本体にOCulink端子を備えているため、将来的に外付けGPUを接続してV想を拡張するというロマンを確保できるのも、長く趣味の母艦として使ううえで大きな強みになる。</p>
+<p>一方で、留意すべき点もある。動画編集やLLMの連続推論など高負荷をかけ続けると、コンパクトな筐体ゆえに冷却ファンがそれなりの音量で回転する。デスクトップに置いて静かに作業したい場合、この排熱ファンの音は好みが分かれるところだ。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Minisforum UM880 Pro / Plus</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">最大96GBメモリ換装とOculink拡張を備えたAMD Ryzen 7搭載ミニPCの現実解</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約80,000円から110,000円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 拡張性を確保しつつ自前で大容量メモリ環境を構築したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMinisforum%2520UM880%2520Pro%2520Plus%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Minisforum%20UM880%20Pro%20Plus&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DMinisforum%2520UM880%2520Pro%2520Plus" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>2. Apple Mac mini (M4)：静音性とトークン生成速度を最優先するなら</h2>
+<p>ローカルLLM界隈で現在最も確実な選択肢として名前が挙がるのが、AppleのMac mini (M4)だ。</p>
+<p>M4チップが持つユニファイドメモリの圧倒的な帯域幅は、そのままLLMのトークン生成速度に直結する。ミニPC特有の高負荷時のファン騒音や排熱の悩みが非常に少なく、机の上で常に静かに、かつ高速に応答を返してくれる快適さは、一度味わうと離れがたい魅力がある。</p>
+<p>ただし、最大の弱点はメモリがオンボードであり、購入後に追加や変更が一切できない点だ。将来的に7Bや14B、あるいはそれ以上のモデルを快適に動かしたいと考えた場合、最初から多めのメモリを積んだ構成を選ぶ必要がある。結果として、M4の安価なエントリー価格に惹かれて買ったつもりが、メモリをアップグレードした途端に予算が跳ね上がるという価格の罠には注意が必要だ。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Apple Mac mini (M4)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">圧倒的なユニファイドメモリ帯域と静音性を誇るローカルLLM界隈の定番機</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約94,800円から（メモリ増設不可に注意）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: ファンの騒音に悩まされず、ストレスのない速度で動かしたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FApple%2520Mac%2520mini%2520M4%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Apple%20Mac%20mini%20M4&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DApple%2520Mac%2520mini%2520M4" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>3. GMKtec NucBox K9：日常使いと軽量AIのお試し枠として</h2>
+<p>Intel Core Ultra 5 125Hを搭載するGMKtec NucBox K9は、コンパクトな筐体と実売価格の手頃さが魅力のモデルだ。</p>
+<p>Core Ultraが持つIntel AI Boost（NPU）は、省電力な日常タスクや軽量な画像生成、各種AI機能のアクセラレーションにおいてスムーズに動作してくれる。インテル環境ならではの安定したドライバサポートもあり、日常のデスクワークをメインにしながら、ちょっとしたAI機能も手元で試してみたいというライトな用途には非常に心地よい。</p>
+<p>しかし、ローカルLLMの本格的な連続推論を目的とする場合、AMDの統合メモリ環境やMacのユニファイドメモリと比較して、メモリ帯域や対応フレームワークの最適化面で物足りなさを感じるシーンが出てくる。大規模なモデルをガリガリ動かす母艦というよりは、お試し枠やサブ機としての割り切りが必要になる。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">GMKtec NucBox K9</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">Intel Core Ultra 5を搭載し日常使いと軽量AIタスクを手軽にこなすコンパクト機</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約75,000円から95,000円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 普段使いの快適さを最優先しつつ、最新のAI機能も試したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FGMKtec%2520NucBox%2520K9%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=GMKtec%20NucBox%20K9&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DGMKtec%2520NucBox%2520K9" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>ローカルLLM用ミニPCに関するよくある疑問</h2>
+<h3>Q1. メモリは何GBあれば足りるのか？</h3>
+<p>動かしたいモデルのパラメータ数によって必要な容量が変わる。7Bクラスの量子化モデルを実用的な速度で動かすなら最低16GB、できれば余裕を持たせて32GB以上が推奨される。14Bクラスやさらに大きなモデルを試したい場合、メモリを後から換装できるMinisforumのようなモデルを選ぶか、Macの場合は最初から多めの容量を選んでおくのが安全だ。</p>
+<h3>Q2. ファンが高回転する時の音や発熱はどれくらい？</h3>
+<p>ミニPCはコンパクトな筐体に高性能なCPUを詰め込んでいるため、高負荷時は冷却ファンがそれなりの音量で回転する。完全に静音性を求めるならMac mini (M4)が圧倒的に有利であり、WindowsのミニPCを使う場合は、本体の設置場所を少し離すなどの工夫を想定しておいた方がよい。</p>
+<h3>Q3. Oculink端子とは何に使うのか？</h3>
+<p>Oculinkは、外付けのグラフィックボード（eGPU）を高速かつ直接接続するための専用端子だ。内蔵グラフィックスだけではVRAM容量が物足りなくなった際、将来的にデスクトップ用の大型GPUを外付けしてシステムを強化できる。ローカルLLMの運用においてVRAMの多さは正義であるため、この拡張性は大きな強みとなる。</p>
+<hr />
+<h2>購入前に必ず確認すべきチェックリスト</h2>
+<ul>
+<li><strong>メモリの仕様と換装の可否</strong>: Mac miniのように後からの増設が一切できないモデルか、UM880 Proのように後から自分で大容量メモリへ換装できるモデルか、自分の運用計画に合っているか。</li>
+<li><strong>セール・ポイント還元のタイミング</strong>: Amazonのタイムセール、楽天のお買い物マラソン、Yahoo!ショッピングの5のつく日など、最も還元率が高くなるタイミングを見極めているか。</li>
+<li><strong>設置場所とファンの音</strong>: デスクの至近距離に置いた際、高負荷時のファン音が作業の妨げにならないか。静音性を最優先するか、拡張性を取るかの判断ができているか。</li>
+<li><strong>ベアボーンか完成品か</strong>: 特に中華系ミニPCの場合、OSやメモリ、SSDが最初から付属している「完成品」なのか、自分でパーツを組み込む「ベアボーン」なのか、スペック表記を隅々まで確認すること。</li>
+</ul>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-12-18_ryzen-7000-mini-pc-local-llm-guide.jpg" alt="Ryzen 7000番台ミニPCはローカルLLM入門に最適か？後悔しないための実用性と価格の現実解"></div><div class="article-in"><div class="article-meta"><span class="cat">MiniPC・ローカルLLM</span><span class="date">2026-12-18</span></div><h3>Ryzen 7000番台ミニPCはローカルLLM入門に最適か？後悔しないための実用性と価格の現実解</h3><p>型落ちのRyzen 7000番台ミニPCは、低コストでローカルLLM環境を構築できる「穴場」か。メモリ容量や拡張性、ファン音の課題まで、実用性を重視して徹底検証。失敗しないための選び方と、賢い買い時を解説します。</p><a class="read" href="2026-12-18_ryzen-7000-mini-pc-local-llm-guide.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-18_ryzen-ai-mini-pc-local-llm-review.jpg" alt="Ryzen AI搭載ミニPCは本当に使える？スペック表の数字とローカルLLM実運用のリアルなギャップ"></div><div class="article-in"><div class="article-meta"><span class="cat">MiniPC・ローカルLLM</span><span class="date">2026-12-18</span></div><h3>Ryzen AI搭載ミニPCは本当に使える？スペック表の数字とローカルLLM実運用のリアルなギャップ</h3><p>16コア、100TOPS超。カタログスペックに惹かれるRyzen AI搭載ミニPCですが、ローカルLLMを動かすには「メモリ帯域」と「熱」という大きな壁があります。後悔しないための選び方と、実運用での注意点を徹底検証。</p><a class="read" href="2026-12-18_ryzen-ai-mini-pc-local-llm-review.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-18_mac-mini-vs-ai-mini-pc-local-llm.jpg" alt="M6 Mac mini vs 最新AIミニPC｜24時間ローカルLLMサーバーを作る現実解と失敗しない選び方"></div><div class="article-in"><div class="article-meta"><span class="cat">MiniPC・ローカルLLM</span><span class="date">2026-12-18</span></div><h3>M6 Mac mini vs 最新AIミニPC｜24時間ローカルLLMサーバーを作る現実解と失敗しない選び方</h3><p>自宅に24時間稼働のAIエージェント環境を作りたい。そんな夢を実現するための「現実的な選択肢」を徹底比較。Mac miniの静音・省電力性と、WindowsミニPCの拡張性・コスパ、どちらがあなたの生活に最適か、電気代や騒音、メモリの罠まで本音で解説します。</p><a class="read" href="2026-12-18_mac-mini-vs-ai-mini-pc-local-llm.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
