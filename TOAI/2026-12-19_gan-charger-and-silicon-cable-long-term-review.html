@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="毎日の充電器やケーブルの持ち運びに不満を感じていませんか。AnkerやCIOの人気GaN充電器と絡まないシリコンケーブルを実際に長期運用し、発熱や汚れ、セール時の賢い買い方まで本音で解説します。">
+<link rel="icon" href="data:,">
+<title>ノートPC対応GaN充電器とシリコンケーブルの選び方：長期運用で後悔しないための正直な実機レビュー｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>スマホ・モバイル</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">スマホ・モバイル</span>
+    <h1>ノートPC対応GaN充電器とシリコンケーブルの選び方：長期運用で後悔しないための正直な実機レビュー</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-19</b></span>
+      <span>カテゴリ: <b>スマホ・モバイル</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#GaN充電器</span><span class="tag-chip">#急速充電器</span><span class="tag-chip">#シリコンケーブル</span><span class="tag-chip">#Anker</span><span class="tag-chip">#CIO</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-19_gan-charger-and-silicon-cable-long-term-review.jpg" alt="ノートPC対応GaN充電器とシリコンケーブルの選び方：長期運用で後悔しないための正直な実機レビュー"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>ノートPCを持ち歩くデスクワーカーや、毎日のようにスマホやタブレットの充電器をバッグに詰め込んでいる人にとって、高出力なGaN（窒化ガリウム）急速充電器とシリコン製USB-Cケーブルの組み合わせは定番の選択肢となっている。</p>
+<p>市場にはAnker Prime 67W Wall Charger (3-Port)やCIO NovaPort TRIO 65W2といった実力派の多ポート充電器が並び、それにAnker PowerLine III Flowのような絡まないシリコンケーブルを組み合わせるスタイルが人気を集めている。しかし、実際にこれらの製品を長期運用するとなると、カタログスペックだけでは見えてこない発熱の挙動や汚れやすさ、そしてセール時の価格変動といった現実的な課題に直面する。</p>
+<p>ここでは、主要製品の比較からリアルなデメリット、そして経済圏を意識した賢い買い方まで、日々の生活の質を上げるための判断軸を整理する。</p>
+<h2>結論 — 先に言います</h2>
+<p>すべての接続機器がすでにUSB-Cへ移行しており、ポーチやデスク周りを極限までコンパクトにまとめたいなら、世界最小クラスのCIO NovaPort TRIO 65W2が最も身軽さをもたらしてくれる。</p>
+<p>一方で、ワイヤレスイヤホンや古いモバイルバッテリーなど、いまだにUSB-A端子を使うガジェットが手元に残っているなら、3ポートのバランスが良いAnker Prime 67W Wall Charger (3-Port)を選ぶのが無難である。</p>
+<p>どちらの充電器を選ぶにしても、定価での購入は割高になるため、Amazonの大型セールや楽天市場のポイント還元キャンペーンを狙い、実質価格を抑えて購入するのが最も賢い選択肢となる。</p>
+<h2>ノートPC対応GaN充電器・シリコンケーブル比較表</h2>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Anker Prime 67W Wall Charger (3-Port)</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">CIO NovaPort TRIO 65W2</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Anker PowerLine III Flow USB-C &amp; USB-C ケーブル</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">主なカテゴリ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">多ポートGaN急速充電器</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">超コンパクトGaN充電器</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">柔軟性重視シリコンケーブル</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">参考価格帯</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">通常約8,490円前後<br>（※セール時 3,990円〜5,790円前後）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">実売約5,000円〜6,000円前後<br>（※Amazon等セール時割引あり）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">実売約1,600円〜2,000円前後<br>（※長さや端子により変動）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ポート構成・出力</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">USB-C × 2 / USB-A × 1<br>（最大67W出力）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">USB-C × 3<br>（最大65W出力）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">USB-C to USB-C<br>（最大100W/240W対応モデルあり）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">サイズ・形状</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">折りたたみプラグ搭載<br>やや縦長のスティック型</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">世界最小クラスの極小設計<br>壁面コンセントで干渉しにくい</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">絡みにくいソフトシリコン被膜<br>豊富なカラーバリエーション</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">強み・メリット</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">USB-Aポートも備え旧型機器も充電しやすい。複数機器の同時充電バランスが良い。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">圧倒的な小ささと軽さ。2口コンセントで隣り合わせのプラグと干渉しにくい。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">バッグの中でも絶対に絡まず、取り回しのストレスが劇的に解消される。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">弱み・注意点</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">高負荷時に本体が熱くなりやすい。複数接続の抜き差し時に給電が一時リセットされる仕様。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ポートが全てUSB-Cのため、USB-A機器を多く持つ人は変換や別ケーブルが必要。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">埃や細かいゴミが吸着しやすく、カバンの中での黒ずみなどの汚れが目立ちやすい。</td>
+</tr>
+</tbody>
+</table></div>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Anker Prime 67W Wall Charger (3-Port)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">ノートPCとスマホを同時充電でき、USB-Aポートも残した安心の3ポート設計。大型セール時の購入がおすすめ。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 通常約8,490円前後 / セール時約3,990円〜5,790円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: USB-A機器もまだ現役で使っている人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FAnker%2520Prime%252067W%2520Wall%2520Charger%25203-Port%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Anker%20Prime%2067W%20Wall%20Charger%203-Port&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DAnker%2520Prime%252067W%2520Wall%2520Charger%25203-Port" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>これまでの充電器・ケーブルの不満を解消するメリット</h2>
+<h3>カバンの中から取り出すときのイライラが消えるシリコンの柔軟性</h3>
+<p>これまでの一般的なビニール製やナイロン編みのケーブルは、バッグの中で他の荷物と絡み合い、取り出すたびにほどく手間がかかるという小さなストレスがあった。Anker PowerLine III Flowのような柔らかいシリコンケーブルに変えると、丸めてバッグに放り込んでも取り出した瞬間にスルスルとほどける。帰宅後にデスクへ配線するときも、変な巻き癖がついていないため、余計な手間を感じずにすむ。</p>
+<h3>出張やカフェ作業の荷物が軽くなるGaNの小型化</h3>
+<p>ノートPC付属の分厚く重い純正アダプターを持ち歩いていた人にとって、ポケットサイズで60Wクラスの出力を持つGaN充電器への移行は大きな変化をもたらす。カフェの狭いカウンター席や新幹線のテーブルでも、壁面のコンセントから大きく突き出さないため、周囲の邪魔になる心配も減る。</p>
+<h3>複数ポートでコンセントの奪い合いがなくなるメリット</h3>
+<p>複数の機器を充電するために何個もアダプターを挿していたコンセント周りが、多ポート搭載の充電器1つに集約される。ノートPCを充電しながら、スマートフォンやワイヤレスイヤホンも同時に繋げるため、自宅でも出張先のホテルでもコンセントの奪い合いが起きなくなる。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">CIO NovaPort TRIO 65W2</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">世界最小クラスの圧倒的なコンパクトさ。壁面コンセントで干渉しにくいUSB-C×3ポート充電器。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 実売約5,000円〜6,000円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 荷物を極限まで軽く小さくまとめたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FCIO%2520NovaPort%2520TRIO%252065W2%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=CIO%20NovaPort%20TRIO%2065W2&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DCIO%2520NovaPort%2520TRIO%252065W2" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>実際に使い込んで分かった落とし穴・デメリット</h2>
+<h3>高負荷時の発熱は仕様だが心理的な不安要素になる</h3>
+<p>手のひらに収まるほど小型でありながらノートPCクラスへ高出力を供給するため、複数ポートを同時に使っているときや、負荷の高い作業をしながら充電しているときの本体表面はかなり熱くなる。内部の安全回路が正常に働いているためすぐに故障するわけではないが、熱をもつガジェットを触るのが心理的に怖い人や、密閉されたポーチに入れたまま充電しがちな人には少し不安要素になる。</p>
+<h3>複数機器を抜き差しした瞬間に起きる給電リセットの注意点</h3>
+<p>複数のポートにデバイスが挿さっている状態で新しく別の機器を抜き差しすると、最適な電力配分を再計算するために、一時的に給電が数秒間途切れる仕様になっている。これが原因で、ハブ経由で繋いでいる外付けSSDやサブモニターとの接続が瞬間的にプツッと切れることがあるため、デスクトップ環境で細かく機器の抜き差しをする人にとっては少し厄介な挙動となる。</p>
+<h3>シリコンケーブル特有のホコリや汚れの吸着と経年変化</h3>
+<p>シリコン素材は手触りがサラサラしていて取り回しが良い反面、デスクのホコリやカバンの中の細かいゴミを吸着しやすい特徴がある。淡いカラーモデルを選ぶと、数ヶ月の持ち運びで黒ずみやくすみが目立ってくるため、常にきれいな状態で使いたい人や、無造作に床に落としたりしがちな人には向いていない。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Anker PowerLine III Flow USB-C &amp;amp; USB-C ケーブル</div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FAnker%2520PowerLine%2520III%2520Flow%2520USB-C%2520%2526amp%253B%2520USB-C%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Anker%20PowerLine%20III%20Flow%20USB-C%20%26amp%3B%20USB-C%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DAnker%2520PowerLine%2520III%2520Flow%2520USB-C%2520%2526amp%253B%2520USB-C%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>セール時期と賢い買い方：ランニングコストを抑えるコツ</h2>
+<p>これらの充電器やケーブルは、定価で購入するとやや割高感がある。特にAnker製品は、Amazonのタイムセール祭りやプライムデー、ブラックフライデーなどの大型セール時に大きな割引が入り、通常価格から30%以上安くなることが珍しくない。</p>
+<p>急ぎでなければ、Amazonのセール時期を狙うか、お買い物マラソンやスーパーSALEを開催中の楽天市場で公式ストアや大手家電量販店が出品しているショップを利用し、ポイント還元を含めた実質価格を比較して購入するのが一番賢い方法である。Yahoo!ショッピングのPayPay還元なども含め、各ECサイトのキャンペーンが重なるタイミングを見極めることで、ランニングコストを最小限に抑えることができる。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Anker Prime 67W Wall Charger (3-Port)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">ノートPCとスマホを同時充電でき、USB-Aポートも残した安心の3ポート設計。大型セール時の購入がおすすめ。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 通常約8,490円前後 / セール時約3,990円〜5,790円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: USB-A機器もまだ現役で使っている人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FAnker%2520Prime%252067W%2520Wall%2520Charger%25203-Port%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Anker%20Prime%2067W%20Wall%20Charger%203-Port&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DAnker%2520Prime%252067W%2520Wall%2520Charger%25203-Port" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>よくある疑問</h2>
+<p>Q. 複数ポートを同時に使っているときに、ノートPCの充電が遅くなったり不安定になったりしませんか？
+A. 複数機器を同時に接続すると、充電器内部で自動的に電力が割り振られるため、1ポートあたりの最大出力は低下する。例えば65Wや67Wクラスの充電器で、ノートPCとスマートフォンを同時に繋いだ場合、ノートPCへの給電量が一時的に下がるか、分配のために一瞬給電が途切れる仕様になっている。一般的な事務作業や動画視聴程度の負荷であれば問題ないが、高負荷な作業をしながらの急速充電には向かない場合がある。</p>
+<p>Q. シリコンケーブルは本当に劣化しにくいですか？長期間使ったときの耐久性が心配です。
+A. 従来のビニール製やナイロン編みケーブルと比べると、被膜の柔軟性が高いため、バッグの中で強く折り曲げられても断線しにくいというメリットがある。一方で、表面のシリコン素材はホコリや細かいゴミを吸着しやすく、長期間使っていると手垢による黒ずみや薄汚れが目立ちやすくなる。断線への強さはあるが、見た目の経年劣化は避けられないため、定期的な拭き取りなどの手入れが必要となる。</p>
+<p>Q. Amazonのセールと楽天市場・Yahoo!ショッピングでは、どこで買うのが一番お得ですか？
+A. AnkerやCIOの製品はAmazonの大型セール時に30パーセント以上値引きされることが多いため、基本的にはAmazonのセール時が最も安くなりやすい傾向がある。しかし、楽天市場のお買い物マラソンやスーパーSALEでの買いまわりによるポイント還元や、Yahoo!ショッピングの5のつく日を組み合わせると、実質価格でAmazonのセール時と同等かそれ以上に安くなる場合がある。普段利用している経済圏のポイント還元率を含めて比較するのが確実である。</p>
+<h2>購入前に必ず確認すべきチェックリスト</h2>
+<ul>
+<li>自宅や外出先で使っているデバイスの端子を確認する
+スマートフォンやワイヤレスイヤホンなど、いまだにUSB-A端子の機器を多く持っているならUSB-Aポート付きのAnker Prime 67W Wall Charger、すべてUSB-Cに移行しているならCIO NovaPort TRIO 65W2を選ぶなど、自分の持ち物に合致しているか確認する。</li>
+<li>出品者やストアの信頼性を確認する
+Amazonや楽天市場などで購入する際は、価格の安さだけで選ばず、メーカー公式ストアや正規販売店が出品しているものかを確認する。非正規店の場合、万が一の初期不良や保証を受けられないリスクがある。</li>
+<li>セールやポイント還元のタイミングを見極める
+定価での購入は割高になるため、急ぎでなければAmazonのタイムセールや大型セール、または各ECサイトのポイントアップキャンペーンの開催時期まで待つのが得策である。</li>
+<li>ケーブルの長さと対応ワット数を確認する
+シリコンケーブルを単体で購入する際は、持ち運びに便利な長さや取り回しの良い長さを自分のデスク環境や利用シーンに合わせて選ぶ。また、ノートPCの急速充電には60W以上の電力に対応したケーブルが必要となる。</li>
+</ul>
+<h2 style="margin-top:34px;border-bottom:2px solid #0f172a;padding-bottom:6px;">今回紹介した製品の価格・ポイント還元をチェック</h2>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Anker PowerLine III Flow USB-C &amp; USB-C ケーブル</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">バッグの中でも絶対に絡まない圧倒的な柔らかさ。毎日のケーブルの巻き癖ストレスを解消。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 実売約1,600円〜2,000円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 硬いケーブルの取り回しに悩んでいる人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FAnker%2520PowerLine%2520III%2520Flow%2520USB-C%2520USB-C%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Anker%20PowerLine%20III%20Flow%20USB-C%20USB-C%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DAnker%2520PowerLine%2520III%2520Flow%2520USB-C%2520USB-C%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-12-19_magsafe-ring-vs-stand-review.jpg" alt="車でもデスクでもスマホが迷子にならない！MagSafe活用術と失敗しない選び方"></div><div class="article-in"><div class="article-meta"><span class="cat">スマホ・モバイル</span><span class="date">2026-12-19</span></div><h3>車でもデスクでもスマホが迷子にならない！MagSafe活用術と失敗しない選び方</h3><p>「車ではホルダー、デスクではスタンド…」と使い分けに疲れていませんか？MagSafeを活用した多機能リングから据え置き型まで、実用性とデメリットを徹底比較。あなたの生活に本当に必要なのはどれか、後悔しない選び方を提案します。</p><a class="read" href="2026-12-19_magsafe-ring-vs-stand-review.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-19_smart-tag-comparison-airtag-anker-xiaomi.jpg" alt="【徹底比較】AirTag・Anker・Xiaomiどれが正解？紛失防止タグの選び方と失敗しないための現実解"></div><div class="article-in"><div class="article-meta"><span class="cat">スマホ・モバイル</span><span class="date">2026-12-19</span></div><h3>【徹底比較】AirTag・Anker・Xiaomiどれが正解？紛失防止タグの選び方と失敗しないための現実解</h3><p>「あれ、鍵どこだっけ？」そんな毎朝の焦りを解消するスマートタグ。Apple AirTag、Anker、Xiaomi……種類が多くて迷うあなたへ。形状・対応スマホ・コスパの観点から、後悔しないための選び方をプロが本音で解説します。</p><a class="read" href="2026-12-19_smart-tag-comparison-airtag-anker-xiaomi.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-19_laptop-smartphone-gan-charger-guide.jpg" alt="ノートPCとスマホを1台で充電！GaN急速充電器の選び方と失敗しない現実解"></div><div class="article-in"><div class="article-meta"><span class="cat">スマホ・モバイル</span><span class="date">2026-12-19</span></div><h3>ノートPCとスマホを1台で充電！GaN急速充電器の選び方と失敗しない現実解</h3><p>「最大100W」の数字を信じて購入し、複数接続で充電が遅くなる失敗をしていませんか？ノートPCとスマホを同時に、かつ効率よく充電するための現実的な選び方と、後悔しないための3モデル比較を徹底解説します。</p><a class="read" href="2026-12-19_laptop-smartphone-gan-charger-guide.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
