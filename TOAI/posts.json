@@ -1,5 +1,24 @@
 [
   {
+    "slug": "ryzen-mini-pc-local-llm-guide",
+    "filename": "2026-12-19_ryzen-mini-pc-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-19_ryzen-mini-pc-local-llm-guide.html",
+    "title": "Ryzen搭載ミニPCでローカルLLMは動くか？スペックの罠と失敗しない3モデル選び",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "Ryzen 7/9を搭載したミニPCでローカルLLMを動かす現実を徹底検証。カタログスペックでは見えないメモリ帯域の壁や、速度・静音性・拡張性の観点から、GMKtec、Minisforum、Beelinkの3モデルが「本当に買いか」を本音で解説します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen",
+      "AI PC",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-19_ryzen-mini-pc-local-llm-guide.jpg",
+    "published_date": "2026-12-19",
+    "published_at": "2026-12-19 11:46:25",
+    "products_count": 3
+  },
+  {
     "slug": "smart-display-comparison-echo-show-vs-nest-hub-m",
     "filename": "2026-12-19_smart-display-comparison-echo-show-vs-nest-hub-m.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-19_smart-display-comparison-echo-show-vs-nest-hub-m.html",
