@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-guide",
+    "filename": "2026-12-19_local-llm-mini-pc-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-19_local-llm-mini-pc-guide.html",
+    "title": "ローカルLLMをミニPCで始める！Mac mini M6 vs Ryzen 7000番台 失敗しない選び方",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "AIをクラウドから手元へ。ローカルLLM環境を構築するための、Mac mini M6とRyzen搭載ミニPCの比較レビュー。予算、拡張性、静音性の観点から、あなたの生活に最適な「AI母艦」を見極めるための現実的なガイドです。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "Ryzen",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-19_local-llm-mini-pc-guide.jpg",
+    "published_date": "2026-12-19",
+    "published_at": "2026-12-19 22:00:35",
+    "products_count": 3
+  },
+  {
     "slug": "alexa-vs-google-home-smart-home-guide",
     "filename": "2026-12-19_alexa-vs-google-home-smart-home-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-19_alexa-vs-google-home-smart-home-guide.html",
