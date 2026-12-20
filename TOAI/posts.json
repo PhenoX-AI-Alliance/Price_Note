@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-raspberry-pi-5-vs-mini-pc",
+    "filename": "2026-12-21_local-llm-raspberry-pi-5-vs-mini-pc.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_local-llm-raspberry-pi-5-vs-mini-pc.html",
+    "title": "ローカルLLMはラズパイ5かミニPCか？実用速度とコストで選ぶ後悔しない最適解",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "手元でAIを動かしたい。そんな願いに対し、Raspberry Pi 5は正解か？それともハイエンドミニPCが必要か？実用的な推論速度とコスト、用途別の最適解を、ガジェット愛好家の視点で徹底比較します。",
+    "tags": [
+      "ローカルLLM",
+      "ミニPC",
+      "Raspberry Pi",
+      "AIガジェット",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-21_local-llm-raspberry-pi-5-vs-mini-pc.jpg",
+    "published_date": "2026-12-21",
+    "published_at": "2026-12-21 00:37:39",
+    "products_count": 3
+  },
+  {
     "slug": "local-llm-mac-mini-vs-minipc",
     "filename": "2026-12-21_local-llm-mac-mini-vs-minipc.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_local-llm-mac-mini-vs-minipc.html",
