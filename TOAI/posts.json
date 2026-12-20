@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-npu-vs-memory-bandwidth",
+    "filename": "2026-12-21_mini-pc-local-llm-npu-vs-memory-bandwidth.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_mini-pc-local-llm-npu-vs-memory-bandwidth.html",
+    "title": "NPUの数値に騙されない！ローカルLLM向けミニPC選び、Mac mini M4かRyzenか？",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "カタログ上のNPU性能（TOPS）だけで選ぶと失敗する？ローカルLLMの実運用で重要となる「メモリ帯域」の真実と、Mac mini M4・Ryzen搭載ミニPCのどちらがあなたのAIライフに最適かを徹底比較します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Mac mini M4",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-21_mini-pc-local-llm-npu-vs-memory-bandwidth.jpg",
+    "published_date": "2026-12-21",
+    "published_at": "2026-12-21 07:04:07",
+    "products_count": 2
+  },
+  {
     "slug": "smart-lighting-comparison-hue-switchbot-tapo",
     "filename": "2026-12-21_smart-lighting-comparison-hue-switchbot-tapo.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_smart-lighting-comparison-hue-switchbot-tapo.html",
