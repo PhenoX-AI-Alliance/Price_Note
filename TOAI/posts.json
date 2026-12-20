@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-vs-mac-mini-local-llm",
+    "filename": "2026-12-21_mini-pc-vs-mac-mini-local-llm.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_mini-pc-vs-mac-mini-local-llm.html",
+    "title": "中古Ryzenか新型Mac miniか？ローカルLLM運用で後悔しないためのミニPC選び",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "自宅でローカルLLMを動かしたい。そんな欲望に応えるミニPC選びの決定版。Mac miniの静音性と拡張性、Ryzen機のコスパと拡張性、どちらがあなたのAIライフに最適か？失敗しないための選び方と落とし穴を徹底検証します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "Ryzen",
+      "AIガジェット"
+    ],
+    "image_rel": "assets/2026-12-21_mini-pc-vs-mac-mini-local-llm.jpg",
+    "published_date": "2026-12-21",
+    "published_at": "2026-12-21 01:22:14",
+    "products_count": 3
+  },
+  {
     "slug": "local-llm-raspberry-pi-5-vs-mini-pc",
     "filename": "2026-12-21_local-llm-raspberry-pi-5-vs-mini-pc.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_local-llm-raspberry-pi-5-vs-mini-pc.html",
