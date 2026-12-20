@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-comparison-guide",
+    "filename": "2026-12-21_mini-pc-local-llm-comparison-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_mini-pc-local-llm-comparison-guide.html",
+    "title": "Core Ultra/Ryzen AIミニPCでローカルLLMは動く？後悔しないための選び方と実力比較",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "最新のAI対応ミニPCやMac mini M4でローカルLLMを動かしたい方へ。NPUの数値に惑わされない、メモリ帯域と容量を重視した失敗しない選び方を徹底解説。主要3機種のリアルな比較と、購入時の「価格の罠」を明らかにします。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Apple M4",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-21_mini-pc-local-llm-comparison-guide.jpg",
+    "published_date": "2026-12-21",
+    "published_at": "2026-12-21 07:45:50",
+    "products_count": 3
+  },
+  {
     "slug": "mini-pc-local-llm-npu-vs-memory-bandwidth",
     "filename": "2026-12-21_mini-pc-local-llm-npu-vs-memory-bandwidth.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_mini-pc-local-llm-npu-vs-memory-bandwidth.html",
