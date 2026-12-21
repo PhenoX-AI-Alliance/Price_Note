@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-comparison-guide",
+    "filename": "2026-12-21_local-llm-mini-pc-comparison-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_local-llm-mini-pc-comparison-guide.html",
+    "title": "【本音レビュー】ミニPCでローカルLLMは動く？TOPS値の罠とおすすめ3機種を徹底比較",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "「カタログのTOPS値通りに動かない…」そんな失敗を避けるために、ミニPCでのローカルLLM実運用におけるメモリ帯域の重要性と、今選ぶべき3つのモデル（MINISFORUM, Beelink, ASUS）のリアルな使い心地を解説します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Intel Core Ultra",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-21_local-llm-mini-pc-comparison-guide.jpg",
+    "published_date": "2026-12-21",
+    "published_at": "2026-12-21 17:59:21",
+    "products_count": 3
+  },
+  {
     "slug": "philips-hue-vs-tapo-switchbot-comparison",
     "filename": "2026-12-21_philips-hue-vs-tapo-switchbot-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_philips-hue-vs-tapo-switchbot-comparison.html",
