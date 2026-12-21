@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-memory-cost-guide-2026",
+    "filename": "2026-12-22_mini-pc-memory-cost-guide-2026.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-22_mini-pc-memory-cost-guide-2026.html",
+    "title": "ミニPC選びの罠：メモリ高騰時代に「ベアボーン」を買ってはいけない理由と失敗しない選び方",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "メモリ価格が高騰する今、安価なベアボーン（メモリなし）モデルの購入はリスクかもしれません。本記事では、実質コストで比較した最新ミニPC3モデルの選び方と、ローカルLLM運用に必要なメモリ容量のリアルを解説します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "デスクトップPC",
+      "ガジェットレビュー",
+      "PC選び"
+    ],
+    "image_rel": "assets/2026-12-22_mini-pc-memory-cost-guide-2026.jpg",
+    "published_date": "2026-12-22",
+    "published_at": "2026-12-22 02:42:47",
+    "products_count": 3
+  },
+  {
     "slug": "thunderbolt-5-external-ssd-guide",
     "filename": "2026-12-22_thunderbolt-5-external-ssd-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-22_thunderbolt-5-external-ssd-guide.html",
