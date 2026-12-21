@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-minipc-comparison-2026",
+    "filename": "2026-12-21_local-llm-minipc-comparison-2026.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_local-llm-minipc-comparison-2026.html",
+    "title": "ローカルLLM開発に最適なミニPC比較！Mac mini M4から最新Windows機まで実力を検証",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "ローカルLLMの実行や開発環境の母艦として人気の高いApple Mac mini M4や、最新のRyzen AI搭載ミニPCを徹底比較。JITアクセス制御の現実的なメリット・デメリットも含めて本音で解説します。",
+    "tags": [
+      "MiniPC",
+      "ローカルLLM",
+      "Mac mini",
+      "Ryzen AI",
+      "開発環境"
+    ],
+    "image_rel": "assets/2026-12-21_local-llm-minipc-comparison-2026.jpg",
+    "published_date": "2026-12-21",
+    "published_at": "2026-12-21 12:12:06",
+    "products_count": 3
+  },
+  {
     "slug": "local-llm-mini-pc-vs-mac-mini-m4",
     "filename": "2026-12-21_local-llm-mini-pc-vs-mac-mini-m4.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-21_local-llm-mini-pc-vs-mac-mini-m4.html",
