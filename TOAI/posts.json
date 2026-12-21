@@ -1,5 +1,24 @@
 [
   {
+    "slug": "thunderbolt-5-external-ssd-guide",
+    "filename": "2026-12-22_thunderbolt-5-external-ssd-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-22_thunderbolt-5-external-ssd-guide.html",
+    "title": "Thunderbolt 5外付けSSDの罠。ミニPCでのローカルLLM運用を快適にする「正解」の選び方",
+    "category": "PCパーツ・ガジェット",
+    "summary": "ミニPCでローカルLLMを動かすなら、ストレージ選びが命。最新のThunderbolt 5対応ケースやハイエンドSSDの魅力、そして見落としがちな「発熱」と「DRAMレスの罠」について、失敗しないための選び方を徹底解説します。",
+    "tags": [
+      "Thunderbolt5",
+      "ミニPC",
+      "ローカルLLM",
+      "外付けSSD",
+      "NVMe"
+    ],
+    "image_rel": "assets/2026-12-22_thunderbolt-5-external-ssd-guide.jpg",
+    "published_date": "2026-12-22",
+    "published_at": "2026-12-22 02:02:55",
+    "products_count": 3
+  },
+  {
     "slug": "anker-nano-power-strip-vs-cable-tray",
     "filename": "2026-12-22_anker-nano-power-strip-vs-cable-tray.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-22_anker-nano-power-strip-vs-cable-tray.html",
