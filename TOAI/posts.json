@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-comparison-ryzen-m4",
+    "filename": "2026-12-23_mini-pc-local-llm-comparison-ryzen-m4.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-23_mini-pc-local-llm-comparison-ryzen-m4.html",
+    "title": "ローカルLLMをミニPCで動かす！Core Ultra・Ryzen AI・M4から選ぶ失敗しない現実解",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "「手元のPCでAIを動かしたい」その夢、スペック選びを間違えると挫折します。カタログ上のNPU数値に惑わされず、メモリ帯域と拡張性、実用的な推論速度の観点から、今選ぶべきMINISFORUM、Beelink、Apple Mac mini M4の3モデルを徹底比較。失敗…",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Apple M4",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-23_mini-pc-local-llm-comparison-ryzen-m4.jpg",
+    "published_date": "2026-12-23",
+    "published_at": "2026-12-23 01:34:12",
+    "products_count": 3
+  },
+  {
     "slug": "airtag-vs-anker-vs-xiaomi-smart-tag-guide",
     "filename": "2026-12-23_airtag-vs-anker-vs-xiaomi-smart-tag-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-23_airtag-vs-anker-vs-xiaomi-smart-tag-guide.html",
