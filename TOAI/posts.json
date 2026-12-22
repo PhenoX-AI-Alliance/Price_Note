@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-selection-guide",
+    "filename": "2026-12-22_local-llm-mini-pc-selection-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-22_local-llm-mini-pc-selection-guide.html",
+    "title": "ローカルLLM用ミニPC選び：Mac miniかRyzen AIか？メモリ容量と速度の現実解",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "高騰するGPUに代わる選択肢として注目されるローカルLLM環境。Mac miniやRyzen AI搭載機など、各モデルのスペックと「実際に動かした時のリアル」を徹底比較。失敗しないためのメモリ容量とコストの最適解を提案します。",
+    "tags": [
+      "MiniPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Mac mini",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-22_local-llm-mini-pc-selection-guide.jpg",
+    "published_date": "2026-12-22",
+    "published_at": "2026-12-22 16:43:51",
+    "products_count": 3
+  },
+  {
     "slug": "m6-mac-mini-vs-ryzen-ai-minipc-llm",
     "filename": "2026-12-22_m6-mac-mini-vs-ryzen-ai-minipc-llm.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-22_m6-mac-mini-vs-ryzen-ai-minipc-llm.html",
