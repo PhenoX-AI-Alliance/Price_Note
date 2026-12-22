@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-selection-guide",
+    "filename": "2026-12-23_mini-pc-local-llm-selection-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-23_mini-pc-local-llm-selection-guide.html",
+    "title": "ミニPCでローカルLLMは動く？後悔しないメモリ・NPU選びとおすすめ3選",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "最新のNPU搭載ミニPCでローカルLLMを動かしたい。しかし、カタログスペックだけで選ぶとメモリ不足で使い物にならない事態に。本記事では、失敗しないためのメモリ帯域・容量の重要性と、Mac mini・Windows機それぞれのリアルな選択肢を徹底比較します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "AI PC",
+      "Mac mini",
+      "Ryzen AI"
+    ],
+    "image_rel": "assets/2026-12-23_mini-pc-local-llm-selection-guide.jpg",
+    "published_date": "2026-12-23",
+    "published_at": "2026-12-23 02:12:42",
+    "products_count": 3
+  },
+  {
     "slug": "mini-pc-local-llm-comparison-ryzen-m4",
     "filename": "2026-12-23_mini-pc-local-llm-comparison-ryzen-m4.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-23_mini-pc-local-llm-comparison-ryzen-m4.html",
