@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="夕方の手首の痛みに悩むデスクワーカーへ。最新トラックボール4機種の機能、使い心地、デメリットを徹底比較し、あなたに最適な1台の選び方を解説します。">
+<link rel="icon" href="data:,">
+<title>トラックボールは本当に疲れない？新型4機種の機能と選び方｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>デスク環境・周辺機器</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">デスク環境・周辺機器</span>
+    <h1>トラックボールは本当に疲れない？新型4機種の機能と選び方</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-23</b></span>
+      <span>カテゴリ: <b>デスク環境・周辺機器</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#トラックボール</span><span class="tag-chip">#デスク環境</span><span class="tag-chip">#PC周辺機器</span><span class="tag-chip">#エルゴノミクス</span><span class="tag-chip">#作業効率化</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-23_trackball-comparison-2025.jpg" alt="トラックボールは本当に疲れない？新型4機種の機能と選び方"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>夕方になると手首がピキピキと痛み、マウスを動かす腕が重だるい。そんなデスクワークの慢性的な疲労に悩む人へ、最新のトラックボール4機種を比較し、本当に疲れが取れるのかを検証します。無理に全部を買い揃える必要はありません。自分の手の大きさや作業スタイルに合う1台を見極めましょう。</p>
+<h2>結論 — 先に言います</h2>
+<ul>
+<li>予算度外視で最高の滑らかさとカスタマイズ性を求めるなら、55mm大玉のKensingtonエキスパートマウスPro TB900EQが選択肢になります。</li>
+<li>キーボードとポインティングデバイスの操作を集約して効率を極めたいなら、レイヤー機能を備えたKeychron Nape Proが向いています。</li>
+<li>長時間の事務作業で手首の疲労を和らげ、静音性と角度調整の定番を求めるなら、Logicool MX ERGO Sで間違いありません。</li>
+<li>コストを抑えて初めてのトラックボールを試してみたいなら、エレコムのISTから始めるのが現実的です。</li>
+</ul>
+<p>購入を検討する際は、Amazonの通常価格だけでなく、楽天市場のお買い物マラソンやスーパーSALE、Yahoo!ショッピングの5のつく日などのポイント還元を合わせた実質価格を比較するのがお得に手に入れるコツです。まずはご自身のデスク環境や予算と照らし合わせながら、気になるモデルの価格やセール情報をチェックしてみてください。</p>
+<p>デスクワーク中の手首の痛みや腕の重だるさに悩む人に向けて、最新のトレンドであるトラックボール4機種を比較し、自分の作業スタイルに最も適した1台を選ぶための指針を解説します。</p>
+<p>結論から言うと、予算や操作スタイルの好みによって選ぶべきモデルは明確に分かれます。圧倒的な滑らかさとカスタマイズ性を求めるならKensingtonエキスパートマウスProTB900EQ、キーボードと操作を集約したいならKeychron Nape Pro、定番の安定感と静音性を重視するならLogicool MX ERGO S、コストを抑えて手軽に試したいならエレコムISTがそれぞれ適しています。</p>
+<h2>トラックボールがデスクワークの疲労を軽減する理由</h2>
+<p>夕方になると手首がピキピキと痛む、マウスを大きく動かすのが億劫になるといった悩みは、手首の関節を固定して指先だけで操作できるトラックボールを導入することで大きく改善されます。マウスパッドのスペースが不要になるため、狭いデスクでも書類を広げながら快適に作業できるメリットがあります。</p>
+<p>一方で、親指操作が合わない人や、ゲーミングマウスのような軽快な滑りを求める人には向かないケースもあるため、特徴を正しく理解して選ぶことが重要です。</p>
+<h2>トラックボール4機種 比較表</h2>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Kensington エキスパートマウスPro TB900EQ</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Keychron Nape Pro</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Logicool MX ERGO S</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">エレコム IST</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">タイプ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">人差し指・中指操作（大玉）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">特殊レイアウト・複数キー</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">親指操作（角度調整式）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">親指操作・スタンダード</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">参考価格帯</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ハイエンド・高価格帯</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約12,650円（ミドルレンジ）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">定番・ミドルハイ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">エントリー〜ミドル</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">コア仕様・特徴</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">55mm大型ボール、デュアルセンサー、左右2基のスクロールローラー、最大16機能割当</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">6キー＋トラックボール、OctaShiftレイヤー設定、ギズモード共同開発</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">静音クリック、傾斜角の2段階調整、FLOW対応の定番エルゴ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">独自設計の握り心地、実用性と価格のバランスを重視した設計</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">強み</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">圧倒的な大玉による滑らかなカーソル移動と豊富なボタンカスタマイズ性</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">作業効率を劇的に変えるキー連携とギーク心をくすぐる多機能性</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">長時間の事務作業でも疲れにくい鉄板のフィット感と静音性</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">手頃な価格と日常使いに最適化された無理のないホールド感</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">弱み・注意点</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">本体サイズが大きくデスク上のスペースを取る。価格が高価</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">独特なキーレイアウトやレイヤー機能に慣れるための学習コストが必要</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">親指操作が合わない人には不向き。重量があり持ち運びには不向き</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">特出する尖った機能はないため、多ボタンを求める人には物足りない</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">向いている人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">予算度外視で最高の操作性とカスタマイズ性を求めるヘビーユーザー</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">キーボードとマウスの操作を集約し、作業フローを効率化したい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">手首の疲労に悩み、信頼性の高い定番の親指操作モデルを求める人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">初めてトラックボールを導入し、コストパフォーマンスを重視する人</td>
+</tr>
+</tbody>
+</table></div>
+<h2>予算・用途別で選ぶ最新トラックボール4機種の検証</h2>
+<h3>1. Kensington エキスパートマウスProTB900EQ（ハイエンド・妥協なしの上位モデル）</h3>
+<p>直径55mmの大型ボールとデュアルセンサーを採用した、Kensingtonのフラッグシップモデルです。左右2基のスクロールローラーを備え、最大16通りの機能を割り当てられるため、動画編集やプログラミングなどショートカットを多用するヘビーユーザーに向いています。本体サイズが大きくデスク上のスペースを取る点と、価格が高価である点が許容できるなら、唯一無二の操作性を手に入れられます。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Kensington エキスパートマウスPro TB900EQ</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">55mmの大玉とデュアルセンサーがもたらす圧倒的な滑らかさと、最大16機能のカスタマイズ性を誇る最高峰フラッグシップモデル。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: ハイエンド・高価格帯</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 予算度外視で最高の操作性を求めるヘビーユーザー</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FKensington%2520%25E3%2582%25A8%25E3%2582%25AD%25E3%2582%25B9%25E3%2583%2591%25E3%2583%25BC%25E3%2583%2588%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2520Pro%2520TB900EQ%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Kensington%20%E3%82%A8%E3%82%AD%E3%82%B9%E3%83%91%E3%83%BC%E3%83%88%E3%83%9E%E3%82%A6%E3%82%B9%20Pro%20TB900EQ&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DKensington%2520%25E3%2582%25A8%25E3%2582%25AD%25E3%2582%25B9%25E3%2583%2591%25E3%2583%25BC%25E3%2583%2588%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2520Pro%2520TB900EQ" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>2. Keychron Nape Pro（ギークな作業効率化・ミドルレンジ）</h3>
+<p>Keychronとギズモード・ジャパンが共同開発した、6キーとトラックボールを一体化した小型モデルです。独自のレイヤー設定機能であるOctaShiftを備え、キーボードとポインティングデバイスの往復を最小限に抑えます。設定を追い込む楽しさがある一方で、独特な操作性に慣れるための学習コストが必要となります。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Keychron Nape Pro</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">6つのキーとレイヤー機能を搭載し、キーボードとマウスの操作を集約してワークフローを劇的に変えるギーク向けモデル。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約12,650円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 作業効率を極限まで高めたいキーボード愛好家</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FKeychron%2520Nape%2520Pro%2520%25E3%2583%2588%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%25E3%2583%259C%25E3%2583%25BC%25E3%2583%25AB%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Keychron%20Nape%20Pro%20%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DKeychron%2520Nape%2520Pro%2520%25E3%2583%2588%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%25E3%2583%259C%25E3%2583%25BC%25E3%2583%25AB" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>3. Logicool MX ERGO S（定番のエルゴノミクス・静音モデル）</h3>
+<p>長年支持されてきた親指操作モデルのアップデート版です。傾斜角を20度または0度に調整できるエルゴノミクス形状はそのままに、クリック音が静音化されました。複数の端末を行き来するFLOW機能も備えており、長時間の事務作業や資料作成において最も失敗の少ない手堅い選択肢です。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Logicool MX ERGO S</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">角度調整可能なエルゴノミクス形状と静音クリックを両立し、長時間の事務作業でも手首が疲れにくい鉄板の定番モデル。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: ミドルハイ・定番モデル</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 手首の疲労に悩むデスクワーカー全般</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520MX%2520ERGO%2520S%2520%25E3%2583%2588%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%25E3%2583%259C%25E3%2583%25BC%25E3%2583%25AB%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Logicool%20MX%20ERGO%20S%20%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DLogicool%2520MX%2520ERGO%2520S%2520%25E3%2583%2588%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%25E3%2583%259C%25E3%2583%25BC%25E3%2583%25AB" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>4. エレコム IST（エントリー・コスパ重視モデル）</h3>
+<p>エレコムの独自設計による、無理のないホールド感を追求したスタンダードモデルです。過剰な機能をそぎ落とし、日常的なブラウジングや軽作業において手頃な価格でトラックボールの使用感を試してみたい人に適しています。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">エレコム IST</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">無理のない握り心地と実用性を両立させ、初めてのトラックボール導入でも手に取りやすいコストパフォーマンスに優れたモデル。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: エントリー〜ミドル</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 手頃な価格でトラックボールを試してみたい初心者</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A8%25E3%2583%25AC%25E3%2582%25B3%25E3%2583%25A0%2520IST%2520%25E3%2583%2588%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%25E3%2583%259C%25E3%2583%25BC%25E3%2583%25AB%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%20IST%20%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2582%25A8%25E3%2583%25AC%25E3%2582%25B3%25E3%2583%25A0%2520IST%2520%25E3%2583%2588%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%25E3%2583%259C%25E3%2583%25BC%25E3%2583%25AB" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>トラックボール導入で変わる毎日のデスクワーク</h2>
+<ol>
+<li>
+<p>夕方のデスクワークで手首の痛みに悩まされない
+一般的なマウスを一日中動かしていると、手首の小さな骨や腱がこすれ合い、夕方には鈍い痛みが走りがちです。トラックボールなら腕や手首を机に固定したまま、指先だけでカーソルを動かせるため、関節への負担が劇的に減り、仕事終わりの疲労感が大きく軽減されます。</p>
+</li>
+<li>
+<p>机の上が狭くても快適に作業できる
+マウスを大きく滑らせるためのスペースが机上に要りません。資料やノートを広げた狭いデスクの上でも、本体を置くわずかなスペースさえあれば、どれだけカーソルを動かしても手元が窮屈になることはありません。</p>
+</li>
+<li>
+<p>アプリの切り替えやスクロールが手元で完結する
+複数ボタンやスクロールローラー、レイヤー機能を活用すれば、キーボードに手を伸ばさず、手元の操作だけでブラウザのタブ移動や画面の横スクロールがスムーズに行えます。作業の流れが途切れないため、集中力を保ったままタスクを片付けられます。</p>
+</li>
+</ol>
+<h2>トラックボールが向かない人・注意すべきポイント</h2>
+<p>すべての人がトラックボールに移行すべきかというと、そうではありません。以下に該当する人は、無理に購入しない方が時間と出費を無駄にせずに済みます。</p>
+<ul>
+<li>瞬間的な激しいエイムや、ゲーミングマウスのような軽快なすべりを求める人（ゲーム用途には基本的に向きません）</li>
+<li>親指の関節や付け根にすでに慢性的な痛みがある人（親指操作モデルを選ぶと症状を悪化させる恐れがあります）</li>
+<li>新しい操作方法やボタン設定を覚えるのが面倒、または現状の普通のマウスに全く不満がない人</li>
+</ul>
+<p>購入を検討する際は、以下の失敗や落とし穴に注意してください。</p>
+<ul>
+<li>デスクのサイズを確認せずにKensingtonのような大型大玉モデルを購入し、キーボードと干渉して置けなくなるケース。</li>
+<li>自分にとって親指操作と人差し指・中指操作のどちらが向いているかを確かめずに、流行りだけで選んでしまうケース。</li>
+<li>Amazonの通常価格だけで即決し、後から楽天市場のポイント還元率を見落としてしまうケース。</li>
+</ul>
+<h2>主要ECサイトの実質価格と買い方のポイント</h2>
+<p>トラックボールはモデルによって参考価格帯や実売価格の幅が広いため、各ECサイトのセールやポイント還元を組み合わせて購入するのが賢い選び方です。</p>
+<p>Amazon
+タイムセール祭りやプライムデー、スマイルSALEなどの大型セール期間に割引対象になりやすい傾向があります。特にLogicool製品やエレコム製品はセール時のポイントアップキャンペーンと重なることで、実質価格を抑えて購入できるケースが多く見られます。普段からプライム会員であれば配送料の面も含めて手軽に注文できます。</p>
+<p>楽天市場
+お買い物マラソンやスーパーSALEなどの買いまわりイベント、およびSPU（スーパーポイントアッププログラム）を活用することで、大量の楽天ポイント還元を受けられます。Kensingtonのような比較的高価格帯のフラッグシップモデルや、公式ストアの出店が多いKeychron製品などを狙う際、実質的な負担を大きく軽減できるメリットがあります。</p>
+<p>Yahoo!ショッピング
+ソフトバンクユーザーやY!mobileユーザー、あるいはPayPayを日常的に利用している場合にお得になりやすい販路です。日曜日や「5のつく日」のキャンペーンを狙うことで、PayPayポイントの還元率が大幅に跳ね上がり、実質価格ベースで最も安く手に入るケースがあります。</p>
+<h2>よくある疑問（FAQ）</h2>
+<p>Q1 トラックボールに慣れるまでどれくらい時間がかかりますか？
+A 人によって異なりますが、一般的なマウスから移行した場合、違和感なく操作できるようになるまでに数日から1週間程度の慣れが必要です。特に親指操作モデルのLogicool MX ERGO Sやエレコム ISTは、これまでのマウスに近い感覚で握れるため比較的スムーズに移行できます。一方、大玉の人差し指操作モデルや複数キーを組み合わせるKeychron Nape Proなどは、数週間かけて自分のワークフローに馴染ませていく意識が求められます。</p>
+<p>Q2 トラックボールはゲームや動画編集に向いていますか？
+A 目的のアプリやジャンルによって向き不向きが分かれます。細かなエイムや瞬発的なカーソル移動が求められるFPSなどの対戦型ゲームには基本的に向いていません。一方で、タイムラインを長時間スクロールし続ける動画編集や、多数のショートカットキーを割り当てて効率を上げるプログラミング、事務作業においては、腕を動かさずに手元で完結するため非常に高い適性を持っています。</p>
+<p>Q3 親指操作と人差し指・中指操作はどちらを選ぶべきですか？
+A これまでの一般的なマウスの操作感を維持したい場合や、手首をひねらずに自然な角度で握りたい場合は、Logicool MX ERGO Sやエレコム ISTなどの親指操作モデルが馴染みやすい傾向,にあります。逆に、手首だけでなく親指の付け根にも負担をかけたくない場合や、直径55mmの大玉で画面の端まで一気にカーソルを飛ばしたい場合は、KensingtonエキスパートマウスPro TB900EQのような人差し指・中指操作モデルが適しています。</p>
+<h2>購入前の最終チェックリスト</h2>
+<ul>
+<li>
+<p>デスク上の設置スペースは足りているか
+Kensingtonのような大型大玉モデルを置く場合、キーボードの横や手前に十分な面積があるかをメジャーなどで事前に確認してください。</p>
+</li>
+<li>
+<p>自分の手のサイズや握り方に合っているか
+親指操作のフィット感や、複数キーのレイアウトが自分の手の大きさに無理なく収まるか、家電量販店などの実機展示で一度確かめておくと失敗を防ぐことができます。</p>
+</li>
+<li>
+<p>セールやポイント還元のタイミングを見極めているか
+今すぐ必要な作業環境でない限りは、主要ECサイトの直近のセールスケジュールやポイントアップ日を確認してから決済することをおすすめします。</p>
+</li>
+</ul>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-12-23_docking-station-comparison-anker-sanwa-elecom.jpg" alt="デスク配線をケーブル1本へ。ドッキングステーション厳選3機種比較レビュー"></div><div class="article-in"><div class="article-meta"><span class="cat">デスク環境・周辺機器</span><span class="date">2026-12-23</span></div><h3>デスク配線をケーブル1本へ。ドッキングステーション厳選3機種比較レビュー</h3><p>デスク上のごちゃつき、毎日の抜き差し。そんなイライラを解消するドッキングステーション。Anker、サンワサプライ、エレコムの個性派3モデルを徹底比較。あなたの作業スタイルに最適な「1台」を見極めます。</p><a class="read" href="2026-12-23_docking-station-comparison-anker-sanwa-elecom.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-23_thunderbolt-5-dock-comparison-guide.jpg" alt="Thunderbolt 5ドック選びで失敗しない！電源・耐久性・コスパを比較して自分に最適な1台を見つける"></div><div class="article-in"><div class="article-meta"><span class="cat">デスク環境・周辺機器</span><span class="date">2026-12-23</span></div><h3>Thunderbolt 5ドック選びで失敗しない！電源・耐久性・コスパを比較して自分に最適な1台を見つける</h3><p>高価なThunderbolt 5ドック。安易に買うと「数年で壊れた」「オーバースペックだった」と後悔します。電源内蔵型か外付けAC型か、その違いが寿命と使い勝手を左右します。用途別のおすすめ4モデルを徹底比較しました。</p><a class="read" href="2026-12-23_thunderbolt-5-dock-comparison-guide.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-23_mouse-vs-trackball-comparison-mx-master-4.jpg" alt="【後悔したくない】高機能マウス vs トラックボール！MX Master 4・最新4機種の選び方と致命的な落とし穴"></div><div class="article-in"><div class="article-meta"><span class="cat">デスク環境・周辺機器</span><span class="date">2026-12-23</span></div><h3>【後悔したくない】高機能マウス vs トラックボール！MX Master 4・最新4機種の選び方と致命的な落とし穴</h3><p>長時間のデスクワークで手首が疲れていませんか？ロジクールMX Master 4から最新トラックボールまで、人気4機種を徹底比較。操作性・疲労感・サイズ感の違いを本音でレビューし、あなたの作業スタイルに最適な「一生モノの相棒」を見極めます。</p><a class="read" href="2026-12-23_mouse-vs-trackball-comparison-mx-master-4.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
