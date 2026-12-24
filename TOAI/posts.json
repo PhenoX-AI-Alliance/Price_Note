@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-selection-guide",
+    "filename": "2026-12-24_local-llm-mini-pc-selection-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-24_local-llm-mini-pc-selection-guide.html",
+    "title": "Ryzen AI 9のTOPS値に騙されるな！ローカルLLM用ミニPC選び、失敗しないための3つの鉄則",
+    "category": "PCパーツ・ガジェット",
+    "summary": "カタログ上のNPU性能（TOPS）だけでミニPCを選んでいませんか？ローカルLLMの実力はメモリ帯域と冷却が命。実運用で後悔しないための、用途別おすすめモデルと失敗しない選び方を徹底解説します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "NVIDIA",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-24_local-llm-mini-pc-selection-guide.jpg",
+    "published_date": "2026-12-24",
+    "published_at": "2026-12-24 11:43:50",
+    "products_count": 3
+  },
+  {
     "slug": "qi2-magsafe-charging-stand-comparison",
     "filename": "2026-12-24_qi2-magsafe-charging-stand-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-24_qi2-magsafe-charging-stand-comparison.html",
