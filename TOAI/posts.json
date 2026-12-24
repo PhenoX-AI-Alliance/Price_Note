@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-llm-comparison-ryzen-m4",
+    "filename": "2026-12-25_mini-pc-llm-comparison-ryzen-m4.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-25_mini-pc-llm-comparison-ryzen-m4.html",
+    "title": "Ryzen AI 9・M4の落とし穴｜失敗しないミニPC選びとLLM推論の真実",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "最新のAI対応ミニPCは、スペック表の数字だけで選ぶと失敗します。ベアボーンの罠、付属品の欠落、メモリ帯域の重要性……。ローカルLLMを快適に動かすために知っておくべき、製品ごとの「リアルな注意点」を徹底比較。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Mac mini M4",
+      "ガジェット比較"
+    ],
+    "image_rel": "assets/2026-12-25_mini-pc-llm-comparison-ryzen-m4.jpg",
+    "published_date": "2026-12-25",
+    "published_at": "2026-12-25 00:42:16",
+    "products_count": 4
+  },
+  {
     "slug": "used-ryzen-mini-pc-local-llm-reality",
     "filename": "2026-12-25_used-ryzen-mini-pc-local-llm-reality.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-25_used-ryzen-mini-pc-local-llm-reality.html",
