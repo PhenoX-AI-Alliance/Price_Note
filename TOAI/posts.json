@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-comparison-m4-vs-beelin-vs-len",
+    "filename": "2026-12-24_local-llm-mini-pc-comparison-m4-vs-beelin-vs-len.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-24_local-llm-mini-pc-comparison-m4-vs-beelin-vs-len.html",
+    "title": "【検証】ローカルLLM用ミニPC選びで失敗しない！3機種の電気代・メモリ・修理費を徹底比較",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "24時間動かし続けるローカルLLMの母艦、何を買うのが正解？Mac mini M4、Beelink、Lenovoの3機種を比較。電気代、メモリ増設、故障時のリスクまで、3年間の運用コスト（TCO）を見据えた「後悔しない選び方」を本音で解説します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "AI構築",
+      "省エネPC",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-24_local-llm-mini-pc-comparison-m4-vs-beelin-vs-len.jpg",
+    "published_date": "2026-12-24",
+    "published_at": "2026-12-24 16:20:12",
+    "products_count": 3
+  },
+  {
     "slug": "minipc-nvme-ssd-dram-less-vs-pro",
     "filename": "2026-12-24_minipc-nvme-ssd-dram-less-vs-pro.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-24_minipc-nvme-ssd-dram-less-vs-pro.html",
