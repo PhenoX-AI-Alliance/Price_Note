@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-vs-mac-mini-local-llm-comparison",
+    "filename": "2026-12-25_mini-pc-vs-mac-mini-local-llm-comparison.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-25_mini-pc-vs-mac-mini-local-llm-comparison.html",
+    "title": "20万円でGemma 4は動く？M6 Mac mini vs Ryzen・IntelミニPC、後悔しない選び方",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "最新のローカルLLM「Gemma 4」を快適に動かしたい。20万円の予算で、圧倒的コスパのMac miniか、拡張性重視のWindowsミニPCか、それとも安定のASUSか。失敗しないためのリアルな比較と選び方を伝授します。",
+    "tags": [
+      "MiniPC",
+      "ローカルLLM",
+      "Gemma4",
+      "Macmini",
+      "AIワークステーション"
+    ],
+    "image_rel": "assets/2026-12-25_mini-pc-vs-mac-mini-local-llm-comparison.jpg",
+    "published_date": "2026-12-25",
+    "published_at": "2026-12-25 02:26:28",
+    "products_count": 3
+  },
+  {
     "slug": "mini-pc-kvm-llm-desk-setup",
     "filename": "2026-12-25_mini-pc-kvm-llm-desk-setup.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-25_mini-pc-kvm-llm-desk-setup.html",
