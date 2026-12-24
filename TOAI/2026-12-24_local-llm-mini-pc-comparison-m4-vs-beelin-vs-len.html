@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="24時間動かし続けるローカルLLMの母艦、何を買うのが正解？Mac mini M4、Beelink、Lenovoの3機種を比較。電気代、メモリ増設、故障時のリスクまで、3年間の運用コスト（TCO）を見据えた「後悔しない選び方」を本音で解説します。">
+<link rel="icon" href="data:,">
+<title>【検証】ローカルLLM用ミニPC選びで失敗しない！3機種の電気代・メモリ・修理費を徹底比較｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>MiniPC・ローカルLLM</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">MiniPC・ローカルLLM</span>
+    <h1>【検証】ローカルLLM用ミニPC選びで失敗しない！3機種の電気代・メモリ・修理費を徹底比較</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-24</b></span>
+      <span>カテゴリ: <b>MiniPC・ローカルLLM</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#ミニPC</span><span class="tag-chip">#ローカルLLM</span><span class="tag-chip">#AI構築</span><span class="tag-chip">#省エネPC</span><span class="tag-chip">#デスク環境</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-24_local-llm-mini-pc-comparison-m4-vs-beelin-vs-len.jpg" alt="【検証】ローカルLLM用ミニPC選びで失敗しない！3機種の電気代・メモリ・修理費を徹底比較"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>GPUなしでローカルLLMを自宅に24時間常時稼働させたい。そう考えたとき、頭をよぎるのは「電気代」「熱による寿命」「故障時の修理・ダウンタイム」ではないでしょうか。</p>
+<p>最近では軽量ランタイムや量子化モデルの進化により、高価な外部GPUがなくても小型PCやMacのCPU・ユニファイドメモリでAIを動かす環境は十分に現実的です。しかし、安さだけで選ぶと「メモリ不足で動かない」「サポートが遠すぎて使い物にならない」といった罠が待ち構えています。</p>
+<p>今回は、ローカルLLMの母艦候補として有力な3機種をピックアップし、3年間の総所有コスト（TCO）と生活者の視点からリアルな実態を検証します。</p>
+<h2>結論 — 先に言います</h2>
+<ul>
+<li><strong>電気代と静音性を最優先するなら</strong>：Apple Mac mini M4。アイドル約4Wの驚異的な省電力性は、24時間稼働において最強の武器になります。ただし、後からのメモリ増設が一切できないため、最初から24GB以上の構成を選ぶ覚悟が必要です。</li>
+<li><strong>コスパとメモリ容量を重視するなら</strong>：Beelink SER8。最初から32GBメモリを搭載し、Windows環境で複数のAIツールを動かすのに最適です。ただし、海外メーカーゆえのサポート体制や、Macより高い電気代は許容すべきポイントです。</li>
+<li><strong>故障時の安心感（保守）を最優先するなら</strong>：Lenovo ThinkCentre M75q Tiny Gen 5。国内の迅速なプレミアサポートを選べ、ビジネス基準の堅牢性で「止まらない」安心感があります。ただし、メモリ増設には自力での換装コストが必要です。</li>
+</ul>
+<p>全員に合う万能機はありません。自分の運用スタイルに合わせて選んでください。</p>
+<h2>この機材を導入すると日々の作業環境はどう変わるのか</h2>
+<p>ローカルLLMの母艦が自宅にあることで、クラウドのAPI料金やプライバシーの壁を気にせず、AIを生活の一部に溶け込ませることができます。</p>
+<ol>
+<li><strong>プライベートな情報の自動整理</strong>：個人の日記や仕事のメモ、PDFを読み込ませたAIアシスタントが、ネット回線や外部サーバーの障害を気にせず、セキュアに要約や壁打ちを行います。</li>
+<li><strong>スマートホームの知能化</strong>：24時間稼動させておけば、タスク管理や自動化スクリプトを実行する「家の脳」として、止まることのないバックエンドを構築できます。</li>
+<li><strong>ノイズレスなデスク環境</strong>：今回紹介する機種はいずれも超小型。ファンノイズが抑えられたモデルを選べば、リビングや書斎の空気を壊さず、静かにAIと対話できます。</li>
+</ol>
+<h2>ローカルLLM運用・3年ランニングコスト小型PC3機種比較表</h2>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Apple Mac mini M4 (24GB/512GB)</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Beelink SER8 (Ryzen 7 8745HS / 32GB/1TB)</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Lenovo ThinkCentre M75q Tiny Gen 5 (Ryzen 5 PRO 8500GE)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>参考価格帯</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Apple公式・家電量販店（メモリ増設不可のため初期投資高め）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Amazon・セール時（32GB搭載で非常に高コスパ）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">公式・ビジネス向けセール（保守オプションで変動）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>推論環境</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Apple M4（ユニファイドメモリ）。帯域が広く、軽量モデルをスムーズに展開。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Ryzen 7 8745HS。Windowsのx86系AIツールとの親和性が高い。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Ryzen 5 PRO 8500GE。省電力重視。純粋な推論速度では一歩譲る。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>アイドル消費電力 &amp; 3年電気代</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">極めて低い（約4W）。3年の電気代は数千円程度。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">やや高い（10〜15W前後）。Macと比較し電気代の差は蓄積される。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">省電力だがx86基準。Macよりは電気代がかかる。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>強み・メリット</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">圧倒的な省電力と静音性。ユニファイドメモリによるVRAM制限のない実行能力。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">最初から大容量メモリ搭載。SSD増設も容易で、複数コンテナ運用に強い。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">国内手厚い保守（プレミアサポート）。ビジネス基準の堅牢性と安心感。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>弱み・注意点</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;"><strong>後からのメモリ・ストレージ増設が一切不可。</strong></td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">海外メーカーのため、サポートがメール往復で数週間かかるリスク。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">標準構成はメモリが控えめ。換装には追加コストと手間が必要。</td>
+</tr>
+</tbody>
+</table></div>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Apple Mac mini M4 (24GB/512GB)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">アイドル約4Wの圧倒的な省電力とユニファイドメモリで、静音かつ快適なAI母艦を構築できる。ただし後からメモリ増設は不可。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 12万円〜14万円前後 / 調査時点</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 電気代を最小限に抑えたいAI愛好家</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMac%2520mini%2520M4%252024GB%2520512GB%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Mac%20mini%20M4%2024GB%20512GB&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DMac%2520mini%2520M4%252024GB%2520512GB" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>各機種の特徴と見逃せない落とし穴</h2>
+<h3>Apple Mac mini M4（24GB/512GB構成）</h3>
+<p>圧倒的な省電力性と静音性でAI母艦として高い評価を集めるモデルです。アイドル時の消費電力が約4W前後と極めて低く、24時間稼働させても3年間の電気代が数千円程度におさまる点は、長期運用において大きなメリットです。</p>
+<p>しかし、<strong>最大の落とし穴は「後からメモリを増やせない」こと</strong>です。将来もっと大きなモデルを扱いたくなった際、本体ごと買い換える必要があります。また、macOS特有のライブラリ対応など、Windowsに比べると環境構築に知識を求められる場面もあります。</p>
+<h3>Beelink SER8（Ryzen 7 8745HS / 32GB / 1TB構成）</h3>
+<p>Windows環境でのx86系ローカルLLM実行や、周辺ツールとの連携を重視する層に最適です。最初から32GBのメモリを搭載しているため、Gemma等のモデルを読み込んでもメモリ溢れを起こしにくく、複数のAI関連APIサーバーを同時に立ち上げやすいのが強みです。</p>
+<p>注意すべきは、Macと比較してアイドル消費電力が高い点、そして<strong>海外メーカー製ゆえのサポートリスク</strong>です。故障時にパーツ交換まで数週間かかる可能性を許容できるか、あるいは自分でパーツをいじる知識があるかが分かれ目になります。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Beelink SER8 Ryzen 7 8745HS 32GB 1TB</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">最初から32GBメモリを搭載し、Windows環境で複数のAIツールを同時に動かすのに最適。SSDの増設も容易な高コスパ機。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 8万円〜10万円前後 / セール・クーポン適用時</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: Windowsで複数コンテナを動かしたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBeelink%2520SER8%2520Ryzen%25207%25208745HS%252032GB%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Beelink%20SER8%20Ryzen%207%208745HS%2032GB&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DBeelink%2520SER8%2520Ryzen%25207%25208745HS%252032GB" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>Lenovo ThinkCentre M75q Tiny Gen 5（Ryzen 5 PRO 8500GE）</h3>
+<p>ビジネス向け超小型デスクトップとして、とにかく「止まらない安心感」を求める人向けのモデルです。国内メーカーによる手厚い保守（プレミアサポート等）が選べ、万が一の故障時も迅速な対応が期待できます。</p>
+<p>ただし、ローカルLLM運用においては<strong>「メモリ増設の手間」</strong>がハードルになります。標準構成では容量が足りないことが多いため、自分でDDR5メモリを調達して換装するコストと手間を見込んでおく必要があります。純粋な処理能力よりも、信頼性を最優先するプロフェッショナル向けです。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Lenovo ThinkCentre M75q Tiny Gen 5 Ryzen 5 PRO 8500GE</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">国内メーカーならでは手厚い保守やプレミアサポートを選べ、ビジネス基準の堅牢性で24時間稼働の安心感がある。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 6万円〜8万円前後 / 公式クーポン適用時</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 故障時の国内サポートを最優先したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FThinkCentre%2520M75q%2520Tiny%2520Gen%25205%2520Ryzen%25205%2520PRO%25208500GE%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=ThinkCentre%20M75q%20Tiny%20Gen%205%20Ryzen%205%20PRO%208500GE&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DThinkCentre%2520M75q%2520Tiny%2520Gen%25205%2520Ryzen%25205%2520PRO%25208500GE" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>3年間のランニングコストとTCOの現実</h2>
+<p>電気代（31円/kWhで試算）の差は、3年間で数千円から1万円程度の違いです。この差額以上に重要なのは、<strong>「初期費用」「メモリ増設の有無」「故障時のダウンタイム（どれだけ長くAIが使えなくなるか）」</strong>をトータルで考えることです。</p>
+<ul>
+<li><strong>Mac mini</strong>: 「電気代の安さ」＋「静音性」＋「高性能なユニファイドメモリ」</li>
+<li><strong>Beelink</strong>: 「初期のメモリ容量」＋「Windowsの拡張性」＋「コストパフォーマンス"</li>
+<li><strong>Lenovo</strong>: 「国内保守の安心感」＋「24時間稼働の堅牢性"</li>
+</ul>
+<h2>購入前に必ず確認すべきチェックリスト</h2>
+<ul>
+<li>[ ] <strong>メモリの増設ができるか？</strong>: Macなら「最初から多め」を、Lenovo/Beelinkなら「増設の手間・費用」を計算に入れたか。</li>
+<li>[ ] <strong>サポートのリードタイム</strong>: 故障した際、数週間の停止（海外メーカー）を許容できるか、それとも国内保守が必要か。</li>
+<li>[ ] <strong>設置場所の熱と音</strong>: 24時間稼働させた際、ファンの駆動音が睡眠や仕事の邪魔にならないか。</li>
+<li>[ ] <strong>買い方の最適解</strong>: Amazonのクーポン、楽天のポイント還元、Yahoo!のPayPay還元。最も実質価格が下がるタイミングを見逃していないか。</li>
+</ul>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-12-24_local-llm-mini-pc-vs-mac-mini.jpg" alt="ローカルLLM用ミニPC vs Mac mini｜メモリ容量と実売価格の「罠」を徹底比較"></div><div class="article-in"><div class="article-meta"><span class="cat">MiniPC・ローカルLLM</span><span class="date">2026-12-24</span></div><h3>ローカルLLM用ミニPC vs Mac mini｜メモリ容量と実売価格の「罠」を徹底比較</h3><p>ローカルLLM環境の構築に、Ryzen AI搭載ミニPCとMac miniのどちらが最適か？カタログスペックでは見えないメモリ帯域の重要性と、後悔しないための「実質価格」の攻略法を、プロの視点で徹底解説します。</p><a class="read" href="2026-12-24_local-llm-mini-pc-vs-mac-mini.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-24_mini-pc-vs-mac-mini-m4-local-llm.jpg" alt="ローカルLLM用MiniPC選びで後悔しないために。Mac mini M4 vs Windows機、失敗しない境界線"></div><div class="article-in"><div class="article-meta"><span class="cat">MiniPC・ローカルLLM</span><span class="date">2026-12-24</span></div><h3>ローカルLLM用MiniPC選びで後悔しないために。Mac mini M4 vs Windows機、失敗しない境界線</h3><p>手元でAIを動かしたい。そんな願いを叶えるMiniPC選びは、スペック表の数字だけでは決まりません。メモリ容量、NPUの有無、そして配線のリアルまで。Mac miniとWindows機、どちらがあなたの生活に馴染むのか、失敗しないための真実を解説します。</p><a class="read" href="2026-12-24_mini-pc-vs-mac-mini-m4-local-llm.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-24_local-llm-mini-pc-comparison-mac-vs-geekom.jpg" alt="【徹底比較】ローカルLLM用ミニPC選び：Mac mini M4/M6 vs GEEKOM A9 Max、後悔しない選択肢は？"></div><div class="article-in"><div class="article-meta"><span class="cat">MiniPC・ローカルLLM</span><span class="date">2026-12-24</span></div><h3>【徹底比較】ローカルLLM用ミニPC選び：Mac mini M4/M6 vs GEEKOM A9 Max、後悔しない選択肢は？</h3><p>クラウドAIの月額課金から脱却し、自分だけのプライベートな推論環境を構築したい。そんな要望に応えるMac mini M4・M6とGEEKOM A9 Max。性能・電気代・拡張性の観点から、失敗しないための「本音」レビューをお届けします。</p><a class="read" href="2026-12-24_local-llm-mini-pc-comparison-mac-vs-geekom.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
