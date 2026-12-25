@@ -1,5 +1,24 @@
 [
   {
+    "slug": "ryzen-mini-pc-local-llm-guide",
+    "filename": "2026-12-25_ryzen-mini-pc-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-25_ryzen-mini-pc-local-llm-guide.html",
+    "title": "中古RyzenミニPCでローカルLLMは動く？コスパ最強のAI環境を作る選び方と注意点",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "高価なAI専用機は不要。型落ちのRyzen 7000番台ミニPCを活用し、7BクラスのローカルLLMを低予算で動かすための実践的なガイドです。メモリ増設の罠や静音性の選び方など、失敗しないためのリアルな比較と構成術を解説します。",
+    "tags": [
+      "MiniPC",
+      "ローカルLLM",
+      "Ryzen",
+      "スマートホーム",
+      "AI初心者"
+    ],
+    "image_rel": "assets/2026-12-25_ryzen-mini-pc-local-llm-guide.jpg",
+    "published_date": "2026-12-25",
+    "published_at": "2026-12-25 23:38:44",
+    "products_count": 3
+  },
+  {
     "slug": "gan-charger-67w-100w-160w-comparison",
     "filename": "2026-12-25_gan-charger-67w-100w-160w-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-25_gan-charger-67w-100w-160w-comparison.html",
