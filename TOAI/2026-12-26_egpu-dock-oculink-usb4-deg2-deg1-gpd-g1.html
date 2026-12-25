@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="ミニPCのグラフィック性能を底上げするeGPUドック。MINISFORUM DEG2、DEG1、GPD G1の特徴や接続規格の現実、失敗しない選び方を徹底解説します。">
+<link rel="icon" href="data:,">
+<title>OCuLinkとUSB4のeGPUドックはどれが買い？実売価格と接続の現実を徹底比較｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:9px 11px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px}
+
+/* blog hero & stats */
+.hero{padding:30px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.6vw,42px);line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%, #f3caca 64%)}
+@media (prefers-color-scheme: dark){.hero h1 em{background:linear-gradient(transparent 64%, #5a2b2b 64%)}}
+.lede{font-size:15.5px;color:var(--muted);max-width:48em;margin:0 0 16px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.meta-row b{color:var(--ink)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:14px 0 32px}
+.featured-media{background:var(--surface2);min-height:240px}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.featured-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+
+/* filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 15px;font-weight:700;font-size:13.5px;cursor:pointer;transition:all .15s}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search-input{margin-left:auto;min-width:220px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb img{width:100%;height:100%;object-fit:cover}
+.article-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--red);letter-spacing:.05em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.article h3{margin:0;font-size:16px;line-height:1.55;font-weight:700}
+.article p{margin:0;font-size:13.5px;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);margin-top:6px;display:inline-block}
+.article .read::after{content:" →"}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 38px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr 1fr}
+  .search-input{width:100%;margin-left:0}
+}
+@media (max-width:600px){
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>PCパーツ・ガジェット</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">PCパーツ・ガジェット</span>
+    <h1>OCuLinkとUSB4のeGPUドックはどれが買い？実売価格と接続の現実を徹底比較</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-26</b></span>
+      <span>カテゴリ: <b>PCパーツ・ガジェット</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#eGPU</span><span class="tag-chip">#MINISFORUM</span><span class="tag-chip">#GPD</span><span class="tag-chip">#ミニPC</span><span class="tag-chip">#PCパーツ</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-26_egpu-dock-oculink-usb4-deg2-deg1-gpd-g1.jpg" alt="OCuLinkとUSB4のeGPUドックはどれが買い？実売価格と接続の現実を徹底比較"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>ミニPCやノートPCのグラフィックス性能を手軽に引き上げる手段として、外付けGPU（eGPU）ドックへの関心が高まっています。しかし、データの転送速度に優れたOCuLinkを取るか、利便性やホットプラグ対応を重視してUSB4を選ぶかで迷うユーザーは少なくありません。</p>
+<p>ミニPCの処理能力を底上げし、重量級の3Dゲームや動画編集、さらにはローカルLLMの推論環境を快適に構築するうえで、どのモデルが現実的な選択肢になるのか、実際のスペックや実売価格、ユーザーの評価を交えて整理します。</p>
+<h2>結論 — 先に言います</h2>
+<p>手持ちのPC環境やデスクのスペース、そして予算に応じて選ぶべき製品は明確に分かれます。</p>
+<p>最新の接続規格に対応し、将来性や汎用性を重視するならMINISFORUM DEG2が有力な候補になります。一方、コストを抑えて手持ちのデスクトップ用GPUを流用したいのであれば、OCuLink専用のMINISFORUM DEG1が堅実な選択です。また、パーツの組み立てやむき出しの配線を避け、デスクをすっきりさせたい場合は、GPUと電源が一体になったGPD G1のような完成品を選ぶのが後悔のない方法です。</p>
+<p>全員にすべてのモデルが最適というわけではありません。自身の所有するPCのポート規格と、デスク上の設置スペースを照らし合わせて選ぶことが重要です。</p>
+<h2>ミニPCの性能不足を補うeGPUという選択肢</h2>
+<p>コンパクトな筐体と省電力を両立するミニPCは、日常的な作業やビジネス用途において非常に優秀です。しかし、内蔵グラフィックスの性能には限界があり、本格的な3Dゲームや4K動画のレンダリング、大規模なローカルLLMの動作などでは処理が追いつかなくなる場面があります。</p>
+<p>ここに外付けGPUドックを接続することで、デスクトップPCと同等のグラフィックボードのパワーを後付けで拡張できます。ただし、接続方法やハードウェアの仕様によって、得られるパフォーマンスや使い勝手には大きな違いがあります。</p>
+<h2>eGPU主要3製品 徹底比較表</h2>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">MINISFORUM DEG2</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">MINISFORUM DEG1</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">GPD G1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">参考価格帯（実売）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約35,999円前後（ベアボーン）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約2万円台（ベアボーン）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約10万円前後（GPU内蔵完成品）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">接続方式</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">USB4 V2.0（Thunderbolt 5） / OCuLink 両対応</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">OCuLink専用</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">OCuLink / USB4</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">内蔵GPU・電源</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">なし（別途ATX/SFX電源とGPUを用意）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">なし（別途ATX/SFX電源とGPUを用意）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Radeon RX 7600M XT内蔵 / 電源内蔵</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">強み</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">最新規格の両対応による高い汎用性と高速データ転送</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">OCuLinkによるボトルネックの少ない低価格な接続環境</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ケーブル1本ですぐ使えるコンパクトさと持ち運びやすさ</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">弱み・注意点</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">パーツの個別購入と組み上げの手間、設置スペースが必要</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ホットプラグ非対応、配線がむき出しになる、電源・GPUが別途必須</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">グラフィックボードの換装ができない、価格が高め</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">向いている人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">最新の接続環境で手持ちのGPUを活かしたい、拡張性を重視する人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">コストを抑えてOCuLinkの高速な描画環境を構築したい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">机上のスペースを圧迫せず、買ってすぐにeGPU環境を導入したい人</td>
+</tr>
+</tbody>
+</table></div>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">MINISFORUM DEG2 eGPUドック</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">Thunderbolt 5とOCuLinkの両方に対応し、手持ちのGPUを活かせる最新ハイブリッドドック。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約35,999円前後（ベアボーン）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 最新規格で拡張性を重視したい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMINISFORUM%2520DEG2%2520eGPU%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=MINISFORUM%20DEG2%20eGPU&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DMINISFORUM%2520DEG2%2520eGPU" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>各モデルの特徴と接続方式の現実</h2>
+<h3>MINISFORUM DEG2（USB4 V2.0 / OCuLink両対応・ベアボーン）</h3>
+<p>実売価格が3万5,999円前後で展開されているMINISFORUM DEG2は、前モデルのDEG1から大きく進化し、最新のUSB4 V2.0（Thunderbolt 5）およびOCuLinkの両方に対応したハイブリッド仕様のドックです。</p>
+<p>OCuLink接続によるPCIe 4.0 x4のダイレクトな高速転送を活かせるだけでなく、新たにThunderbolt 5接続をサポートしたことで、対応するPC環境であればホットプラグや高い汎用性を得られる点が評価されています。また、M.2 SSDをドック側に内蔵できるスロットも備えており、データ容量の拡張とグラフィック強化を同時に行える拡張性の高さが特徴です。</p>
+<p>ただし、グラフィックボード本体に加えてATXまたはSFX規格の電源ユニットを別途用意し、自分で配線や組み立てを行うベアボーンスタイルであるため、自作PCの扱いに慣れていることが前提となります。</p>
+<h3>MINISFORUM DEG1（OCuLink専用・コスパ重視ベアボーン）</h3>
+<p>実売価格が2万円台前半から半ばで手に入るMINISFORUM DEG1は、OCuLink接続専用に特化したシンプルでコストパフォーマンスに優れたモデルです。</p>
+<p>余計な機能を削ぎ落としている分、ドック自体の導入コストを抑えつつ、手持ちのデスクトップ用GPUの性能を余すことなく引き出せる点が個人ブログやユーザーレビューでも支持されています。</p>
+<p>反面、OCuLink接続はホットプラグに非対応であり、ケーブルの抜き差しのたびにPCの電源を落とす必要があります。また、DEG2と同様に電源ユニットやGPUが別売りであるため、トータルの出費や配線の見た目を考慮する必要があります。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">MINISFORUM DEG1 eGPUドック</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">OCuLink専用に絞ることで価格を抑えた、コストパフォーマンスに優れたシンプルモデル。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約2万円台（ベアボーン）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 予算を抑えて高速な描画環境を作りたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMINISFORUM%2520DEG1%2520eGPU%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=MINISFORUM%20DEG1%20eGPU&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DMINISFORUM%2520DEG1%2520eGPU" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>GPD G1（GPU・電源一体型・コンパクト完成品）</h3>
+<p>GPD G1は、ドック単体ではなくRadeon RX 7600M XTと電源ユニットを内蔵したポータブルeGPUの完成品です。実売価格は10万円前後と高価になりますが、パーツを個別で買い揃える必要がありません。</p>
+<p>サイズが非常にコンパクトで、ケーブル1本を挿すだけですぐに外付けGPU環境が整う手軽さが最大の魅力です。自作パーツの組み立てに不安がある人や、デスク上のスペースを最小限に抑えたいユーザーにとって現実的な選択肢となります。一方で、内部のグラフィックボードを後から上位モデルに換装することはできないため、長期的なパーツ更新を想定していない点には注意が必要です。</p>
+<h2>導入して分かった生活の変化とQOLの向上</h2>
+<p>ミニPCやノートPCに外付けGPU環境を導入すると、日々の作業や趣味の時間はどのように変わるのでしょうか。具体的なメリットを見ていきます。</p>
+<ol>
+<li>
+<p>デスクトップPCと同等の描画性能を手に入れる
+これまでグラフィック性能の不足で諦めていた重量級の3Dゲームや、4K動画の書き出し、ローカルLLMの推論処理などが、普段使っているコンパクトなミニPCのままスムーズにこなせるようになります。デスクの上のメインマシンを小さくまとめつつ、必要なときだけパワフルな描画環境を手に入れられるのは大きな利点です。</p>
+</li>
+<li>
+<p>パーツ流用とSSD増設ですっきりまとめる
+手持ちのデスクトップ用グラフィックボードがある場合、それをそのまま流用して低コストでパワーアップを図れます。また、DEG2であればM.2 SSDもドック側に内蔵できるため、データ容量の拡張とグラフィック強化を1台のドックで同時に行えるようになり、配線をごちゃごちゃさせずにすみます。</p>
+</li>
+<li>
+<p>出先と自宅でPCを切り替えるライフスタイルの効率化
+GPD G1のような電源内蔵のコンパクトな完成品であれば、ノートPCと一緒にバッグに入れて持ち運ぶことも視野に入ります。自宅に帰ったらケーブル1本を挿すだけで、一瞬にしてハイスペックな環境に切り替えることが可能です。</p>
+</li>
+</ol>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">GPD G1 ポータブルeGPU</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">Radeon RX 7600M XTと電源を内蔵し、ケーブル1本ですぐ使えるコンパクトな完成品。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約10万円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: パーツ選びや組み立ての手間を省きたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FGPD%2520G1%2520Radeon%2520RX%25207600M%2520XT%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=GPD%20G1%20Radeon%20RX%207600M%20XT&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DGPD%2520G1%2520Radeon%2520RX%25207600M%2520XT" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>購入前に知っておくべき落とし穴と注意点</h2>
+<p>便利な外付けGPUですが、事前のリサーチ不足や思い込みによって後悔するポイントも存在します。</p>
+<ol>
+<li>
+<p>ホットプラグ非対応によるOcuLinkの扱いにくさ
+OCuLink接続はPCIe 4.0 x4の帯域をダイレクトに使えるため描画のボトルネックが非常に少ない反面、PCの電源を入れたままでの抜き差し（ホットプラグ）に基本的に非対応です。ケーブルを挿す・抜くたびにPCのシャットダウンが必要になるため、ノートPCを頻繁に持ち歩くライフスタイルの人には手間に感じられます。頻繁に抜き差しするならUSB4やThunderbolt系、あるいはGPD G1のUSB4接続が有利ですが、手持ちのPC側もその規格に対応している必要があります。</p>
+</li>
+<li>
+<p>ベアボーンは安いという錯覚とトータルコストの罠
+MINISFORUMのDEG1やDEG2は本体価格が2万円から3万5000円前後と手頃に見えますが、これらはあくまでドック単体の価格です。実際に動かすためには、別途「デスクトップ用のグラフィックボード」と「ATXまたはSFX規格の電源ユニット」を自分で買い揃える必要があります。ゼロからパーツを集めると、結果的に5万円から10万円以上の出費になることも少なくありません。手持ちのパーツを流用できるかどうかがコストを左右する大きな分かれ道です。</p>
+</li>
+<li>
+<p>設置スペースと見た目の現実
+DEG1やDEG2は基盤や配線、電源ユニットがむき出しになるオープンフレーム構造です。デスクトップPC並みの設置スペースが必要になるほか、ホコリが溜まりやすく、配線の見た目が生活感むき出しになりがちです。リビングのインテリアにこだわりがある人や、コンパクトなデスク周りを維持したい人には向いていません。</p>
+</li>
+</ol>
+<h2>セールやポイント還元を活かした賢い買い方</h2>
+<p>外付けGPUドックや関連パーツは高額になりがちであるため、各モールの特徴を把握して実質価格を下げることが重要です。</p>
+<p>Amazonで購入する場合は、定期的に開催されるタイムセール祭りやスマイルSALE、プライムデーなどの大型セール期間を狙うのが基本です。Amazon Mastercardの利用やチャージ機能を組み合わせることで、数千円分のポイント還元を受けられます。</p>
+<p>楽天市場では、お買い物マラソンやスーパーSALEの買いまわりに加え、SPU（スーパーポイントアッププログラム）を適用することで還元率を大きく高められます。特に高額なグラフィックボードや電源ユニットをまとめて揃えるタイミングで楽天市場を活用すると、実質的な負担を大幅に軽減できます。</p>
+<p>Yahoo!ショッピングでは、ソフトバンクユーザーやワイモバイルユーザー、リピート購入者を対象としたPayPayポイントの還元率が高くなる日（5のつく日や日曜日のキャンペーンなど）を選ぶことで、実質最安値に近い形で手に入れられるケースがあります。急ぎでなければ、こうした大型セールやポイントアップのタイミングに合わせて検討するのが賢い買い方です。</p>
+<h2>結局どれを選ぶべきか：現実的な結論</h2>
+<p>手持ちのミニPCやノートPCがThunderbolt 5に対応しており、将来的な汎用性とケーブルの抜き差しのしやすさを重視するなら、最新のMINISFORUM DEG2が最も投資対効果の高い選択肢になります。</p>
+<p>コストを極力抑えつつ、手持ちのデスクトップ用GPUを活かして描画の遅延を最小限に抑えたいのであれば、OCuLink専用のMINISFORUM DEG1をセールやポイント還元を狙って導入するのがコストパフォーマンスに優れます。</p>
+<p>そして、パーツの組み立てに自信がない、配線がむき出しになるのを避けたい、デスクをすっきりさせたいというのであれば、GPD G1のような完成品を選ぶのが最も後悔のない選択肢です。自身の保有するPCのポート規格と、デスク上の設置スペース、そして総予算を照らし合わせて最適な環境を選んでみてください。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-12-25_mini-pc-memory-price-vs-complete-model.jpg" alt="【2026年最新】ミニPCは「増設」より「完成品」が正解？メモリ高騰の罠と損益分岐点を徹底検証"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2026-12-25</span></div><h3>【2026年最新】ミニPCは「増設」より「完成品」が正解？メモリ高騰の罠と損益分岐点を徹底検証</h3><p>SO-DIMMの価格高騰が止まりません。メモリ単体で9万円を超える異常事態の中、ミニPCのベアボーン構成はもはや非効率？完成品とのコスト比較から、失敗しない賢い買い方まで、自作派も納得のリアルな損益分岐点を解説します。</p><a class="read" href="2026-12-25_mini-pc-memory-price-vs-complete-model.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-25_raspberry-pi-5-ai-hat-vs-mini-pc.jpg" alt="Raspberry Pi 5 (16GB)は今買うべき？ローカルLLMの実力とミニPCへの乗り換え推奨論"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2026-12-25</span></div><h3>Raspberry Pi 5 (16GB)は今買うべき？ローカルLLMの実力とミニPCへの乗り換え推奨論</h3><p>高騰するRaspberry Pi 5（16GB）とAI HAT+。ローカルLLM運用における実用性と、Intel N100搭載ミニPCとのコストパフォーマンス比較。後悔しないための選び方を徹底解説。</p><a class="read" href="2026-12-25_raspberry-pi-5-ai-hat-vs-mini-pc.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-25_minisforum-deg1-deg2-aoostar-ag02-egpu-compariso.jpg" alt="eGPUドック3機種（DEG1/DEG2/AG02）比較！電源別売と内蔵の現実"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2026-12-25</span></div><h3>eGPUドック3機種（DEG1/DEG2/AG02）比較！電源別売と内蔵の現実</h3><p>MINISFORUM DEG1・DEG2、AOOSTAR AG02の3つのeGPUドックを徹底比較。電源別売のコストやOCuLinkの再起動制限、800W内蔵の利便性など、失敗しない選び方を本音で解説します。</p><a class="read" href="2026-12-25_minisforum-deg1-deg2-aoostar-ag02-egpu-compariso.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
