@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-guide-32gb",
+    "filename": "2026-12-26_mini-pc-local-llm-guide-32gb.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-26_mini-pc-local-llm-guide-32gb.html",
+    "title": "【後悔しない選び方】32GBミニPCでローカルLLM環境を作る！予算・コスパ・拡張性の徹底比較",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "「自分専用のAI環境」が欲しい。でも、メモリ高騰とパーツ代の罠が気になる。本記事では、Ryzen 8000シリーズ搭載の32GBミニPC3機種を徹底比較。損益分岐点やベアボーンの注意点、失敗しない選び方を本音で解説します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen 8000",
+      "AI環境構築",
+      "ガジェットレビュー"
+    ],
+    "image_rel": "assets/2026-12-26_mini-pc-local-llm-guide-32gb.jpg",
+    "published_date": "2026-12-26",
+    "published_at": "2026-12-26 18:24:01",
+    "products_count": 3
+  },
+  {
     "slug": "local-llm-mini-pc-comparison-2026",
     "filename": "2026-12-26_local-llm-mini-pc-comparison-2026.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-26_local-llm-mini-pc-comparison-2026.html",
