@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-selection-guide",
+    "filename": "2026-12-27_local-llm-mini-pc-selection-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-27_local-llm-mini-pc-selection-guide.html",
+    "title": "Raspberry Pi CM5かx86か？ローカルLLMを動かす「失敗しない」ミニPC選びの現実解",
+    "category": "PCパーツ・ガジェット",
+    "summary": "手元でAIを動かしたい。そんな夢のような計画が、スペック選びのミスで「遅すぎて使い物にならない」悲劇に変わらないために。CM5やラズパイ5、コスパ重視のx86機まで、用途別の正解を徹底検証します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Raspberry Pi",
+      "エッジAI",
+      "ガジェットレビュー"
+    ],
+    "image_rel": "assets/2026-12-27_local-llm-mini-pc-selection-guide.jpg",
+    "published_date": "2026-12-27",
+    "published_at": "2026-12-27 18:38:21",
+    "products_count": 3
+  },
+  {
     "slug": "mx-master-4-vs-trackball-selection-guide",
     "filename": "2026-12-27_mx-master-4-vs-trackball-selection-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-27_mx-master-4-vs-trackball-selection-guide.html",
