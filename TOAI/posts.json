@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-guide",
+    "filename": "2026-12-27_mini-pc-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-27_mini-pc-local-llm-guide.html",
+    "title": "最新ミニPCはローカルLLMの現実解か？失敗しないためのNPU・メモリ帯域・選び方の全知識",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "Intel Core UltraやRyzen AI搭載ミニPCが注目を集める中、本当に「買って後悔しない」選択肢なのかを検証。ローカルLLM運用におけるメモリ帯域の壁や、ベアボーン価格の罠、静音性まで、スペック表では見えない本音の選び方を解説します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen AI",
+      "Intel Core Ultra",
+      "デスクセットアップ"
+    ],
+    "image_rel": "assets/2026-12-27_mini-pc-local-llm-guide.jpg",
+    "published_date": "2026-12-27",
+    "published_at": "2026-12-27 21:07:25",
+    "products_count": 3
+  },
+  {
     "slug": "smart-camera-comparison-tapo-switchbot-nest-cam",
     "filename": "2026-12-27_smart-camera-comparison-tapo-switchbot-nest-cam.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-27_smart-camera-comparison-tapo-switchbot-nest-cam.html",
