@@ -1,5 +1,24 @@
 [
   {
+    "slug": "switchbot-vs-philips-hue-matter-setup",
+    "filename": "2026-12-27_switchbot-vs-philips-hue-matter-setup.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-27_switchbot-vs-philips-hue-matter-setup.html",
+    "title": "SwitchBotとPhilips Hue混在の現実解｜Matter連携とアプリ一元化の罠",
+    "category": "スマートホーム",
+    "summary": "スマートホーム構築で避けて通れない「メーカー混在」の悩み。SwitchBot、Philips Hue、Nature Remoの使い分けと、失敗しないための現実的な自動化戦略をプロの視点で解説します。",
+    "tags": [
+      "スマートホーム",
+      "SwitchBot",
+      "Philips Hue",
+      "Matter",
+      "自動化"
+    ],
+    "image_rel": "assets/2026-12-27_switchbot-vs-philips-hue-matter-setup.jpg",
+    "published_date": "2026-12-27",
+    "published_at": "2026-12-27 16:10:13",
+    "products_count": 3
+  },
+  {
     "slug": "smart-tag-airtag-vs-others",
     "filename": "2026-12-27_smart-tag-airtag-vs-others.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-27_smart-tag-airtag-vs-others.html",
