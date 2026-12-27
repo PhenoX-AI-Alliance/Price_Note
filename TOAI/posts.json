@@ -1,5 +1,24 @@
 [
   {
+    "slug": "minipc-egpu-oculink-guide",
+    "filename": "2026-12-28_minipc-egpu-oculink-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-28_minipc-egpu-oculink-guide.html",
+    "title": "ミニPCに外付けGPUは正解か？OCuLink接続のロマンと、実際に直面する「3つの落とし穴」",
+    "category": "PCパーツ・ガジェット",
+    "summary": "ミニPCの限界を超えるeGPU（外付けGPU）構成。OCuLink接続による性能向上というロマンの一方で、ホットプラグ非対応や配線の複雑さといった現実的な課題も。GMKtecやGPDの製品を例に、後悔しないための選び方を徹底解説します。",
+    "tags": [
+      "ミニPC",
+      "eGPU",
+      "OCuLink",
+      "GMKtec",
+      "ゲーミング環境"
+    ],
+    "image_rel": "assets/2026-12-28_minipc-egpu-oculink-guide.jpg",
+    "published_date": "2026-12-28",
+    "published_at": "2026-12-28 00:16:43",
+    "products_count": 3
+  },
+  {
     "slug": "smart-display-nest-hub-vs-echo-show-8",
     "filename": "2026-12-27_smart-display-nest-hub-vs-echo-show-8.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-27_smart-display-nest-hub-vs-echo-show-8.html",
