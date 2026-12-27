@@ -1,5 +1,24 @@
 [
   {
+    "slug": "raspberry-pi-cm5-ai-hat-llm-guide",
+    "filename": "2026-12-27_raspberry-pi-cm5-ai-hat-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-27_raspberry-pi-cm5-ai-hat-llm-guide.html",
+    "title": "ラズパイでローカルLLMは動く？ZOTAC CM5-PICOとAI HAT+の現実的な選択肢",
+    "category": "PCパーツ・ガジェット",
+    "summary": "「ラズパイでAIを動かしたい」その意気込み、スペック表の数字だけで決めていませんか？CM5やAI HAT+の実力を、LLM運用の観点から本音でレビュー。失敗しないための、賢い機材選びとコスト計算の極意を伝授します。",
+    "tags": [
+      "Raspberry Pi",
+      "ローカルLLM",
+      "ミニPC",
+      "スマートホーム",
+      "AIハードウェア"
+    ],
+    "image_rel": "assets/2026-12-27_raspberry-pi-cm5-ai-hat-llm-guide.jpg",
+    "published_date": "2026-12-27",
+    "published_at": "2026-12-27 22:31:49",
+    "products_count": 3
+  },
+  {
     "slug": "mini-pc-ddr5-vs-barebone-guide",
     "filename": "2026-12-27_mini-pc-ddr5-vs-barebone-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-27_mini-pc-ddr5-vs-barebone-guide.html",
