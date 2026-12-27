@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-local-llm-guide-mac-vs-windows",
+    "filename": "2026-12-28_mini-pc-local-llm-guide-mac-vs-windows.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-28_mini-pc-local-llm-guide-mac-vs-windows.html",
+    "title": "ローカルLLMを動かすミニPC選び｜Mac mini M6 vs Windows勢、失敗しない現実解",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "Qwen3やGemma 4を動かすための32GB・64GBメモリ環境。Mac miniの静音性とWindows機の拡張性、どちらがあなたの「AIライフ」に最適か？後悔しないための選び方とコストの罠を徹底解説。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "WindowsミニPC",
+      "AI PC"
+    ],
+    "image_rel": "assets/2026-12-28_mini-pc-local-llm-guide-mac-vs-windows.jpg",
+    "published_date": "2026-12-28",
+    "published_at": "2026-12-28 06:51:19",
+    "products_count": 3
+  },
+  {
     "slug": "tapo-vs-switchbot-camera-cloud-vs-local",
     "filename": "2026-12-28_tapo-vs-switchbot-camera-cloud-vs-local.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-28_tapo-vs-switchbot-camera-cloud-vs-local.html",
