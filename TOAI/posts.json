@@ -1,5 +1,24 @@
 [
   {
+    "slug": "ryzen-mini-pc-local-llm-guide",
+    "filename": "2026-12-28_ryzen-mini-pc-local-llm-guide.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-28_ryzen-mini-pc-local-llm-guide.html",
+    "title": "中古RyzenミニPCはローカルLLMの入門機に使えるか？型落ちスペックの限界とコスパを徹底検証",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "「安価なミニPCでAIを動かしたい」そんな願いは現実的か？Ryzen 7000番台搭載モデルのコスパと、実運用で直面するメモリ・騒音の壁をプロの視点で解剖。後悔しないための選び方と、用途別の最適解を提示します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Ryzen",
+      "AI入門",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-28_ryzen-mini-pc-local-llm-guide.jpg",
+    "published_date": "2026-12-28",
+    "published_at": "2026-12-28 11:58:11",
+    "products_count": 3
+  },
+  {
     "slug": "local-llm-mini-pc-comparison-mac-vs-gmktec",
     "filename": "2026-12-28_local-llm-mini-pc-comparison-mac-vs-gmktec.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-28_local-llm-mini-pc-comparison-mac-vs-gmktec.html",
