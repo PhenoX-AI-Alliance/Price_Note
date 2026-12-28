@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-comparison-2026",
+    "filename": "2026-12-28_local-llm-mini-pc-comparison-2026.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-28_local-llm-mini-pc-comparison-2026.html",
+    "title": "ローカルLLM向けミニPCの最適解：Mac mini M6とRyzen AI徹底比較",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "手元でローカルLLMを動かすためのミニPC選びを徹底解説。Mac mini M6とRyzen AI搭載機のスペック、メモリ容量、経済圏別の実質価格まで本音で比較します。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "Mac mini",
+      "Ryzen AI",
+      "Core Ultra"
+    ],
+    "image_rel": "assets/2026-12-28_local-llm-mini-pc-comparison-2026.jpg",
+    "published_date": "2026-12-28",
+    "published_at": "2026-12-28 22:07:57",
+    "products_count": 3
+  },
+  {
     "slug": "local-llm-mini-pc-comparison",
     "filename": "2026-12-28_local-llm-mini-pc-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-28_local-llm-mini-pc-comparison.html",
