@@ -1,5 +1,24 @@
 [
   {
+    "slug": "minipc-egpu-usb4-vs-oculink",
+    "filename": "2026-12-28_minipc-egpu-usb4-vs-oculink.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-28_minipc-egpu-usb4-vs-oculink.html",
+    "title": "MiniPCの性能不足を解消！eGPU（USB4・OCuLink）接続のリアルな実用性と選び方",
+    "category": "PCパーツ・ガジェット",
+    "summary": "MiniPCのグラフィック不足を解消するeGPU導入。手軽なUSB4か、高帯域なOCuLinkか。接続の安定性、配線の煩雑さ、コストパフォーマンスまで、失敗しないための選択基準を徹底検証しました。",
+    "tags": [
+      "MiniPC",
+      "eGPU",
+      "USB4",
+      "OCuLink",
+      "デスク環境"
+    ],
+    "image_rel": "assets/2026-12-28_minipc-egpu-usb4-vs-oculink.jpg",
+    "published_date": "2026-12-28",
+    "published_at": "2026-12-28 23:25:15",
+    "products_count": 3
+  },
+  {
     "slug": "local-llm-mini-pc-comparison-2026",
     "filename": "2026-12-28_local-llm-mini-pc-comparison-2026.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-28_local-llm-mini-pc-comparison-2026.html",
