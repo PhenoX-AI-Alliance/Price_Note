@@ -1,5 +1,24 @@
 [
   {
+    "slug": "raspberry-pi-5-local-llm-comparison",
+    "filename": "2026-12-29_raspberry-pi-5-local-llm-comparison.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-29_raspberry-pi-5-local-llm-comparison.html",
+    "title": "Raspberry Pi 5でローカルLLMは動く？16GB/AI HAT+の罠と後悔しない選び方",
+    "category": "PCパーツ・ガジェット",
+    "summary": "最新のRaspberry Pi 5でAI（LLM）を動かしたい。そんな期待は少し待ってください。8GB/16GBモデルやAI HAT+の構成が抱える「価格と性能のジレンマ」を、実用的な代替案とともに徹底検証します。",
+    "tags": [
+      "Raspberry Pi 5",
+      "ローカルLLM",
+      "スマートホーム",
+      "エッジAI",
+      "ミニPC"
+    ],
+    "image_rel": "assets/2026-12-29_raspberry-pi-5-local-llm-comparison.jpg",
+    "published_date": "2026-12-29",
+    "published_at": "2026-12-29 05:19:29",
+    "products_count": 4
+  },
+  {
     "slug": "monitor-stand-vs-monitor-arm-guide",
     "filename": "2026-12-29_monitor-stand-vs-monitor-arm-guide.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-29_monitor-stand-vs-monitor-arm-guide.html",
