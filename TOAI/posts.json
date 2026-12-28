@@ -1,5 +1,24 @@
 [
   {
+    "slug": "switchbot-aqara-matter-mixed-setup",
+    "filename": "2026-12-29_switchbot-aqara-matter-mixed-setup.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-29_switchbot-aqara-matter-mixed-setup.html",
+    "title": "SwitchBotとAqaraをMatterで混ぜる最強の構成｜メーカー混在の落とし穴と賢い買い方",
+    "category": "スマートホーム",
+    "summary": "「SwitchBotの赤外線」も「Aqaraのセンサー」も、Matterがあれば1つのアプリで操れる。メーカー混在による設定の落とし穴から、失敗しないハブ選び、Amazon・楽天・Yahoo!での最も賢い買い時まで、スマートホーム構築の現実解を徹底解説します。",
+    "tags": [
+      "SwitchBot",
+      "Aqara",
+      "Matter",
+      "スマートホーム",
+      "Amazonセール"
+    ],
+    "image_rel": "assets/2026-12-29_switchbot-aqara-matter-mixed-setup.jpg",
+    "published_date": "2026-12-29",
+    "published_at": "2026-12-29 06:33:29",
+    "products_count": 4
+  },
+  {
     "slug": "raspberry-pi-5-local-llm-vs-mini-pc",
     "filename": "2026-12-29_raspberry-pi-5-local-llm-vs-mini-pc.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-29_raspberry-pi-5-local-llm-vs-mini-pc.html",
