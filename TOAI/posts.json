@@ -1,5 +1,24 @@
 [
   {
+    "slug": "raspberry-pi-5-local-llm-vs-mini-pc",
+    "filename": "2026-12-29_raspberry-pi-5-local-llm-vs-mini-pc.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-29_raspberry-pi-5-local-llm-vs-mini-pc.html",
+    "title": "Raspberry Pi 5でローカルLLMは動く？8GB/16GB選びの罠とミニPCという賢い選択肢",
+    "category": "PCパーツ・ガジェット",
+    "summary": "プライベートなAI環境を作りたい。そんな夢を叶えるRaspberry Pi 5とAI HAT+ですが、実は今、購入には「目」が必要です。高騰する16GBモデルの罠から、コスパ最強の代替案まで、後悔しないための選び方を徹底解説します。",
+    "tags": [
+      "Raspberry Pi",
+      "ローカルLLM",
+      "エッジAI",
+      "ミニPC",
+      "スマートホーム"
+    ],
+    "image_rel": "assets/2026-12-29_raspberry-pi-5-local-llm-vs-mini-pc.jpg",
+    "published_date": "2026-12-29",
+    "published_at": "2026-12-29 05:55:02",
+    "products_count": 3
+  },
+  {
     "slug": "raspberry-pi-5-local-llm-comparison",
     "filename": "2026-12-29_raspberry-pi-5-local-llm-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-29_raspberry-pi-5-local-llm-comparison.html",
