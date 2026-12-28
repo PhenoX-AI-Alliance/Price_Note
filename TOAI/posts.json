@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-nvme-ssd-thermal-management",
+    "filename": "2026-12-28_mini-pc-nvme-ssd-thermal-management.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-28_mini-pc-nvme-ssd-thermal-management.html",
+    "title": "ミニPCの熱暴走を防ぐ！ローカルLLM運用を快適にするSSDと冷却環境の選び方",
+    "category": "PCパーツ・ガジェット",
+    "summary": "ミニPCでローカルLLMを動かす際の天敵「SSDの熱問題」を解決。性能を引き出すための高性能SSD選びから、ヒートシンク・外付けケースによる冷却戦略まで、実用的な投資基準をプロの視点で解説します。",
+    "tags": [
+      "ミニPC",
+      "SSD",
+      "ローカルLLM",
+      "熱対策",
+      "PCパーツ"
+    ],
+    "image_rel": "assets/2026-12-28_mini-pc-nvme-ssd-thermal-management.jpg",
+    "published_date": "2026-12-28",
+    "published_at": "2026-12-28 18:49:21",
+    "products_count": 3
+  },
+  {
     "slug": "thunderbolt-5-vs-4-dock-comparison",
     "filename": "2026-12-28_thunderbolt-5-vs-4-dock-comparison.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-28_thunderbolt-5-vs-4-dock-comparison.html",
