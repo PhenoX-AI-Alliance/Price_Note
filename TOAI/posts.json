@@ -1,5 +1,24 @@
 [
   {
+    "slug": "local-llm-mini-pc-comparison-mac-vs-ryzen",
+    "filename": "2026-12-29_local-llm-mini-pc-comparison-mac-vs-ryzen.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-29_local-llm-mini-pc-comparison-mac-vs-ryzen.html",
+    "title": "Mac mini M6かRyzenミニPCか？ローカルLLMを24時間動かすための「後悔しない」選び方",
+    "category": "MiniPC・ローカルLLM",
+    "summary": "生成AIを自分の手元で動かす「ローカルLLM生活」。24時間稼働の母艦選びで、静音・省電力を求めるMacか、拡張性とコスパのWindowsか。電気代やメモリ不足の罠など、購入前に知っておくべきリアルな実態を徹底比較します。",
+    "tags": [
+      "MiniPC",
+      "ローカルLLM",
+      "生成AI",
+      "デスクトップPC",
+      "ガジェットレビュー"
+    ],
+    "image_rel": "assets/2026-12-29_local-llm-mini-pc-comparison-mac-vs-ryzen.jpg",
+    "published_date": "2026-12-29",
+    "published_at": "2026-12-29 19:08:59",
+    "products_count": 3
+  },
+  {
     "slug": "mac-mini-m6-vs-ryzen-mini-pc-for-local-llm",
     "filename": "2026-12-29_mac-mini-m6-vs-ryzen-mini-pc-for-local-llm.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-29_mac-mini-m6-vs-ryzen-mini-pc-for-local-llm.html",
