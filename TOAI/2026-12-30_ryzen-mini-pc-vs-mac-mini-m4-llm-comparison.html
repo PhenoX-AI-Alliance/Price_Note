@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="5万円台からのRyzenミニPCと約15万円のMac mini M4を、ローカルLLM運用と3年間のトータルコストから本音で比較。失敗しない選び方を徹底解説します。">
+<link rel="icon" href="data:,">
+<title>中古RyzenミニPC vs Mac mini M4：3年運用とローカルLLMの本音比較｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.07);
+  --cat-minipc:#1f4e79; --cat-minipc-bg:#eaf1f8;
+  --cat-parts:#0b6b5e; --cat-parts-bg:#e6f4f1;
+  --cat-desk:#8a5a00; --cat-desk-bg:#fbf2e0;
+  --cat-mobile:#b8222a; --cat-mobile-bg:#fbeaea;
+  --cat-smart:#4b428a; --cat-smart-bg:#efedf9;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    --cat-minipc:#85b7ea; --cat-minipc-bg:#1a2736;
+    --cat-parts:#55d6c3; --cat-parts-bg:#162b28;
+    --cat-desk:#f0c36d; --cat-desk-bg:#2d2514;
+    --cat-mobile:#f28086; --cat-mobile-bg:#311c1e;
+    --cat-smart:#b0a8f0; --cat-smart-bg:#232038;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]),select{min-height:2.4rem;font-family:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb, var(--bg) 94%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.nav-mobile-link{display:none;margin-left:auto;text-decoration:none;font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px;line-height:1.5}
+
+/* blog hero & stats */
+.hero{padding:28px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:22px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.5vw,42px);line-height:1.3;margin:10px 0 10px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 66%, color-mix(in srgb, var(--red) 24%, transparent) 66%)}
+.lede{font-size:15px;color:var(--muted);max-width:54em;margin:0 0 16px}
+.stat-row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.stat-pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.stat-pill b{color:var(--ink);font-variant-numeric:tabular-nums}
+.stat-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none;padding:5px 10px;border-radius:999px;transition:background .15s}
+.stat-link:hover{background:var(--chip)}
+
+/* category accent helpers */
+[data-cat-key="minipc"]{--accent:var(--cat-minipc);--accent-bg:var(--cat-minipc-bg)}
+[data-cat-key="parts"]{--accent:var(--cat-parts);--accent-bg:var(--cat-parts-bg)}
+[data-cat-key="desk"]{--accent:var(--cat-desk);--accent-bg:var(--cat-desk-bg)}
+[data-cat-key="mobile"]{--accent:var(--cat-mobile);--accent-bg:var(--cat-mobile-bg)}
+[data-cat-key="smart"]{--accent:var(--cat-smart);--accent-bg:var(--cat-smart-bg)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.22fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);margin:10px 0 24px}
+.featured-media{background:var(--surface2);aspect-ratio:16/10;min-height:240px;position:relative;overflow:hidden}
+.featured-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.featured-card:hover .featured-media img{transform:scale(1.02)}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.featured-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.featured-badge{display:inline-flex;align-items:center;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.cat-pill{display:inline-flex;align-items:center;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;color:var(--accent,var(--red));background:var(--accent-bg,var(--chip));letter-spacing:.03em;white-space:nowrap}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.3vw,26px);line-height:1.42;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.featured-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:6px}
+
+/* category quick cards */
+.cat-section{margin:0 0 28px}
+.section-eyebrow{font-size:12px;font-weight:900;letter-spacing:.08em;color:var(--muted);margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.cat-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.cat-card{display:flex;flex-direction:column;gap:5px;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-top:3px solid var(--accent,var(--line));border-radius:12px;padding:12px 13px;cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s;color:var(--ink)}
+.cat-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.cat-card[aria-pressed="true"]{border-color:var(--accent,var(--ink));background:var(--accent-bg,var(--surface2));box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.cat-card-name{font-size:13px;font-weight:800;line-height:1.35;color:var(--ink)}
+.cat-card-desc{font-size:11.5px;color:var(--muted);line-height:1.45;flex:1}
+.cat-card-meta{display:flex;justify-content:space-between;align-items:baseline;font-size:11.5px;margin-top:2px;font-variant-numeric:tabular-nums}
+.cat-card-count{font-weight:900;color:var(--accent,var(--ink))}
+.cat-card-date{color:var(--muted);font-size:10.5px}
+
+/* filters, search & status */
+.archive-section{scroll-margin-top:78px}
+.toolbar{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 4px 16px rgba(20,18,10,.04);display:flex;flex-direction:column;gap:12px}
+.filters{display:flex;gap:7px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:5px 11px;font-weight:700;font-size:12.5px;cursor:pointer;transition:all .15s;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip-btn:hover{border-color:var(--ink)}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.toolbar-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.search-box{position:relative;flex:1 1 260px;display:flex;align-items:center}
+.search-icon{position:absolute;left:13px;color:var(--muted);font-size:14px;pointer-events:none}
+.search-input{width:100%;padding:8px 38px 8px 34px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font-size:14px;transition:border-color .15s}
+.search-input::-webkit-search-cancel-button,.search-input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+.search-input:focus{outline:none;border-color:var(--teal);background:var(--surface)}
+.search-clear{position:absolute;right:6px;width:28px;height:28px;min-height:28px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-size:16px;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center}
+.search-clear:hover{background:var(--chip);color:var(--ink)}
+.sort-select{padding:7px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font-size:13px;font-weight:700;cursor:pointer}
+.status-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:0 2px 14px;font-size:13px;color:var(--muted)}
+.status-count b{color:var(--ink);font-variant-numeric:tabular-nums}
+.active-filters{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.reset-btn{border:1px solid var(--line);background:var(--surface);color:var(--teal);border-radius:999px;padding:3px 11px;min-height:28px;font-size:12px;font-weight:700;cursor:pointer}
+.reset-btn:hover{background:var(--chip)}
+.archive-note{font-size:12px;color:var(--muted)}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb a{display:block;width:100%;height:100%}
+.article-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.article:hover .article-thumb img{transform:scale(1.03)}
+.article-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:var(--accent-bg,var(--surface2));color:var(--accent,var(--muted));padding:12px;text-align:center}
+.article-placeholder strong{font-family:"Shippori Mincho",serif;font-size:15px;letter-spacing:.04em}
+.article-placeholder span{font-size:11px;opacity:.8}
+.article-in{padding:15px 17px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--accent,var(--red));letter-spacing:.03em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.article h3{margin:0;font-size:15.5px;line-height:1.5;font-weight:700;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.article h3 a{text-decoration:none}
+.article h3 a:hover{color:var(--teal)}
+.article p{margin:0;font-size:13.2px;line-height:1.65;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700;border:0;min-height:22px;line-height:1.4;text-decoration:none}
+button.tag-chip{cursor:pointer;transition:background .15s,color .15s}
+button.tag-chip:hover{background:var(--ink);color:var(--bg)}
+.article-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;padding-top:9px;border-top:1px dashed var(--line)}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);display:inline-flex;align-items:center;gap:4px}
+.article .read::after{content:"→"}
+.prod-badge{font-size:11px;color:var(--muted);background:var(--surface2);padding:2px 8px;border-radius:999px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* empty & pagination */
+.empty-state{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:16px;text-align:center;padding:42px 20px;color:var(--muted)}
+.empty-state p{margin:0 0 12px}
+.pagination{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:30px 0 10px}
+.page-btn{min-width:40px;height:40px;min-height:40px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:13.5px;font-weight:700;cursor:pointer;font-variant-numeric:tabular-nums;transition:all .15s}
+.page-btn:hover:not(:disabled){border-color:var(--ink);background:var(--chip)}
+.page-btn[aria-current="page"]{background:var(--ink);color:var(--bg);border-color:var(--ink);cursor:default}
+.page-btn:disabled{opacity:.42;cursor:not-allowed}
+.page-ellipsis{padding:0 4px;color:var(--muted);font-weight:700;user-select:none}
+
+/* back to top */
+.back-to-top{position:fixed;right:18px;bottom:18px;z-index:25;width:44px;height:44px;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:18px;font-weight:900;box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.back-to-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-to-top:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer;transition:opacity .15s}
+.btn:hover{opacity:.9}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:960px){
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .featured-media{min-height:200px}
+  .articles{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+  .nav-mobile-link{display:inline-flex}
+  .toolbar{padding:12px}
+  .sort-select{flex:1 1 auto}
+  .back-to-top{right:12px;bottom:12px}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>MiniPC・ローカルLLM</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">MiniPC・ローカルLLM</span>
+    <h1>中古RyzenミニPC vs Mac mini M4：3年運用とローカルLLMの本音比較</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2026-12-30</b></span>
+      <span>カテゴリ: <b>MiniPC・ローカルLLM</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#ミニPC</span><span class="tag-chip">#ローカルLLM</span><span class="tag-chip">#Ryzen</span><span class="tag-chip">#Mac mini</span><span class="tag-chip">#ガジェット比較</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2026-12-30_ryzen-mini-pc-vs-mac-mini-m4-llm-comparison.jpg" alt="中古RyzenミニPC vs Mac mini M4：3年運用とローカルLLMの本音比較"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>M6搭載モデルが見えてきてMac miniも約15万円から、上位構成なら22万円を超える時代になった今、ローカルLLMを動かすためだけにそこまでの予算を出すべきか、それとも5万から8万円台まで値下がりした中古やセール品のRyzen 7000番台ミニPCで十分ではないか。そんな悩みを抱える人は少なくない。</p>
+<p>今回はMINISFORUM UM790 ProやGMKtec NucBox K6といった中華系ミニPCと、Appleの認定整備済製品であるMac miniを、3年間の長期運用視点から本音で比較していく。結論から言えば、自力でのトラブルシューティングを楽しめる人ならRyzen機は強力な相棒になるが、日々の安定性を重視するならMac miniを選ぶ方が結果としてストレスが少ない。</p>
+<p>ローカルLLMの入門機としてミニPCやMacを導入することで、日々の生活や作業環境がどのように変わり、逆にどこに落とし穴があるのかを整理する。</p>
+<h2>結論 — 先に言います</h2>
+<p>自力でのBIOS調整やホコリ清掃を楽しみつつ、初期費用を抑えてRadeon 780M環境を手に入れたいならGMKtecやMINISFORUMのRyzen機が強力な相棒になります。</p>
+<p>一方で、トラブルシューティングに時間を奪われたくない、24時間常時稼働の電気代や3年後のリセールバリューまでトータルで元を取りたいなら、Apple Mac mini（認定整備済製品）を選ぶ方が結果として圧倒的にストレスがありません。</p>
+<p>メモリ容量はローカルLLM用途なら最低32GBが必須であり、安価な16GBやベアボーンの釣り価格に惑わされない総額での見極めが重要です。</p>
+<p>ローカルLLMを自分の手元で動かす環境が身近になった今、コストパフォーマンス重視の選択肢として中古やセールのRyzenミニPCに惹かれるのはごく自然なことです。しかし、スペックの数字や初期の安さだけで飛びつくと、ファンの経年劣化やサポートの待ち時間、あるいは思いがけない電気代の積み上げに悩まされることがあります。</p>
+<h2>この機材を導入すると毎日の生活や作業がどう変わるか</h2>
+<p>ローカルLLMをクラウドではなく手元の環境で動かす最大のメリットは、ネット回線の速度やプライバシーを気にせず、いつでも自分専属のアシスタントを叩ける点にある。例えばRyzen 7 7730Uなどを積んだ環境でも、Gemma系などの軽量量子化モデルであれば、実用的な速度で応答を返してくれる。</p>
+<p>ネットに繋げない環境や深夜の調べものでも、クラウドのAPI料金を気にせず無限に壁打ちができる。リビングや書斎のわずかな隙間に置けるため、デスクトップPCのような大掛かりなスペースを取らずにローカルAIの検証環境が手に入る。デュアルLANや豊富なUSBポートを活用して、自宅の小さなファイルサーバーや各種自動化スクリプトの母艦として24時間稼働させられる。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">GMKtec NucBox K6 (Ryzen 7 7840HS)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">実売5万円台から狙えるRadeon 780M搭載の高コスパミニPC</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約55,000円〜68,000円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 初期費用を抑えて自力メンテを楽しみながらローカルLLMを動かしたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FGMKtec%2520NucBox%2520K6%2520Ryzen%25207%25207840HS%2520%25E3%2583%259F%25E3%2583%258BPC%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=GMKtec%20NucBox%20K6%20Ryzen%207%207840HS%20%E3%83%9F%E3%83%8BPC&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DGMKtec%2520NucBox%2520K6%2520Ryzen%25207%25207840HS%2520%25E3%2583%259F%25E3%2583%258BPC" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>逆に、買わない方がいい人・落とし穴とデメリット</h2>
+<p>コストパフォーマンスの高さばかりが注目されるミニPCだが、長期運用を見据えると特有のハードルが存在する。</p>
+<p>初期設定やドライバの壁にぶつかる人。Windows環境では、AMDチップセットドライバの更新やスリープからの復帰トラブル、BIOSのアップデートなど、PCのメンテナンス知識が一定量求められる。買ってすぐに家電のように動くわけではない。</p>
+<p>静音性と熱の管理を見誤る人。MINISFORUM UM790 Proが採用する液体金属や、GMKtec NucBox K6のファンは、高負荷時にそれなりの音がする。特にAIの推論を走らせてファンがフル回転した際の高周波音が気になる人や、定期的にエアダスターでホコリを掃除する手間を惜しむ人には向かない。</p>
+<p>見た目の安さに釣られて構成ミスをする人。16GBの安価なモデルを最初から選んでしまうと、ローカルLLMのモデル読み込みでメモリ不足に陥り、結局買い直すはめになる。また、中華系ミニPCは型落ちによる価格下落が早い、3年後のリセールバリューは期待できない。</p>
+<h2>3年間のトータルコストとサポートの現実</h2>
+<p>初期費用だけで見れば、5万円台から買えるGMKtec NucBox K6や中古のUM790 Proは圧倒的に安く見える。しかし、24時間常時稼働させた場合の電気代や、保守パーツの交換リスク、そして3年後に売却する際の下取り価格まで含めると、その差は少し縮まる。</p>
+<p>保証面では、MINISFORUMの公式2年保証や国内修理拠点、GMKtecの1年本体＋2年部品保証（国内代理店流通品）など、以前に比べて国内でのサポート体制は改善されている。しかし、Appleの認定整備済製品に1年のハードウェア保証がつき、さらにAppleCare+に加入することで得られる故障時の安心感とダウンタイムの少なさに比べると、海外メーカーのサポートはどうしても修理待ちの手間が発生する。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Apple Mac mini M4 (認定整備済製品)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">静音性と圧倒的な省電力、長期の安心感を備えた基準機</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約15万円〜（上位構成は約22万円）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: トラブルや修理待ちを避け、長期の安定稼働と高いリセールを重視する人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FApple%2520Mac%2520mini%2520M4%2520%25E8%25AA%258D%25E5%25AE%259A%25E6%2595%25B4%25E5%2582%2599%25E6%25B8%2588%25E8%25A3%25BD%25E5%2593%2581%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Apple%20Mac%20mini%20M4%20%E8%AA%8D%E5%AE%9A%E6%95%B4%E5%82%99%E6%B8%88%E8%A3%BD%E5%93%81&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DApple%2520Mac%2520mini%2520M4%2520%25E8%25AA%258D%25E5%25AE%259A%25E6%2595%25B4%25E5%2582%2599%25E6%25B8%2588%25E8%25A3%25BD%25E5%2593%2581" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>主要モデル比較：スペックと実売価格の実態</h2>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">MINISFORUM UM790 Pro (中古/セール時)</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">GMKtec NucBox K6 (セール/実売)</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Apple Mac mini M4 (認定整備済製品)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">参考実売価格帯</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約65,000円〜80,000円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約55,000円〜68,000円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約15万円〜（上位構成は約22万円）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">主なプロセッサ・GPU</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">AMD Ryzen 9 7940HS (Radeon 780M内蔵)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">AMD Ryzen 7 7840HS (Radeon 780M内蔵)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Apple M4チップ (統合型ユニファイドメモリ)</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ローカルLLM・推論性能</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Ollama等でGemma系などの軽量モデルを実用速度で動作可能。VRAM割り当て調整が必要。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">UM790 Proと同等のRadeon 780Mを搭載。コストパフォーマンスは非常に高い。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ユニファイドメモリの帯域を活かした高速なトークン処理。静音かつ発熱も少ない。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">冷却構造・経年劣化リスク</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">液体金属サーマルコンパウンドを採用。縦置き時の偏りやファン故障時の静音性悪化に注意。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">一般的なグリスとヒートシンク構造。極端な液漏れリスクは低いが、定期的なホコリ清掃が必要。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ファンレスに近い静音設計。高負荷時も熱がこもりにくい優れた設計で経年劣化に強い。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">保証とサポート体制</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">公式サイト購入で通常2年保証。国内に修理拠点あり。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">1年本体＋2年部品保証（国内正規代理店経由品はサポートが手厚い）。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">1年ハードウェア保証。AppleCare+で手厚い延長保証が可能。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">電気代・3年ランニングコスト</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">TDP35〜54W。24時間常時稼働ではそれなりの電気代がかかる。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">TDP35〜54W。UM790 Proと同等の消費電力水準。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">アイドル時から高負荷時まで圧倒的な省電力。3年の電気代は最も安く収まる。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">リセールバリュー</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">中華系ミニPC全般として、型落ちによる価格下落が早い傾向にある。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">同上。3年後の売却時は購入時の半額以下になるケースが多い。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Apple製品ならではの高い中古需要があり、数年後でも高値で売却しやすい。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">向いている人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">初期費用を抑えつつ、BIOS設定やドライバ調整などの自力メンテを楽しめる人。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">できるだけ安くRadeon 780M環境を手に入れ、コストパフォーマンスを最優先する人。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">トラブルや修理待ちのストレスを避け、長期の安定稼働と高いリセールを重視する人。</td>
+</tr>
+</tbody>
+</table></div>
+<h2>各種ECサイトにおける実質価格の考え方</h2>
+<p>ミニPCやMacの認定整備済製品を購入する際は、本体の掲示価格だけでなく、各ECサイトのセールやポイント還元を掛け合わせた実質価格で比較することが重要となる。</p>
+<p>AmazonのタイムセールやスマイルSALEでは、GMKtec NucBox K6やMINISFORUM UM790 Proの本体価格が直接値引きされるケースが多い。プライム会員向けのポイントアップキャンペーンを組み合わせることで数千円相当のポイント還元を受けられる。在庫の回転が早いため、セール初日や在庫復活のタイミングを狙うのがポイントになる。</p>
+<p>楽天市場では、各種ショップ独自のポイントアップや5と0のつく日、お買い物マラソン時の買いまわりを組み合わせることで、実質的な還元率を大きく高めやすい。特に楽天SPUの条件を満たしているユーザーであれば、Amazonのセール価格と同等かそれ以上に実質負担額を抑えて購入できるチャンスがある。</p>
+<p>Yahoo!ショッピングでは、ソフトバンクスマホユーザーやPayPayカードホルダー、リピート系のキャンペーンを活用することで、高い還元率のPayPayポイントが還元される。実売価格に大きな差がない場合でも、ポイントの使い道や還元総額を計算するとYahoo!ショッピング側が最も安くなるケースがあるため、事前のクーポン獲得と開催日の確認が欠かせない。</p>
+<h2>購入前に必ず確認すべきチェックリスト</h2>
+<ol>
+<li>
+<p>予算と用途の明確化
+目的がローカルLLMの動作検証や実験であり、初期費用を5万から8万円台に抑えたいのか、あるいは3年間の長期安定稼働や手厚い保証、高いリセールを重視して約15万円からのMac miniを選ぶのか、軸がブレていないか確認する。</p>
+</li>
+<li>
+<p>保証と販売元の確認
+フリマサイトの個人出品や、保証期間が不明な並行輸入品ではなく、メーカー公式ストア、国内正規代理店、またはAppleの認定整備済製品など、トラブル時にちゃんと窓口が機能する経路になっているか確認する。</p>
+</li>
+<li>
+<p>スペックの妥協点チェック
+ローカルLLMを動かす場合、メモリ16GBではすぐに上限に達するモデルもあるため、後から自分で増設できるか、あるいは最初から32GB以上の構成を選ぶべきか予算も含めて再確認する。</p>
+</li>
+<li>
+<p>設置環境とメンテナンスの手間への覚悟
+デスク周りのスペースだけでなく、高負荷時のファンの音や定期的なエアダスターによるホコリ清掃、Windowsのアップデートやドライバ管理といった維持にかかる手間を許容できるか最終確認する。</p>
+</li>
+</ol>
+<p>初期費用をできるだけ抑え、BIOS設定の変更やドライバの調整といったメンテナンスのプロセス自体を楽しめる人であれば、GMKtec NucBox K6や中古のUM790 Proは非常に魅力的な選択肢となる。各種ECサイトのセールやポイント還元をうまく活用すれば、予算を大幅に抑えてRadeon 780Mのグラフィックス性能を手に入れられる。</p>
+<p>一方で、トラブルシューティングに割く時間を減らし、安定した静音環境のもとで長期間ローカルLLMや日常業務を運用したい、あるいは3年後に高い価格でリプレイスしたいと考えているのであれば、Apple Mac miniの認定整備済製品を選ぶ方が結果として満足度は高くなる。自分のPCスキルと予算、そして運用にかける手間のバランスを基準に、後悔のない選択をしてほしい。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2026-12-30_ryzen-7000-minipc-local-llm-guide.jpg" alt="型落ちRyzen 7000ミニPCはローカルLLM入門にアリ？実売相場と買い時を徹底検証"></div><div class="article-in"><div class="article-meta"><span class="cat">MiniPC・ローカルLLM</span><span class="date">2026-12-30</span></div><h3>型落ちRyzen 7000ミニPCはローカルLLM入門にアリ？実売相場と買い時を徹底検証</h3><p>約22万円の新型Mac miniが話題の今、手頃な価格で生成AIを動かしたい層に注目される型落ちRyzen 7000番台ミニPC。ローカルLLM入門としての実売相場やメモリ増設の注意点、経済圏別の買い時を徹底解説します。</p><a class="read" href="2026-12-30_ryzen-7000-minipc-local-llm-guide.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-30_mac-mini-m4-vs-minipc-local-llm.jpg" alt="Mac mini M4とGPUなしミニPCを比較！ローカルLLMの実用性と電気代"></div><div class="article-in"><div class="article-meta"><span class="cat">MiniPC・ローカルLLM</span><span class="date">2026-12-30</span></div><h3>Mac mini M4とGPUなしミニPCを比較！ローカルLLMの実用性と電気代</h3><p>10万円前後の予算でローカルLLMを動かすならどれが最適？Apple Mac mini M4とWindows系ミニPC2機種の速度・静音性・電気代を徹底比較します。</p><a class="read" href="2026-12-30_mac-mini-m4-vs-minipc-local-llm.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2026-12-29_local-llm-mini-pc-vs-mac-mini-m6.jpg" alt="Ryzen AI Max+かMac mini M6か？ローカルLLM環境を構築する「後悔しない」選び方"></div><div class="article-in"><div class="article-meta"><span class="cat">MiniPC・ローカルLLM</span><span class="date">2026-12-29</span></div><h3>Ryzen AI Max+かMac mini M6か？ローカルLLM環境を構築する「後悔しない」選び方</h3><p>手元でAIを動かしたい。そんな情熱を持つガジェット好きが直面する「ミニPC vs Mac」の選択。性能・騒音・メモリ・コスト。スペック表の数字だけでは見えない、ローカルLLM運用における残酷なまでの現実と、失敗しないための賢い買い方を徹底比較します。</p><a class="read" href="2026-12-29_local-llm-mini-pc-vs-mac-mini-m6.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
