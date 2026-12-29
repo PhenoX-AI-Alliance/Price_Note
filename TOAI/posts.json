@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mini-pc-llm-nvme-ssd-optimization",
+    "filename": "2026-12-29_mini-pc-llm-nvme-ssd-optimization.html",
+    "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-29_mini-pc-llm-nvme-ssd-optimization.html",
+    "title": "ミニPCのLLMが重い？爆速SSDと外付けケースで解決する現実的な最適解",
+    "category": "PCパーツ・ガジェット",
+    "summary": "ローカルLLMのモデル読み込みや動作の遅さに悩んでいませんか？ミニPCの性能を最大限に引き出すための、DRAM搭載SSD選びと熱対策の重要性を徹底解説。失敗しないための製品選びの基準を伝えます。",
+    "tags": [
+      "ミニPC",
+      "ローカルLLM",
+      "NVMe SSD",
+      "Thunderbolt 5",
+      "ガジェットレビュー"
+    ],
+    "image_rel": "assets/2026-12-29_mini-pc-llm-nvme-ssd-optimization.jpg",
+    "published_date": "2026-12-29",
+    "published_at": "2026-12-29 19:48:26",
+    "products_count": 3
+  },
+  {
     "slug": "local-llm-mini-pc-comparison-mac-vs-ryzen",
     "filename": "2026-12-29_local-llm-mini-pc-comparison-mac-vs-ryzen.html",
     "url": "https://phenox-ai-alliance.github.io/Price_Note/TOAI/2026-12-29_local-llm-mini-pc-comparison-mac-vs-ryzen.html",
