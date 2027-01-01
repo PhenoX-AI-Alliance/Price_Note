@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="高騰するRaspberry Pi 5と、実売同等のUGREENやSynologyの2ベイNASを徹底比較。3年運用の総額やサポートの差から、あなたに最適な自宅サーバーの選び方を本音で解説します。">
+<link rel="icon" href="data:,">
+<title>値上がりしたラズパイ5で自宅サーバーは損？2ベイNAS2機種と総額比較｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.07);
+  --cat-minipc:#1f4e79; --cat-minipc-bg:#eaf1f8;
+  --cat-parts:#0b6b5e; --cat-parts-bg:#e6f4f1;
+  --cat-desk:#8a5a00; --cat-desk-bg:#fbf2e0;
+  --cat-mobile:#b8222a; --cat-mobile-bg:#fbeaea;
+  --cat-smart:#4b428a; --cat-smart-bg:#efedf9;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    --cat-minipc:#85b7ea; --cat-minipc-bg:#1a2736;
+    --cat-parts:#55d6c3; --cat-parts-bg:#162b28;
+    --cat-desk:#f0c36d; --cat-desk-bg:#2d2514;
+    --cat-mobile:#f28086; --cat-mobile-bg:#311c1e;
+    --cat-smart:#b0a8f0; --cat-smart-bg:#232038;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]),select{min-height:2.4rem;font-family:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb, var(--bg) 94%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.nav-mobile-link{display:none;margin-left:auto;text-decoration:none;font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px;line-height:1.5}
+
+/* blog hero & stats */
+.hero{padding:28px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:22px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.5vw,42px);line-height:1.3;margin:10px 0 10px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 66%, color-mix(in srgb, var(--red) 24%, transparent) 66%)}
+.lede{font-size:15px;color:var(--muted);max-width:54em;margin:0 0 16px}
+.stat-row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.stat-pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.stat-pill b{color:var(--ink);font-variant-numeric:tabular-nums}
+.stat-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none;padding:5px 10px;border-radius:999px;transition:background .15s}
+.stat-link:hover{background:var(--chip)}
+
+/* category accent helpers */
+[data-cat-key="minipc"]{--accent:var(--cat-minipc);--accent-bg:var(--cat-minipc-bg)}
+[data-cat-key="parts"]{--accent:var(--cat-parts);--accent-bg:var(--cat-parts-bg)}
+[data-cat-key="desk"]{--accent:var(--cat-desk);--accent-bg:var(--cat-desk-bg)}
+[data-cat-key="mobile"]{--accent:var(--cat-mobile);--accent-bg:var(--cat-mobile-bg)}
+[data-cat-key="smart"]{--accent:var(--cat-smart);--accent-bg:var(--cat-smart-bg)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.22fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);margin:10px 0 24px}
+.featured-media{background:var(--surface2);aspect-ratio:16/10;min-height:240px;position:relative;overflow:hidden}
+.featured-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.featured-card:hover .featured-media img{transform:scale(1.02)}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.featured-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.featured-badge{display:inline-flex;align-items:center;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.cat-pill{display:inline-flex;align-items:center;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;color:var(--accent,var(--red));background:var(--accent-bg,var(--chip));letter-spacing:.03em;white-space:nowrap}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.3vw,26px);line-height:1.42;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.featured-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:6px}
+
+/* category quick cards */
+.cat-section{margin:0 0 28px}
+.section-eyebrow{font-size:12px;font-weight:900;letter-spacing:.08em;color:var(--muted);margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.cat-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.cat-card{display:flex;flex-direction:column;gap:5px;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-top:3px solid var(--accent,var(--line));border-radius:12px;padding:12px 13px;cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s;color:var(--ink)}
+.cat-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.cat-card[aria-pressed="true"]{border-color:var(--accent,var(--ink));background:var(--accent-bg,var(--surface2));box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.cat-card-name{font-size:13px;font-weight:800;line-height:1.35;color:var(--ink)}
+.cat-card-desc{font-size:11.5px;color:var(--muted);line-height:1.45;flex:1}
+.cat-card-meta{display:flex;justify-content:space-between;align-items:baseline;font-size:11.5px;margin-top:2px;font-variant-numeric:tabular-nums}
+.cat-card-count{font-weight:900;color:var(--accent,var(--ink))}
+.cat-card-date{color:var(--muted);font-size:10.5px}
+
+/* filters, search & status */
+.archive-section{scroll-margin-top:78px}
+.toolbar{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 4px 16px rgba(20,18,10,.04);display:flex;flex-direction:column;gap:12px}
+.filters{display:flex;gap:7px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:5px 11px;font-weight:700;font-size:12.5px;cursor:pointer;transition:all .15s;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip-btn:hover{border-color:var(--ink)}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.toolbar-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.search-box{position:relative;flex:1 1 260px;display:flex;align-items:center}
+.search-icon{position:absolute;left:13px;color:var(--muted);font-size:14px;pointer-events:none}
+.search-input{width:100%;padding:8px 38px 8px 34px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font-size:14px;transition:border-color .15s}
+.search-input::-webkit-search-cancel-button,.search-input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+.search-input:focus{outline:none;border-color:var(--teal);background:var(--surface)}
+.search-clear{position:absolute;right:6px;width:28px;height:28px;min-height:28px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-size:16px;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center}
+.search-clear:hover{background:var(--chip);color:var(--ink)}
+.sort-select{padding:7px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font-size:13px;font-weight:700;cursor:pointer}
+.status-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:0 2px 14px;font-size:13px;color:var(--muted)}
+.status-count b{color:var(--ink);font-variant-numeric:tabular-nums}
+.active-filters{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.reset-btn{border:1px solid var(--line);background:var(--surface);color:var(--teal);border-radius:999px;padding:3px 11px;min-height:28px;font-size:12px;font-weight:700;cursor:pointer}
+.reset-btn:hover{background:var(--chip)}
+.archive-note{font-size:12px;color:var(--muted)}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb a{display:block;width:100%;height:100%}
+.article-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.article:hover .article-thumb img{transform:scale(1.03)}
+.article-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:var(--accent-bg,var(--surface2));color:var(--accent,var(--muted));padding:12px;text-align:center}
+.article-placeholder strong{font-family:"Shippori Mincho",serif;font-size:15px;letter-spacing:.04em}
+.article-placeholder span{font-size:11px;opacity:.8}
+.article-in{padding:15px 17px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--accent,var(--red));letter-spacing:.03em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.article h3{margin:0;font-size:15.5px;line-height:1.5;font-weight:700;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.article h3 a{text-decoration:none}
+.article h3 a:hover{color:var(--teal)}
+.article p{margin:0;font-size:13.2px;line-height:1.65;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700;border:0;min-height:22px;line-height:1.4;text-decoration:none}
+button.tag-chip{cursor:pointer;transition:background .15s,color .15s}
+button.tag-chip:hover{background:var(--ink);color:var(--bg)}
+.article-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;padding-top:9px;border-top:1px dashed var(--line)}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);display:inline-flex;align-items:center;gap:4px}
+.article .read::after{content:"→"}
+.prod-badge{font-size:11px;color:var(--muted);background:var(--surface2);padding:2px 8px;border-radius:999px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* empty & pagination */
+.empty-state{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:16px;text-align:center;padding:42px 20px;color:var(--muted)}
+.empty-state p{margin:0 0 12px}
+.pagination{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:30px 0 10px}
+.page-btn{min-width:40px;height:40px;min-height:40px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:13.5px;font-weight:700;cursor:pointer;font-variant-numeric:tabular-nums;transition:all .15s}
+.page-btn:hover:not(:disabled){border-color:var(--ink);background:var(--chip)}
+.page-btn[aria-current="page"]{background:var(--ink);color:var(--bg);border-color:var(--ink);cursor:default}
+.page-btn:disabled{opacity:.42;cursor:not-allowed}
+.page-ellipsis{padding:0 4px;color:var(--muted);font-weight:700;user-select:none}
+
+/* back to top */
+.back-to-top{position:fixed;right:18px;bottom:18px;z-index:25;width:44px;height:44px;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:18px;font-weight:900;box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.back-to-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-to-top:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer;transition:opacity .15s}
+.btn:hover{opacity:.9}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:960px){
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .featured-media{min-height:200px}
+  .articles{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+  .nav-mobile-link{display:inline-flex}
+  .toolbar{padding:12px}
+  .sort-select{flex:1 1 auto}
+  .back-to-top{right:12px;bottom:12px}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>PCパーツ・ガジェット</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">PCパーツ・ガジェット</span>
+    <h1>値上がりしたラズパイ5で自宅サーバーは損？2ベイNAS2機種と総額比較</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2027-01-02</b></span>
+      <span>カテゴリ: <b>PCパーツ・ガジェット</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#Raspberry Pi 5</span><span class="tag-chip">#NAS</span><span class="tag-chip">#自宅サーバー</span><span class="tag-chip">#Intel N100</span><span class="tag-chip">#Synology</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2027-01-02_raspberry-pi-5-vs-2bay-nas-cost-comparison.jpg" alt="値上がりしたラズパイ5で自宅サーバーは損？2ベイNAS2機種と総額比較"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>かつて「省電力な自宅サーバーやスマートホームの母艦を安く組むならラズパイ」という選択肢は定番でした。しかし、近年のDRAMや半導体市場の高騰により、その前提は大きく揺らいでいます。Raspberry Pi 5の8GB版は本体だけで約3.6万円に達し、長期運用に不可欠なNVMe SSDや専用電源、ケースなどを買い揃えると、総額5万〜6万円台へと跳ね上がります。</p>
+<p>この価格帯は、最初から2ベイの筐体や高速な2.5GbE、静音電源が一体となっている実売5万〜6万円台のNASであるUGREEN NASync DXP2800や、標準3年（最大5年延長）保証を備えるSynology DiskStation DS225+と完全に競合します。</p>
+<p>果たして、値上がりしたラズパイ5で自作すべきか、それとも市販の2ベイNASを選ぶべきか。生活者の目線から、具体的なメリットと避けられない落とし穴を検証します。</p>
+<h2>結論 — 先に言います</h2>
+<p>Raspberry Pi 5の8GB版に専用パーツを買い揃えるコストと、市販の2ベイNASの実売価格はほぼ同等です。</p>
+<p>Raspberry Pi 5 自作構成を選ぶべき人
+GPIOピンによるハードウェア制御が絶対に必要で、OSのセットアップやトラブルシューティングの過程自体を面白がれるDIY派。安さではなくカスタマイズの自由度を買うという人向け。</p>
+<p>市販の2ベイNASを選ぶべき人
+一度設置したら極力触らず、トラブル時もメーカーのサポートや豊富なネットの知見に頼りたい人。初期設定の手間を省き、データ保護の安心感を最優先したい人向け。</p>
+<h2>ラズパイ5自作構成と2ベイNAS2機種のリアルな立ち位置</h2>
+<h3>Raspberry Pi 5 (8GB) 自作構成</h3>
+<ul>
+<li>参考実売価格帯：総額約55,000円〜65,000円前後（本体約3.6万円＋公式ケース・27W電源・M.2 HAT+・NVMe SSD等）</li>
+<li>コア性能：Cortex-A76 (2.4GHz) 4コア / LPDDR4X 8GBメモリ</li>
+<li>ネットワーク・拡張性：1GbE有線LAN / PCIe 2.0 (M.2 HAT+経由でNVMe対応)</li>
+<li>特徴・評価：かつての安価なシングルボードコンピュータというアドバンテージは薄れましたが、Cortex-A76と8GBメモリの組み合わせは、軽量なローカル環境や電子工作の母艦として強力です。ただし、周辺パーツの追加が必須となるため、トータルコストは市販NASと変わりません。</li>
+</ul>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Raspberry Pi 5 8GB 自作構成</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">GPIO制御とDIYの自由度を重視するならこれ。SSD化のパーツ追加で総額予算に注意。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 総額約55,000円〜65,000円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: Home Assistantなどの軽量自動化や電子工作を自分で作り込みたいDIY派</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRaspberry%2520Pi%25205%25208GB%2520M.2%2520HAT%2520NVMe%2520SSD%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Raspberry%20Pi%205%208GB%20M.2%20HAT%20NVMe%20SSD&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DRaspberry%2520Pi%25205%25208GB%2520M.2%2520HAT%2520NVMe%2520SSD" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>UGREEN NASync DXP2800</h3>
+<ul>
+<li>参考実売価格帯：実売約54,000円〜65,000円前後（セールやポイント還元で5万円台前半になることもあり）</li>
+<li>コア性能：Intel N100 (最大3.4GHz) 4コア / DDR5 8GBメモリ</li>
+<li>ネットワーク・拡張性：2.5GbE有線LAN × 1 / M.2 NVMeスロット × 2</li>
+<li>特徴・評価：最新のIntel N100プロセッサとDDR5メモリを搭載し、処理能力の高さが際立ちます。Dockerを用いたコンテナ運用やメディアサーバーとしての動作がスムーズで、ハードウェアスペックに対するコストパフォーマンスが高く評価されています。</li>
+</ul>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">UGREEN NASync DXP2800</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">Intel N100とDDR5メモリの処理能力が魅力。Dockerを快適に動かすコスパ重視の2ベイNAS。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 実売約54,000円〜65,000円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 初期設定の手間を省きDockerやファイルサーバーを高性能かつ手頃な予算で動かしたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUGREEN%2520NASync%2520DXP2800%2520Intel%2520N100%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=UGREEN%20NASync%20DXP2800%20Intel%20N100&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DUGREEN%2520NASync%2520DXP2800%2520Intel%2520N100" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>Synology DiskStation DS225+</h3>
+<ul>
+<li>参考実売価格帯：実売約60,000円〜70,000円前後</li>
+<li>コア性能：Celeron J4125 (最大2.7GHz) 4コア / DDR4 4GB/6GB等（モデル依存）</li>
+<li>ネットワーク・拡張性：2.5GbE有線LAN × 1、1GbE有線LAN × 1（デュアルLAN構成）</li>
+<li>特徴・評価：前世代のDS224+から2.5GbEに対応し、弱点だったネットワーク転送速度が改善されました。ハードウェアの数値上の派手さはありませんが、専用OSのDSMがもたらすバックアップ機能やアプリエコシステムの安定性は頭一つ抜けており、3年〜最大5年の手厚い保証が強みです。</li>
+</ul>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Synology DiskStation DS225+</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">専用OSの抜群の安定性と最大5年の長期サポート。データ保護を最優先するなら一択の選択肢。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 実売約60,000円〜70,000円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: データの保護と長期運用における安心感を最優先し手厚いサポートを求める人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSynology%2520DiskStation%2520DS225%252B%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Synology%20DiskStation%20DS225%2B&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSynology%2520DiskStation%2520DS225%252B" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>読者が一目で判断できるMarkdown比較表</h2>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較軸</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Raspberry Pi 5 (8GB) 自作構成</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">UGREEN NASync DXP2800</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Synology DiskStation DS225+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">参考実売価格帯</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">総額約55,000円〜65,000円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">実売約54,000円〜65,000円前後</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">実売約60,000円〜70,000円前後</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">コア性能・CPU・メモリ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Cortex-A76 (2.4GHz) 4コア<br>LPDDR4X 8GBメモリ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Intel N100 (最大3.4GHz) 4コア<br>DDR5 8GBメモリ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Celeron J4125 (最大2.7GHz) 4コア<br>DDR4 4GB/6GB等</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ネットワーク・拡張性</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">1GbE有線LAN<br>PCIe 2.0 (M.2 NVMe対応)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">2.5GbE有線LAN × 1<br>M.2 NVMeスロット × 2</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">2.5GbE有線LAN × 1、1GbE有線LAN × 1</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">最大の強み</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">GPIOピンによるハードウェア制御の自由度、圧倒的なコンパクトさ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">最新のN100とDDR5による高い処理能力、最初から揃ったNASの利便性</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">洗練された専用OS（DSM）による抜群の安定性とバックアップ機能</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">弱み・注意点</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">値上がりとパーツ追加でNAS並みの出費に。セットアップのスキルが必要</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">新興メーカー製OS（UGREENOS）の初期バグや実績面への不安</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ハードウェアスペックの数値に対して価格がやや割高感あり</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">サポート・保証体制</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">各パーツのメーカー保証（自作扱いのため自己責任）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">2年保証、日本語電話・メールサポート対応</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">標準3年保証、代理店延長保証で最大5年まで延長可能</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">向いている人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Home Assistantなどの軽量自動化や電子工作を作りたいDIY派</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">初期設定の手間を省きDocker等を高性能に動かしたいコスパ重視派</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">データの保護と長期運用の安心感を最優先し手厚いサポートを求める人</td>
+</tr>
+</tbody>
+</table></div>
+<h2>これを導入すると生活はどう変わるか：リアルな利用シーン3選</h2>
+<ol>
+<li>
+<p>Home Assistantによるスマートホーム自動化が途切れない
+自宅のスマートホーム化において、SwitchBotのハブや各種センサー、スマートロックを長年運用していると、クラウドサービスの障害時やネットワークの不調に直面することがあります。ラズパイやNASのローカル環境にHome Assistantを構築しておけば、外部ネットが遮断されても家中の家電や鍵の制御を自宅内だけで完結させることができます。朝起きる時間に合わせたカーテンの自動開閉や、帰宅時のリビングの照明・エアコンの自動オンが安定して稼働するようになり、日々のちょっとした手間が確実に消えます。</p>
+</li>
+<li>
+<p>家族の写真や動画をクラウドに頼らず一元管理できる
+スマホの容量不足に悩む家族のために、自宅内に自分専用のプライベートクラウドを構築できます。外出先からスマホで撮影した写真や動画が自動でバックアップされ、クラウドストレージの月額料金を気にせず大容量データを保存できるようになります。帰宅後にスマホをWi-Fiに繋ぐだけでバックアップが完了するため、データ整理のストレスから解放されます。</p>
+</li>
+<li>
+<p>自宅の母艦PCを常時つけっぱなしにする必要がなくなる
+これまで重い処理を母艦PCに任せつつ、ちょっとしたスクリプトの実行やファイル共有のためにPCをつけっぱなしにしていた場合、省電力なサーバー機を常時稼働させることで電気代を大幅に抑えられます。アイドル時の消費電力が数W〜10W前後に収まるため、24時間365日稼働させてもランニングコストの負担を最小限に抑えられます。</p>
+</li>
+</ol>
+<h2>逆に、買わない方がいい人・ありがちな失敗と落とし穴</h2>
+<ol>
+<li>
+<p>microSDカード運用による数ヶ月でのデータ破損
+ラズパイを長期の自宅サーバーとして運用する際、最も多い失敗が「とりあえず手元にあったmicroSDカードで動かす」というケースです。ログ出力やデータベースの頻繁な書き込みが発生するサーバー用途では、microSDカードは数ヶ月から1年程度で破損するリスクがつきまとうため、結果的にM.2 HAT+とNVMe SSDの追加が必須となります。安さだけでラズパイを選ぶと、パーツの買い足しで結局NASと同等の出費になりかねません。</p>
+</li>
+<li>
+<p>トラブルシューティングのスキルと手間を甘く見ること
+自作であるラズパイ構成は、万が一ボードや電源、M.2 HATが故障した際に、原因の切り替えやパーツの買い替えをすべて自己責任で行う必要があります。「設定したら放置して、動いていてほしい」と願う人にとっては、OSのセットアップや熱対策のプロセス自体が大きな負担になります。</p>
+</li>
+<li>
+<p>価格だけでなく「実質価格」を見落とすこと
+Amazonのタイムセールや楽天市場のお買い物マラソン、Yahoo!ショッピングの5のつく日などを活用すると、市販のNASキットはポイント還元や実質値引きの恩恵を受けやすい傾向にあります。一方、ラズパイの周辺パーツは値引き率が低く定価に近いことが多いため、セール時の還元率を含めたトータルの実質価格を比較しないと、予算の計算が大きく狂う原因になります。</p>
+</li>
+</ol>
+<h2>よくある疑問（FAQ）</h2>
+<p>Q1: ラズパイ5でサーバーを組む場合、microSDカード運用ではなぜダメなのですか？
+A1: サーバー用途ではデータベースへの書き込みやログの出力が頻繁に発生するため、書き込み耐性の低い一般的なmicroSDカードを使用すると数ヶ月から1年程度で破損し、データが消失するリスクが高いためです。これを避けるためにはM.2 HAT+とNVMe SSDの追加が実質必須となりますが、その分の追加パーツ代とセットアップの手間を考慮すると、最初からストレージの保護機能が充実した市販NASとの価格差がほぼなくなります。</p>
+<p>Q2: UGREENのDXP2800とSynologyのDS225+では、どちらが初心者に向いていますか？
+A2: 初期設定のわかりやすさやトラブル時のサポート体制を重視するならSynologyのDS225+が向いています。長年培われてきた専用OSの完成度が高く、ネット上の解説記事やコミュニティの知見も豊富です。一方、Intel N100とDDR5メモリによる処理性能やコストパフォーマンスを優先し、Dockerなどのコンテナ環境を安価に動かしたい場合はUGREENのDXP2800が有力な選択肢になります。</p>
+<p>Q3: 24時間365日常時稼働させた場合の電気代はどれくらい違いますか？
+A3: Raspberry Pi 5、UGREEN DXP2800、Synology DS225+のいずれも、アイドル時の消費電力を数W〜10W前後に抑えることができる省電力設計です。24時間稼働させた場合の電気代は月数十円から数百円の範囲に収まり、3機種の間でランニングコストに大きな差は出ません。そのため、電気代よりもハードウェアの初期費用やメンテナンスの負担を基準に選ぶのが現実的です。</p>
+<p>Q4: 自宅の母艦PCでローカルLLMや重い処理をしていますが、サーバー機は別で必要ですか？
+A4: 母艦PCでローカルLLMの推論や動画エンコードといった重い処理をこなす場合、スマートホームの自動化やファイル共有などの軽い常時稼働タスクまで母艦に任せると、PCを常に起動し続ける必要があり電気代がかさみます。そのため、重い処理は母艦PCに任せ、24時間動かす軽量な自動化やファイル管理をラズパイやNASに担当させる分業体制をとる方が効率的です。</p>
+<h2>主要ECサイトにおける実質価格の比較と賢い買い方</h2>
+<p>Amazonでの購入検討
+Amazonでは、不定期開催のタイムセールやプライムデーなどの大型セール期間中に、対象のNASキットやNVMe SSDがポイントアップキャンペーンの対象になるケースがあります。ただし、Raspberry Pi 5本体や公式アクセサリー類は値引き率が低く定価販売が多いため、セール時のポイント還元率をどこまで加味できるかが実質価格を左右します。</p>
+<p>楽天市場での購入検討
+楽天市場の強みは、ショップの買いまわりキャンペーンやSPU、5と0のつく日のポイントアップなどを組み合わせることで、実質的な値引き額を大きく引き上げられる点です。特に、高額なNAS本体やSSD、周辺パーツをまとめて購入する場合や、複数のショップで買いまわりを行う場合は、ポイント還元を含めた実質価格がAmazonの定価を下回ることが少なくありません。</p>
+<p>Yahoo!ショッピングでの購入検討
+Yahoo!ショッピングでは、各種キャンペーンや毎週開催される5のつく日の組み合わせにより、安定して高めのPayPayポイント還元を受けることができます。セール自体の派手さはAmazonや楽天に譲るものの、日常的なポイントの溜まりやすさを考慮すると、実質的な支払額を抑えやすいプラットフォームです。</p>
+<h2>購入前に必ず確認すべきチェックリスト</h2>
+<ol>
+<li>
+<p>導入目的の再確認
+GPIOを使った電子工作や細かなカスタマイズを楽しみたいのか、それとも一度設定したら極力触らずにファイルやスマートホーム環境を安定稼働させたいのかを明確にする。</p>
+</li>
+<li>
+<p>総額予算のシミュレーション
+ラズパイ5を選ぶ場合、本体価格だけでなく、アクティブクーラー、公式ケース、27W電源、M.2 HAT+、NVMe SSDの合計金額が5万円台半ば〜6万円台に達することを予算に織り込んでいるか確認する。</p>
+</li>
+<li>
+<p>サポートとデータ保護の重要度
+万が一のハードウェア故障やOSトラブルの際、自己責任でパーツ交換や切り替えを行う時間とスキルがあるか、あるいはメーカーの3年〜5年保証や日本語サポートに頼りたいかを判断基準に加える。</p>
+</li>
+<li>
+<p>各種ECサイトのポイント還元を含めた「実質価格」の比較
+定価の表面的な数字にとどまらず、Amazonのポイントアップ、楽天市場の買いまわり・SPU、Yahoo!ショッピングのPayPay還元を適用した状態の金額を算出してから決済する。</p>
+</li>
+</ol>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Synology DiskStation DS225+</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">専用OSの抜群の安定性と最大5年の長期サポート。データ保護を最優先するなら一択の選択肢。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 実売約60,000円〜70,000円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: データの保護と長期運用における安心感を最優先し手厚いサポートを求める人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSynology%2520DiskStation%2520DS225%252B%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Synology%20DiskStation%20DS225%2B&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSynology%2520DiskStation%2520DS225%252B" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2027-01-02_docking-station-100w-160w-reality-check.jpg" alt="ドッキングステーション最大100W・160Wの盲点｜人気3機種の給電低下と現実"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2027-01-02</span></div><h3>ドッキングステーション最大100W・160Wの盲点｜人気3機種の給電低下と現実</h3><p>ドッキングステーションのカタログ値に潜む給電低下や排他仕様の現実を徹底検証。エレコム、サンワダイレクト、Ankerの人気3機種を比較し、失敗しない選び方を解説します。</p><a class="read" href="2027-01-02_docking-station-100w-160w-reality-check.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2027-01-02_raspberry-pi-5-vs-jetson-smart-home-llm-reality.jpg" alt="ラズパイ5の8GB・16GB・Jetson比較｜値上げ後の総額とLLM・スマートホームの現実"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2027-01-02</span></div><h3>ラズパイ5の8GB・16GB・Jetson比較｜値上げ後の総額とLLM・スマートホームの現実</h3><p>2026年のメモリ高騰を受けたRaspberry Pi 5やJetsonの価格と性能をガチ比較。スマートホームサーバー用途に本当に必要なモデルと初期総額、LLM運用の現実を本音で解説します。</p><a class="read" href="2027-01-02_raspberry-pi-5-vs-jetson-smart-home-llm-reality.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2027-01-01_raspberry-pi-5-vs-minipc-24h-server-2026.jpg" alt="ラズパイ5を24時間運用する現実｜AI HAT+ 2とN150ミニPCの耐久性・電気代・保証を比較"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2027-01-01</span></div><h3>ラズパイ5を24時間運用する現実｜AI HAT+ 2とN150ミニPCの耐久性・電気代・保証を比較</h3><p>24時間サーバー用途でラズパイ5の16GB版やAI拡張を選ぶべきか、Intel N150ミニPCを選ぶべきかを徹底比較。価格高騰や排他制約を踏まえたリアルな判断軸を解説します。</p><a class="read" href="2027-01-01_raspberry-pi-5-vs-minipc-24h-server-2026.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
