@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="5000円台へと値下がりしたGoogle Nest Hub（第2世代）の現状と、ライバル機Echo Show 8との違いを徹底比較。Gemini移行期のスマートディスプレイ市場で今どれを選ぶべきか本音で解説します。">
+<link rel="icon" href="data:,">
+<title>Google Nest Hubが5000円台へ値下がり！旧型とEcho Show 8の現実的な選び方｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.07);
+  --cat-minipc:#1f4e79; --cat-minipc-bg:#eaf1f8;
+  --cat-parts:#0b6b5e; --cat-parts-bg:#e6f4f1;
+  --cat-desk:#8a5a00; --cat-desk-bg:#fbf2e0;
+  --cat-mobile:#b8222a; --cat-mobile-bg:#fbeaea;
+  --cat-smart:#4b428a; --cat-smart-bg:#efedf9;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    --cat-minipc:#85b7ea; --cat-minipc-bg:#1a2736;
+    --cat-parts:#55d6c3; --cat-parts-bg:#162b28;
+    --cat-desk:#f0c36d; --cat-desk-bg:#2d2514;
+    --cat-mobile:#f28086; --cat-mobile-bg:#311c1e;
+    --cat-smart:#b0a8f0; --cat-smart-bg:#232038;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]),select{min-height:2.4rem;font-family:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb, var(--bg) 94%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.nav-mobile-link{display:none;margin-left:auto;text-decoration:none;font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px;line-height:1.5}
+
+/* blog hero & stats */
+.hero{padding:28px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:22px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.5vw,42px);line-height:1.3;margin:10px 0 10px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 66%, color-mix(in srgb, var(--red) 24%, transparent) 66%)}
+.lede{font-size:15px;color:var(--muted);max-width:54em;margin:0 0 16px}
+.stat-row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.stat-pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.stat-pill b{color:var(--ink);font-variant-numeric:tabular-nums}
+.stat-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none;padding:5px 10px;border-radius:999px;transition:background .15s}
+.stat-link:hover{background:var(--chip)}
+
+/* category accent helpers */
+[data-cat-key="minipc"]{--accent:var(--cat-minipc);--accent-bg:var(--cat-minipc-bg)}
+[data-cat-key="parts"]{--accent:var(--cat-parts);--accent-bg:var(--cat-parts-bg)}
+[data-cat-key="desk"]{--accent:var(--cat-desk);--accent-bg:var(--cat-desk-bg)}
+[data-cat-key="mobile"]{--accent:var(--cat-mobile);--accent-bg:var(--cat-mobile-bg)}
+[data-cat-key="smart"]{--accent:var(--cat-smart);--accent-bg:var(--cat-smart-bg)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.22fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);margin:10px 0 24px}
+.featured-media{background:var(--surface2);aspect-ratio:16/10;min-height:240px;position:relative;overflow:hidden}
+.featured-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.featured-card:hover .featured-media img{transform:scale(1.02)}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.featured-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.featured-badge{display:inline-flex;align-items:center;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.cat-pill{display:inline-flex;align-items:center;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;color:var(--accent,var(--red));background:var(--accent-bg,var(--chip));letter-spacing:.03em;white-space:nowrap}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.3vw,26px);line-height:1.42;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.featured-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:6px}
+
+/* category quick cards */
+.cat-section{margin:0 0 28px}
+.section-eyebrow{font-size:12px;font-weight:900;letter-spacing:.08em;color:var(--muted);margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.cat-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.cat-card{display:flex;flex-direction:column;gap:5px;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-top:3px solid var(--accent,var(--line));border-radius:12px;padding:12px 13px;cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s;color:var(--ink)}
+.cat-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.cat-card[aria-pressed="true"]{border-color:var(--accent,var(--ink));background:var(--accent-bg,var(--surface2));box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.cat-card-name{font-size:13px;font-weight:800;line-height:1.35;color:var(--ink)}
+.cat-card-desc{font-size:11.5px;color:var(--muted);line-height:1.45;flex:1}
+.cat-card-meta{display:flex;justify-content:space-between;align-items:baseline;font-size:11.5px;margin-top:2px;font-variant-numeric:tabular-nums}
+.cat-card-count{font-weight:900;color:var(--accent,var(--ink))}
+.cat-card-date{color:var(--muted);font-size:10.5px}
+
+/* filters, search & status */
+.archive-section{scroll-margin-top:78px}
+.toolbar{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 4px 16px rgba(20,18,10,.04);display:flex;flex-direction:column;gap:12px}
+.filters{display:flex;gap:7px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:5px 11px;font-weight:700;font-size:12.5px;cursor:pointer;transition:all .15s;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip-btn:hover{border-color:var(--ink)}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.toolbar-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.search-box{position:relative;flex:1 1 260px;display:flex;align-items:center}
+.search-icon{position:absolute;left:13px;color:var(--muted);font-size:14px;pointer-events:none}
+.search-input{width:100%;padding:8px 38px 8px 34px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font-size:14px;transition:border-color .15s}
+.search-input::-webkit-search-cancel-button,.search-input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+.search-input:focus{outline:none;border-color:var(--teal);background:var(--surface)}
+.search-clear{position:absolute;right:6px;width:28px;height:28px;min-height:28px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-size:16px;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center}
+.search-clear:hover{background:var(--chip);color:var(--ink)}
+.sort-select{padding:7px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font-size:13px;font-weight:700;cursor:pointer}
+.status-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:0 2px 14px;font-size:13px;color:var(--muted)}
+.status-count b{color:var(--ink);font-variant-numeric:tabular-nums}
+.active-filters{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.reset-btn{border:1px solid var(--line);background:var(--surface);color:var(--teal);border-radius:999px;padding:3px 11px;min-height:28px;font-size:12px;font-weight:700;cursor:pointer}
+.reset-btn:hover{background:var(--chip)}
+.archive-note{font-size:12px;color:var(--muted)}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb a{display:block;width:100%;height:100%}
+.article-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.article:hover .article-thumb img{transform:scale(1.03)}
+.article-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:var(--accent-bg,var(--surface2));color:var(--accent,var(--muted));padding:12px;text-align:center}
+.article-placeholder strong{font-family:"Shippori Mincho",serif;font-size:15px;letter-spacing:.04em}
+.article-placeholder span{font-size:11px;opacity:.8}
+.article-in{padding:15px 17px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--accent,var(--red));letter-spacing:.03em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.article h3{margin:0;font-size:15.5px;line-height:1.5;font-weight:700;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.article h3 a{text-decoration:none}
+.article h3 a:hover{color:var(--teal)}
+.article p{margin:0;font-size:13.2px;line-height:1.65;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700;border:0;min-height:22px;line-height:1.4;text-decoration:none}
+button.tag-chip{cursor:pointer;transition:background .15s,color .15s}
+button.tag-chip:hover{background:var(--ink);color:var(--bg)}
+.article-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;padding-top:9px;border-top:1px dashed var(--line)}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);display:inline-flex;align-items:center;gap:4px}
+.article .read::after{content:"→"}
+.prod-badge{font-size:11px;color:var(--muted);background:var(--surface2);padding:2px 8px;border-radius:999px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* empty & pagination */
+.empty-state{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:16px;text-align:center;padding:42px 20px;color:var(--muted)}
+.empty-state p{margin:0 0 12px}
+.pagination{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:30px 0 10px}
+.page-btn{min-width:40px;height:40px;min-height:40px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:13.5px;font-weight:700;cursor:pointer;font-variant-numeric:tabular-nums;transition:all .15s}
+.page-btn:hover:not(:disabled){border-color:var(--ink);background:var(--chip)}
+.page-btn[aria-current="page"]{background:var(--ink);color:var(--bg);border-color:var(--ink);cursor:default}
+.page-btn:disabled{opacity:.42;cursor:not-allowed}
+.page-ellipsis{padding:0 4px;color:var(--muted);font-weight:700;user-select:none}
+
+/* back to top */
+.back-to-top{position:fixed;right:18px;bottom:18px;z-index:25;width:44px;height:44px;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:18px;font-weight:900;box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.back-to-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-to-top:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer;transition:opacity .15s}
+.btn:hover{opacity:.9}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:960px){
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .featured-media{min-height:200px}
+  .articles{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+  .nav-mobile-link{display:inline-flex}
+  .toolbar{padding:12px}
+  .sort-select{flex:1 1 auto}
+  .back-to-top{right:12px;bottom:12px}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>スマートホーム</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">スマートホーム</span>
+    <h1>Google Nest Hubが5000円台へ値下がり！旧型とEcho Show 8の現実的な選び方</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2027-01-03</b></span>
+      <span>カテゴリ: <b>スマートホーム</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#スマートホーム</span><span class="tag-chip">#Google Nest Hub</span><span class="tag-chip">#Echo Show</span><span class="tag-chip">#スマートディスプレイ</span><span class="tag-chip">#ガジェット</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2027-01-03_google-nest-hub-vs-echo-show-reality-check.jpg" alt="Google Nest Hubが5000円台へ値下がり！旧型とEcho Show 8の現実的な選び方"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>リビングや寝室に画面付きのスマートディスプレイを置きたいと考えているなら、今がちょうど市場の転換点に当たっています。GoogleがGeminiベースの機能への移行を進めている中、旧型となるGoogle Nest Hub（第2世代）の中古や未使用品の価格が5000円台まで下がり、導入のハードルがかつてないほど低くなっています。</p>
+<p>一方で、いざ買おうとすると、GoogleアシスタントからGeminiに変わることで挙動はどう変わるのか、カメラなしモデルで不便はないのか、ライバルであるAmazonのEcho Show 8とどちらを選ぶべきかといった疑問が湧いてきます。安さにつられて買ったものの、使いたい機能に対応していなかったり動作が不安定だったりしては実用性を損ねてしまいます。実際の市場価格や日々の生活での実用性を踏まえ、今のスマートディスプレイ事情のリアルな損益分岐点を整理しました。</p>
+<h2>結論 — 先に言います</h2>
+<p>5000円から7000円台という破格で買えるGoogle Nest Hub（第2世代）は、寝室の時計やYouTubeの垂れ流し用として依然として高いコストパフォーマンスを誇ります。ただし、音声認識の安定感やスマートホームの母艦として家全体を自動化したいなら、セール時のAmazon Echo Show 8（第3世代）を選ぶのが後悔しない現実的な選択肢となります。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Google Nest Hub 第2世代</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">セールや中古市場において5000円から7000円台の目安で見かけることがあり、寝室用の時計や動画の再生用として検討しやすいモデル。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約5980円〜6980円前後（中古・未使用品セール）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: コストを抑えて寝室やデスクのサブ機が欲しい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FGoogle%2520Nest%2520Hub%2520%25E7%25AC%25AC2%25E4%25B8%2596%25E4%25BB%25A3%2520%25E3%2583%2581%25E3%2583%25A3%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%2520%252F%2520%25E3%2583%2581%25E3%2583%25A7%25E3%2583%25BC%25E3%2582%25AF%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Google%20Nest%20Hub%20%E7%AC%AC2%E4%B8%96%E4%BB%A3%20%E3%83%81%E3%83%A3%E3%82%B3%E3%83%BC%E3%83%AB%20%2F%20%E3%83%81%E3%83%A7%E3%83%BC%E3%82%AF&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DGoogle%2520Nest%2520Hub%2520%25E7%25AC%25AC2%25E4%25B8%2596%25E4%25BB%25A3%2520%25E3%2583%2581%25E3%2583%25A3%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%2520%252F%2520%25E3%2583%2581%25E3%2583%25A7%25E3%2583%25BC%25E3%2582%25AF" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>Google Nest Hub（第2世代）が5000円台に値下がりした理由と現在の立ち位置</h2>
+<p>大手家電量販店のセールや、大手中古ショップにおいて、Google Nest Hub（第2世代）の未使用品や新古品が5980円から6980円前後で大量に出回るようになりました。発売当時の定価から大きく値を下げたことで、スマートスピーカーに画面が付いた端末としては最安クラスのポジションに位置しています。</p>
+<p>このモデルの最大の特徴は、カメラが物理的に非搭載である点です。リビングでのビデオ通話などには使えない一方で、寝室や書斎に置く際にプライバシーの不安を一切感じずに済むため、ベッドルーム用の置き時計や睡眠トラッカーとして割り切って使うユーザーから根強い支持を集めています。朝起き抜けに今日の天気やスケジュールを確認し、夜は画面を暗くして眠るという用途において、これ以上の低コストな選択肢は他に見当たりません。</p>
+<p>一方で、画面解像度が7インチで1024×600と控えめであるため、動画視聴時の精細感やウェブブラウザの閲覧性は過度な期待禁物です。また、後述するGeminiへの移行期にあたることで、動作の過渡期的な不確実性も考慮に入れる必要があります。</p>
+<h2>Gemini移行期の不安と、Google製スマートディスプレイの現実</h2>
+<p>Googleが音声AIの中核を従来のGoogleアシスタントからGeminiベースの機能へと切り替えている現在、スマートディスプレイを取り巻く環境は過渡期特有の揺らぎの中にあります。</p>
+<p>移行が進むにつれて、音声認識の文脈理解がより高度になると期待される一方で、既存のルーティン機能の一部挙動に不安定さを感じる場面や、将来的なソフトウェアアップデートのサポート期限に関する不透明さは無視できません。</p>
+<p>普段の生活でYouTubeの動画を流し見したり、Googleカレンダーの予定を音声で確認したり、Googleフォトをデジタルフォトフレームとしてリビングに映し出したりといった基本的な機能は問題なく動作します。しかし、高度な自動化や複雑なマルチステップの音声指示をスムーズにこなしたい場合には、今後のアップデートの動向を見守る姿勢が必要です。</p>
+<p>上位モデルであるGoogle Nest Hub Maxについても触れておきます。10インチの大画面とステレオスピーカーを備え、キッチンでレシピ動画を流したりフォトフレームとして常時表示させたりするには魅力的ですが、実売価格が3万円前後と高めで、市場の流通量も絞られつつある現状を考えると、今から新規に投資するモデルとしては費用対効果の面で慎重にならざるを得ません。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Amazon Echo Show 8 第3世代</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">タイムセール祭りや各種ポイント還元を活用することで入手しやすく、Matter対応やスピーカー性能を活かしたスマートホームの母艦に向く。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約15000円〜20000円前後（セール・還元活用時）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 家電連携の安定感とオーディオ品質を重視する人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FAmazon%2520Echo%2520Show%25208%2520%25E7%25AC%25AC3%25E4%25B8%2596%25E4%25BB%25A3%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Amazon%20Echo%20Show%208%20%E7%AC%AC3%E4%B8%96%E4%BB%A3&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DAmazon%2520Echo%2520Show%25208%2520%25E7%25AC%25AC3%25E4%25B8%2596%25E4%25BB%25A3" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>ライバル機・Amazon Echo Show 8（第3世代）との比較</h2>
+<p>スマートディスプレイ市場で直接のライバルとなるのが、AmazonのEcho Show 8（第3世代）です。定価はGoogle Nest Hubよりも高めですが、Amazonのタイムセール祭りやポイントアップキャンペーン、あるいは各種ポイント還元のタイミングを狙うことで、実質1万円台後半で手に入ります。</p>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較項目</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Google Nest Hub（第2世代）</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Google Nest Hub Max</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">Amazon Echo Show 8（第3世代）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">参考価格帯</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約5980円〜6980円（中古セール）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約28000円〜30000円前後（流通減）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約15000円〜20000円前後（セール時）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">画面サイズ・解像度</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">7インチ（1024×600）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">10インチ（1280×800）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">8インチ（1280×800）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">カメラ・ビデオ通話</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">なし（プライバシー重視設計）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">あり（Google Meet等対応）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">あり（広角カメラ・自動フレーミング）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">AI・音声アシスタント</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Googleアシスタント / Gemini移行期</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Googleアシスタント / Gemini移行期</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Alexa（豊富なスキル・スマートホーム）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">特長・機能</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">睡眠モニタリング機能搭載</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ステレオスピーカー、リビング向け</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Matter対応、音質良好、安定した操作</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">強み</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">圧倒的な安さ、ベッドサイドへの収まり</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">大画面と迫力のサウンド、フォトフレーム</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">セール時のコスパ、優れたオーディオ</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">弱み・注意点</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">カメラなし、過渡期の挙動不安定さ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">本体が大きく設置場所を選ぶ</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Amazonサービスへの誘導がやや強い</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">向いている人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">寝室用のスマートクロックが欲しい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">キッチンで大型画面を使いたい人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">安定したスマートホーム操作を求める人</td>
+</tr>
+</tbody>
+</table></div>
+<p>Alexaのスキルエコシステムは非常に成熟しており、スマートホームの共通規格であるMatterへの対応も含めて、家電との連携レスポンスや音声認識の安定感で一歩リードしています。スマートホーム機器を音声でストレスなくまとめ上げたい場合、Echo Showシリーズの安定した動作は大きな強みになります。</p>
+<p>ただし、AmazonプライムビデオやAmazon Musicへの動線が強く設計されているため、普段からYouTubeやGoogleフォトをメインに生活しているユーザーにとっては、画面上のインターフェースや操作性にわずかなもどかしさを感じるのも事実です。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">Google Nest Hub Max</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">10インチの画面とカメラを搭載し、キッチンでのレシピ確認やフォトフレームとして利用できるものの、実売価格はやや高め。</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約28000円〜30000円前後（流通減）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: リビングやキッチンで大画面とビデオ通話を使いたい人</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FGoogle%2520Nest%2520Hub%2520Max%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=Google%20Nest%20Hub%20Max&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DGoogle%2520Nest%2520Hub%2520Max" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h2>失敗しないための損益分岐点：あなたはどちらを選ぶべきか</h2>
+<p>スマートディスプレイを導入する際の損益分岐点は、利用するエコシステムと目的をどこに置くかによって決まります。</p>
+<p>予算を極限まで抑えて、ベッドサイドの時計やYouTube専用のサブモニター、あるいは簡易的な家電操作端末を求めているなら、現在5000円から7000円台で手に入るGoogle Nest Hub（第2世代）は今がまさに狙い時です。カメラ非搭載という仕様も、寝室に置くプライバシーの観点ではむしろ大きなメリットになります。</p>
+<p>反対に、家中のスマート家電を音声でストレスなくまとめ上げ、音楽や動画も含めたリビングの母艦として長く使い倒したいのであれば、Amazonのセールやポイント還元を活用してEcho Show 8（第3世代）を選ぶのが、最もリスクの少ない確実な道です。</p>
+<p>過渡期にある現在の市場価格をうまく見極め、ご自身の部屋と目的にぴったりの1台を検討してみてください。</p>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2027-01-02_smart-plug-energy-saving-switchbot-vs-tapo.jpg" alt="スマートプラグ節電の落とし穴！SwitchBotとTapoを徹底比較"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2027-01-02</span></div><h3>スマートプラグ節電の落とし穴！SwitchBotとTapoを徹底比較</h3><p>スマートプラグで逆に電気代が増える逆転現象の原因と、SwitchBotプラグミニ・TP-Link Tapo P110Mの長期運用・保証を比較。失敗しない選び方を解説します。</p><a class="read" href="2027-01-02_smart-plug-energy-saving-switchbot-vs-tapo.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2027-01-02_switchbot-pro-vs-aqara-fp2-radar-sensor.jpg" alt="トイレで電気が消える絶望を解消！人感センサーProとFP2の現実"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2027-01-02</span></div><h3>トイレで電気が消える絶望を解消！人感センサーProとFP2の現実</h3><p>スマートホームのトイレや書斎で電気が消えるストレスを解決するため、SwitchBot人感センサーPro、Aqara FP2、従来型の実用性を徹底比較。適材適所の選び方を解説します。</p><a class="read" href="2027-01-02_switchbot-pro-vs-aqara-fp2-radar-sensor.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2027-01-02_smart-lighting-comparison-hue-switchbot-tapo.jpg" alt="最低輝度0.2%と1%で眠りは変わる？人気スマート照明3選の実情と選び方"></div><div class="article-in"><div class="article-meta"><span class="cat">スマートホーム</span><span class="date">2027-01-02</span></div><h3>最低輝度0.2%と1%で眠りは変わる？人気スマート照明3選の実情と選び方</h3><p>寝室の常夜灯の眩しさや物理スイッチ問題など、カタログでは見えないスマート照明のリアルな不満と真実を徹底検証。Philips Hue、SwitchBot、TP-Link Tapoの3大ブランドを比較し、後悔しない選び方を解説します。</p><a class="read" href="2027-01-02_smart-lighting-comparison-hue-switchbot-tapo.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
