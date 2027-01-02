@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="ミニPCやMacの容量不足と速度の限界に。ORICO、TerraMaster、UGREENのThunderbolt 5外付けSSDケース3機種を徹底比較し、発熱や価格差を踏まえたリアルな選び方を解説します。">
+<link rel="icon" href="data:,">
+<title>Thunderbolt 5外付けSSDケース3機種比較｜冷却・発熱と価格の結論｜TOAI お気に入りガジェット紹介 - 価格ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --surface2:#efece4; --ink:#191d22; --muted:#626a73; --line:#e2ddd0;
+  --red:#bf0000; --red-ink:#ffffff; --teal:#0b6b5e; --amber:#8a5a00; --amber-bg:#fdf3d7;
+  --chip:#ece8dd; --shadow:0 10px 30px rgba(20,18,10,.07);
+  --cat-minipc:#1f4e79; --cat-minipc-bg:#eaf1f8;
+  --cat-parts:#0b6b5e; --cat-parts-bg:#e6f4f1;
+  --cat-desk:#8a5a00; --cat-desk-bg:#fbf2e0;
+  --cat-mobile:#b8222a; --cat-mobile-bg:#fbeaea;
+  --cat-smart:#4b428a; --cat-smart-bg:#efedf9;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1e23; --surface2:#22262d; --ink:#edeae3; --muted:#9aa3ad; --line:#2e333b;
+    --red:#e05252; --teal:#3ec9b6; --amber:#f0c36d; --amber-bg:#2c2412; --chip:#262b33; --shadow:0 10px 30px rgba(0,0,0,.35);
+    --cat-minipc:#85b7ea; --cat-minipc-bg:#1a2736;
+    --cat-parts:#55d6c3; --cat-parts-bg:#162b28;
+    --cat-desk:#f0c36d; --cat-desk-bg:#2d2514;
+    --cat-mobile:#f28086; --cat-mobile-bg:#311c1e;
+    --cat-smart:#b0a8f0; --cat-smart-bg:#232038;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,[role="button"],input:not([type="checkbox"],[type="radio"]),select{min-height:2.4rem;font-family:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.article-wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb, var(--bg) 94%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:20px;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--red)}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;transition:background .15s}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--ink);color:var(--bg)}
+.nav-mobile-link{display:none;margin-left:auto;text-decoration:none;font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.pr-badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:4px;padding:3px 7px;letter-spacing:.08em}
+.disclosure{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px;line-height:1.5}
+
+/* blog hero & stats */
+.hero{padding:28px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:900;letter-spacing:.1em;color:var(--red)}
+.kicker::before{content:"";width:22px;height:2px;background:var(--red)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(26px,4.5vw,42px);line-height:1.3;margin:10px 0 10px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 66%, color-mix(in srgb, var(--red) 24%, transparent) 66%)}
+.lede{font-size:15px;color:var(--muted);max-width:54em;margin:0 0 16px}
+.stat-row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.stat-pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.stat-pill b{color:var(--ink);font-variant-numeric:tabular-nums}
+.stat-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none;padding:5px 10px;border-radius:999px;transition:background .15s}
+.stat-link:hover{background:var(--chip)}
+
+/* category accent helpers */
+[data-cat-key="minipc"]{--accent:var(--cat-minipc);--accent-bg:var(--cat-minipc-bg)}
+[data-cat-key="parts"]{--accent:var(--cat-parts);--accent-bg:var(--cat-parts-bg)}
+[data-cat-key="desk"]{--accent:var(--cat-desk);--accent-bg:var(--cat-desk-bg)}
+[data-cat-key="mobile"]{--accent:var(--cat-mobile);--accent-bg:var(--cat-mobile-bg)}
+[data-cat-key="smart"]{--accent:var(--cat-smart);--accent-bg:var(--cat-smart-bg)}
+
+/* featured card */
+.featured-card{display:grid;grid-template-columns:1.22fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);margin:10px 0 24px}
+.featured-media{background:var(--surface2);aspect-ratio:16/10;min-height:240px;position:relative;overflow:hidden}
+.featured-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.featured-card:hover .featured-media img{transform:scale(1.02)}
+.featured-body{padding:24px 26px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.featured-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.featured-badge{display:inline-flex;align-items:center;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;letter-spacing:.06em}
+.cat-pill{display:inline-flex;align-items:center;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;color:var(--accent,var(--red));background:var(--accent-bg,var(--chip));letter-spacing:.03em;white-space:nowrap}
+.featured-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.3vw,26px);line-height:1.42;margin:2px 0;font-weight:800}
+.featured-body p{margin:0;font-size:14px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.featured-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:6px}
+
+/* category quick cards */
+.cat-section{margin:0 0 28px}
+.section-eyebrow{font-size:12px;font-weight:900;letter-spacing:.08em;color:var(--muted);margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.cat-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.cat-card{display:flex;flex-direction:column;gap:5px;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-top:3px solid var(--accent,var(--line));border-radius:12px;padding:12px 13px;cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s;color:var(--ink)}
+.cat-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.cat-card[aria-pressed="true"]{border-color:var(--accent,var(--ink));background:var(--accent-bg,var(--surface2));box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.cat-card-name{font-size:13px;font-weight:800;line-height:1.35;color:var(--ink)}
+.cat-card-desc{font-size:11.5px;color:var(--muted);line-height:1.45;flex:1}
+.cat-card-meta{display:flex;justify-content:space-between;align-items:baseline;font-size:11.5px;margin-top:2px;font-variant-numeric:tabular-nums}
+.cat-card-count{font-weight:900;color:var(--accent,var(--ink))}
+.cat-card-date{color:var(--muted);font-size:10.5px}
+
+/* filters, search & status */
+.archive-section{scroll-margin-top:78px}
+.toolbar{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 4px 16px rgba(20,18,10,.04);display:flex;flex-direction:column;gap:12px}
+.filters{display:flex;gap:7px;flex-wrap:wrap}
+.chip-btn{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:5px 11px;font-weight:700;font-size:12.5px;cursor:pointer;transition:all .15s;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip-btn:hover{border-color:var(--ink)}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.toolbar-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.search-box{position:relative;flex:1 1 260px;display:flex;align-items:center}
+.search-icon{position:absolute;left:13px;color:var(--muted);font-size:14px;pointer-events:none}
+.search-input{width:100%;padding:8px 38px 8px 34px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font-size:14px;transition:border-color .15s}
+.search-input::-webkit-search-cancel-button,.search-input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+.search-input:focus{outline:none;border-color:var(--teal);background:var(--surface)}
+.search-clear{position:absolute;right:6px;width:28px;height:28px;min-height:28px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-size:16px;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center}
+.search-clear:hover{background:var(--chip);color:var(--ink)}
+.sort-select{padding:7px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font-size:13px;font-weight:700;cursor:pointer}
+.status-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:0 2px 14px;font-size:13px;color:var(--muted)}
+.status-count b{color:var(--ink);font-variant-numeric:tabular-nums}
+.active-filters{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.reset-btn{border:1px solid var(--line);background:var(--surface);color:var(--teal);border-radius:999px;padding:3px 11px;min-height:28px;font-size:12px;font-weight:700;cursor:pointer}
+.reset-btn:hover{background:var(--chip)}
+.archive-note{font-size:12px;color:var(--muted)}
+
+/* articles grid */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease}
+.article:hover{transform:translateY(-3px)}
+.article-thumb{aspect-ratio:16/10;background:var(--surface2);overflow:hidden}
+.article-thumb a{display:block;width:100%;height:100%}
+.article-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.article:hover .article-thumb img{transform:scale(1.03)}
+.article-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:var(--accent-bg,var(--surface2));color:var(--accent,var(--muted));padding:12px;text-align:center}
+.article-placeholder strong{font-family:"Shippori Mincho",serif;font-size:15px;letter-spacing:.04em}
+.article-placeholder span{font-size:11px;opacity:.8}
+.article-in{padding:15px 17px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.article .cat{font-weight:900;color:var(--accent,var(--red));letter-spacing:.03em}
+.article .date{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.article h3{margin:0;font-size:15.5px;line-height:1.5;font-weight:700;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.article h3 a{text-decoration:none}
+.article h3 a:hover{color:var(--teal)}
+.article p{margin:0;font-size:13.2px;line-height:1.65;color:var(--muted);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+.tag-chip{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:700;border:0;min-height:22px;line-height:1.4;text-decoration:none}
+button.tag-chip{cursor:pointer;transition:background .15s,color .15s}
+button.tag-chip:hover{background:var(--ink);color:var(--bg)}
+.article-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;padding-top:9px;border-top:1px dashed var(--line)}
+.article .read{font-size:13px;font-weight:900;text-decoration:none;color:var(--teal);display:inline-flex;align-items:center;gap:4px}
+.article .read::after{content:"→"}
+.prod-badge{font-size:11px;color:var(--muted);background:var(--surface2);padding:2px 8px;border-radius:999px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* empty & pagination */
+.empty-state{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:16px;text-align:center;padding:42px 20px;color:var(--muted)}
+.empty-state p{margin:0 0 12px}
+.pagination{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:30px 0 10px}
+.page-btn{min-width:40px;height:40px;min-height:40px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:13.5px;font-weight:700;cursor:pointer;font-variant-numeric:tabular-nums;transition:all .15s}
+.page-btn:hover:not(:disabled){border-color:var(--ink);background:var(--chip)}
+.page-btn[aria-current="page"]{background:var(--ink);color:var(--bg);border-color:var(--ink);cursor:default}
+.page-btn:disabled{opacity:.42;cursor:not-allowed}
+.page-ellipsis{padding:0 4px;color:var(--muted);font-weight:700;user-select:none}
+
+/* back to top */
+.back-to-top{position:fixed;right:18px;bottom:18px;z-index:25;width:44px;height:44px;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:18px;font-weight:900;box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.back-to-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-to-top:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* article detail page */
+.breadcrumb{font-size:12.5px;color:var(--muted);margin:20px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{text-decoration:none;color:var(--teal);font-weight:700}
+.article-header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.article-header h1{font-family:"Shippori Mincho",serif;font-size:clamp(24px,4vw,36px);line-height:1.4;margin:10px 0 14px;font-weight:800}
+.article-hero-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 24px;border:1px solid var(--line)}
+.article-hero-img img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.article-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;box-shadow:var(--shadow)}
+.article-body h2{font-family:"Shippori Mincho",serif;font-size:22px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);line-height:1.4}
+.article-body h3{font-size:17.5px;margin:22px 0 8px;color:var(--teal);line-height:1.45}
+.article-body p{margin:0 0 14px}
+.article-body ul,.article-body ol{margin:0 0 16px;padding-left:1.4em}
+.article-body li{margin:6px 0}
+.article-body blockquote{margin:16px 0;padding:14px 18px;background:var(--surface2);border-left:4px solid var(--red);border-radius:0 10px 10px 0}
+.article-body blockquote h2{margin-top:0;border-bottom:0;font-size:19px}
+.article-body code{background:var(--chip);padding:2px 6px;border-radius:4px;font-size:0.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 18px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none;border:0;cursor:pointer;transition:opacity .15s}
+.btn:hover{opacity:.9}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.nav-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:64em}
+
+@media (max-width:960px){
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:860px){
+  .featured-card{grid-template-columns:1fr}
+  .featured-media{min-height:200px}
+  .articles{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .articles{grid-template-columns:1fr}
+  .article-box{padding:20px 16px}
+  .nav{display:none}
+  .nav-mobile-link{display:inline-flex}
+  .toolbar{padding:12px}
+  .sort-select{flex:1 1 auto}
+  .back-to-top{right:12px;bottom:12px}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="./index.html" class="brand">価格ノート<span>.</span><small>TOAI GADGET REVIEW</small></a>
+    <nav class="nav" aria-label="ナビゲーション">
+      <a href="./index.html" class="active">TOAI記事一覧</a>
+      <a href="../index.html">価格ノート本館</a>
+      <a href="../index.html#compare">ミニPC比較</a>
+      <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI公式</a>
+    </nav>
+    <span class="pr-badge">PR</span>
+  </div>
+</header>
+<div class="disclosure">当ページは楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告を利用しています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+
+<main class="article-wrap">
+  <div class="breadcrumb">
+    <a href="../index.html">価格ノート</a><span>›</span>
+    <a href="./index.html">TOAI お気に入りガジェット紹介</a><span>›</span>
+    <span>PCパーツ・ガジェット</span>
+  </div>
+
+  <div class="article-header">
+    <span class="kicker">PCパーツ・ガジェット</span>
+    <h1>Thunderbolt 5外付けSSDケース3機種比較｜冷却・発熱と価格の結論</h1>
+    <div class="meta-row">
+      <span>公開日: <b>2027-01-02</b></span>
+      <span>カテゴリ: <b>PCパーツ・ガジェット</b></span>
+      <span>編集: <b>TOAI ガジェット検証部</b></span>
+    </div>
+    <div class="tag-row"><span class="tag-chip">#Thunderbolt5</span><span class="tag-chip">#外付けSSDケース</span><span class="tag-chip">#PCパーツ</span><span class="tag-chip">#ローカルLLM</span><span class="tag-chip">#ガジェット</span></div>
+  </div>
+
+  <div class="article-hero-img"><img src="assets/2027-01-02_thunderbolt-5-ssd-case-comparison-orico-terramas.jpg" alt="Thunderbolt 5外付けSSDケース3機種比較｜冷却・発熱と価格の結論"></div>
+
+  <article class="article-box article-body">
+    <div style="background:#f8fafc;border-left:4px solid #64748b;padding:10px 14px;margin:0 0 22px 0;font-size:13px;line-height:1.65;color:#475569;border-radius:4px;"><strong>【PR】</strong> 当記事には楽天市場・Amazon・Yahoo!ショッピング等のアフィリエイト広告が含まれています。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。紹介している価格帯や仕様は調査時点の目安であり、セールや在庫状況により変動します。ご購入前に各ショップの最新ページをご確認ください。</div>
+<p>ミニPCやMac miniの内蔵ストレージ容量がすぐに一杯になり、動画編集の書き出しやローカルLLMの大容量モデルの読み込みで待ち時間にイライラさせられているなら、80Gbpsの帯域を持つThunderbolt 5外付けSSDケースは一つの救世主になります。</p>
+<p>今回は市場に投入されたORICO X50、TerraMaster D1 SSD Pro、UGREEN D705という主要なTB5ケース3機種を横並びで比較し、実際のデスク環境でどれを選ぶべきか、メリットだけでなく発熱や価格差といった落とし穴も含めて正直に整理します。</p>
+<h2>結論 — 先に言います</h2>
+<p>予算を抑えつつセールやクーポンを活用してThunderbolt 5の速度を試したいなら、ORICO X50が第一候補となります。動作音を一切出さない静音性にこだわり、Macの横に置いても映える洗練されたデザインとビルドクオリティを最優先するならTerraMaster D1 SSD Proを選ぶ価値があります。そして、ローカルLLMの継続的な読み込みや、30分を超える大容量データの書き出しなどで熱ダレによる速度低下を極力避けたいなら、温度連動ファンを搭載して実用性を担保したUGREEN D705が最も手堅い選択肢です。</p>
+<hr />
+<h2>デスク環境でどう変わる？TB5外付けSSDケースがもたらすリアルな生活改善シーン</h2>
+<p>高速な外付けSSD環境を整えると、毎日の作業におけるストレスが次のように変わります。</p>
+<p>ローカルLLMのモデル読み込みが秒単位になる
+現行の母艦PC環境を使い、数十GBクラスのローカルLLMモデルを動かす際、これまでは起動や切り替えのたびに重いロード時間を耐える必要がありました。TB5ケースに高速なNVMe SSDを収めることで、実測値を活かしてモデルファイルを一瞬でメモリに展開でき、思考を中断させない対話環境が手に入ります。</p>
+<p>4K・8K動画のネイティブ編集が外付けで完結する
+内蔵SSDの容量を圧迫しがちな素材データを外付けケース側に逃がしても、内蔵ストレージと変わらない感覚でタイムラインのスクラブや4K動画のマルチカム編集が行えます。プロジェクトファイルを別PCへ持ち運ぶ際も、一本のケーブルを挿すだけで作業環境ごと移動できます。</p>
+<p>ノートPCとミニPC間でのデータ移行ストレスからの解放
+数百GB単位のバックアップや仮想マシンのイメージファイルを移動する際、従来のUSB 10Gbpsや20Gbpsでは数分かかっていた転送がわずか数十秒で完了します。</p>
+<hr />
+<h2>対象3機種の基本スペックと価格相場・セール傾向</h2>
+<h3>ORICO X50</h3>
+<p>コントローラーにIntel JHL9480を採用し、4層構造のファンレス受動冷却を採用したモデルです。通常時は3万円前後ですが、Amazonのタイムセールや期間限定クーポンが頻繁に適用され、実売1.6万〜2.4万円台まで下がりやすいのが特徴です。セールを狙えば最も安価にTB5の速度を体験できます。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">ORICO X50</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">セール時の実売価格が魅力。Intel JHL9480搭載のファンレスTB5ケース</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 通常約30,000円前後（セール時1.6万〜2.4万円台）</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 予算を抑えつつセールを活用してTB5の高速性を体験したいコスト重視派</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FORICO%2520X50%2520Thunderbolt%25205%2520SSD%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=ORICO%20X50%20Thunderbolt%205%20SSD%E3%82%B1%E3%83%BC%E3%82%B9&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DORICO%2520X50%2520Thunderbolt%25205%2520SSD%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>TerraMaster D1 SSD Pro</h3>
+<p>38枚もの大型放熱フィンと一体成型フルアルミ筐体を備えた、デュアルコントローラー構成のファンレスモデルです。発売時定価は約49,990円と競合の倍近い価格設定であり、セール時の値引きも控えめです。プロフェッショナル向けとして妥協のないビルドクオリティを誇ります。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">TerraMaster D1 SSD Pro</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">38枚の大型放熱フィンを搭載したフルアルミ完全無音モデル</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約49,990円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 稼働音が一切しない環境にこだわり、ビルドクオリティとデザインを重視するクリエイター</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FTerraMaster%2520D1%2520SSD%2520Pro%2520Thunderbolt%25205%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=TerraMaster%20D1%20SSD%20Pro%20Thunderbolt%205&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DTerraMaster%2520D1%2520SSD%2520Pro%2520Thunderbolt%25205" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<h3>UGREEN D705 (SKU: 45789)</h3>
+<p>Intel JHL9480チップを搭載し、内部温度が40℃以上に達した時のみ自動稼働する冷却ファンを備えたモデルです。公式ストア等の実売価格は2.5万円前後で、ファン搭載機としてはバランスの取れた価格設定です。</p>
+<div style="margin:24px 0;padding:18px 20px;background:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,0.06);"><div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;"><div style="flex:1 1 240px;min-width:0;"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;color:#64748b;margin-bottom:4px;">CHECK PRODUCT / 価格・在庫・ポイント還元を比較</div><div style="font-size:17px;font-weight:800;color:#0f172a;line-height:1.4;">UGREEN D705 (SKU: 45789)</div><p style="margin:6px 0 8px 0;font-size:14px;line-height:1.65;color:#334155;">内部40℃以上で自動稼働する冷却ファンを備えた実用派モデル</p><div style="margin:4px 0 10px 0;"><span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">目安価格: 約25,880円前後</span><span style="display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;">おすすめ: 長時間の連続高負荷やローカルLLM運用で熱ダレによる速度低下を防ぎたい実用派</span></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a073f82.362876cf.5a073f83.3a78b291/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUGREEN%2520D705%2520Thunderbolt%25205%2520SSD%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%252045789%2F&amp;link_type=text" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#bf0000;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(191,0,0,0.18);">楽天市場で探す</a><a href="https://www.amazon.co.jp/s?k=UGREEN%20D705%20Thunderbolt%205%20SSD%E3%82%B1%E3%83%BC%E3%82%B9%2045789&amp;tag=noc2-22" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#e47911;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(228,121,17,0.18);">Amazonで探す</a><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769220&amp;pid=892758021&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DUGREEN%2520D705%2520Thunderbolt%25205%2520SSD%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%252045789" target="_blank" rel="nofollow sponsored noopener" style="flex:1 1 160px;display:inline-block;text-align:center;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 14px;border-radius:6px;box-shadow:0 2px 4px rgba(0,102,204,0.18);">Yahoo!ショッピングで探す</a></div></div></div></div>
+<hr />
+<h2>Thunderbolt 5外付けSSDケース 3機種ガチ比較表</h2>
+<div style="overflow-x:auto;margin:20px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;background:#ffffff;border:1px solid #cbd5e1;">
+<thead>
+<tr>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">比較軸</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">ORICO X50</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">TerraMaster D1 SSD Pro</th>
+<th style="background:#0f172a;color:#ffffff;padding:10px 12px;text-align:left;border:1px solid #334155;font-weight:700;">UGREEN D705 (SKU: 45789)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">コントローラー</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Intel JHL9480</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">デュアルコントローラー構成</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">Intel JHL9480</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">冷却機構</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">4層構造ファンレス（受動冷却）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">38枚大型放熱フィン・フルアルミ（完全無音）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ヒートシンク ＋ 40℃以上で自動稼働する内蔵ファン</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">実売価格帯の目安</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約16,000円〜30,000円前後（セールやクーポン利用時1.6万〜2.4万円台）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約49,990円（発売時定価、セール値引きは控えめ）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">約25,880円前後（公式ストア等）</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">強み（メリット）</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">セール時の実売価格が安く、対応SSDとの組み合わせで実測7,000MB/s超のピーク性能を発揮。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">38枚のフィンによる高い放熱性と、動画編集等のプロ作業でも動作音が一切しない完全無音。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">内部40℃超でファンが自動稼働するため、長時間の連続高負荷でもサーマルスロットリングが起きにくい。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">弱み・注意点</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ファンレスのため長時間の連続高負荷時に熱を持ちやすく、速度低下を招きやすい。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">価格が競合の倍近くするためコスパ重視では選びにくい。夏場の表面温度はかなり高くなる。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">ファン駆動時に微細な音がするため完全な無音環境を求める場合は注意が必要。</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">向いている人</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">予算を抑えつつセールを活用してTB5の高速性を体験したいコスト重視派。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">稼働音が一切しない環境にこだわり、ビルドクオリティとデザインを重視するクリエイター。</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">30分を超える大容量データの書き込みやローカルLLM運用など、熱ダレによる速度低下を防ぎたい実用派。</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>買ってはいけない人・今は待つべき人の判断軸</h2>
+<p>ホスト側がTB5非対応なら今は待つべき
+お使いのPCやMacのポートがThunderbolt 4やUSB4、あるいは従来のUSB 3.2までの場合、TB5ケースを買っても最大速度は頭打ちになり、性能を全く活かせません。下位互換で動作はしますが、高価なTB5ケースを選ぶ意味は薄れます。</p>
+<p>静音性ゼロにこだわるならUGREEN D705は避けるべき
+内部温度連動とはいえ、高負荷時にファンが回転するため、完全な無音デスク環境を構築したい人にとっては微細な駆動音がストレスになる可能性があります。</p>
+<p>予算に余裕がないならTerraMaster D1 SSD Proはハードルが高い
+約5万円という価格は、SSD本体の価格を含めると総額でかなりの出費になります。動画編集のプロや予算に糸目をつけないクリエイター以外にはオーバースペックです。</p>
+<hr />
+<h2>ありがちな失敗・落とし穴</h2>
+<p>ファンレスモデルの熱ダレ
+ORICO X50やTerraMaster D1 SSD Proは完全無音で動作する反面、数分間に及ぶ大容量データの連続書き込みや、ローカルLLMの長時間の読み込みが続くと筐体表面が触れないほど熱くなります。熱によって速度が急激に落ちる現象を防ぐためには、通気の良い場所に置くなどの工夫が欠かせません。</p>
+<p>内蔵するM.2 SSDの相性と発熱の罠
+ケース自体の性能が高くても、収めるM.2 NVMe SSD側にDRAMキャッシュがないモデルや、発熱が極端に大きいハイエンドモデルを選ぶと、コントローラーが熱暴走を起こします。付属のサーマルパッドを隙間なく密着させるなど、丁寧な組み立て作業が必須です。</p>
+<p>旧来のUSB規格への対応制限
+Thunderbolt 3/4やUSB4との互換性は確保されていますが、古いUSB 3.2やUSB 2.0環境での接続においては制限が出る場合があるため、手持ちの古い機器との混用を考えている場合は事前の確認が必要です。</p>
+<hr />
+<h2>主要ECモールでの購入・実質価格の考え方</h2>
+<p>ORICO X50、TerraMaster D1 SSD Pro、UGREEN D705のいずれを購入する場合も、各ECモールのセールやキャンペーンを組み合わせることで実質価格を抑えることができます。</p>
+<p>Amazonでの購入
+タイムセール祭りやプライムデー、ブラックフライデーなどの大型セール期間中には、ORICO X50の期間限定クーポンや割引が適用されやすく、実質1.6万〜2.4万円台の狙い目価格になりやすい傾向があります。また、通常時でもプライム会員向けのポイントアップキャンペーンを狙うことで数パーセントの還元が受けられます。</p>
+<p>楽天市場での購入
+UGREENや一部のガジェットブランド公式が出店しているショップ、あるいはPCパーツを扱うショップで購入する場合、お買い物マラソンやスーパーSALE、毎月5と0のつく日のポイントアップ、さらにSPUを組み合わせることで、実質的な負担を大きく軽減できます。価格が定価ベースであっても、後日もらえるポイント還元を含めるとAmazonの通常時より安くなるケースがあります。</p>
+<p>Yahoo!ショッピングでの購入
+5のつく日キャンペーンや、PayPayカード、ソフトバンクスマホユーザー向けの還元率アップを組み合わせることで、安定して高いPayPayポイント還元を受けることができます。特に高価格帯となるTerraMaster D1 SSD Proを購入する際には、還元額が大きくなるタイミングを狙うのが効果的です。</p>
+<hr />
+<h2>よくある疑問（FAQ）</h2>
+<p>Q1：Thunderbolt 5ケースは、Thunderbolt 4やUSB4のポートしかないPCでも使えますか？
+A1：下位互換性があるため動作します。ただし、ホスト側のポートがThunderbolt 4やUSB4、あるいは従来のUSB 3.2までの場合、転送速度は最大帯域に制限されます。TB5の最大速度をフルに引き出すには、PC側のポートもThunderbolt 5に対応している必要があります。</p>
+<p>Q2：ファンレスモデルは、夏場に熱暴走しませんか？
+A2：室温が高い環境や、数分間に及ぶ大容量データの連続書き込み、ローカルLLMの長時間の読み込みが続くと筐体表面がかなり高温になります。熱によるサーマルスロットリングが発生する場合があるため、通気の良いデスク上に置くなどの配慮が必要です。連続高負荷での安定性を重視するなら、温度連動ファンを搭載したUGREEN D705を選ぶのが現実的です。</p>
+<p>Q3：内蔵するM.2 NVMe SSDはどんなものを選ばえばいいですか？
+A3：DRAMキャッシュ搭載の高速なPCIe 4.0または5.0対応SSDが推奨されます。ケース自体の放熱性能が高くても、発熱が極端に大きいハイエンドSSDを選ぶとコントローラーに負荷がかかります。付属のサーマルパッドを隙間なく密着させ、熱をケース全体へ逃がす正確な組み立てが不可欠です。</p>
+<p>Q4：Mac miniやMacBookで使う場合の注意点はありますか？
+A4：macOSのバージョンやAppleシリコンの仕様によってThunderboltの認識や安定性が左右されるケースがあります。購入前に、お使いのMacのOS環境と外付けケース側の対応状況を公式ストアや製品仕様ページで確認しておくことを強くおすすめします。</p>
+<hr />
+<h2>購入前の最終チェックリスト</h2>
+<ul>
+<li>ホスト側のポート仕様の確認</li>
+<li>静音性と冷却方式の選択</li>
+<li>セールやクーポンの有無の確認</li>
+<li>適切なNVMe SSDの選定</li>
+</ul>
+<div style="margin-top:32px;padding:14px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.7;color:#475569;"><strong>※ ご購入時のチェックポイント</strong><br>・表示価格や在庫状況は常に変動します。特にMiniPCやPCパーツは「16GB/32GB構成」や「ベアボーン（メモリ・SSD別売）」の違いで総額が大きく変わるため、カート投入前に構成表記を必ずご確認ください。<br>・楽天市場（SPU・お買い物マラソン）、Amazon（スマイルSALE・タイムセール・ポイント還元）、Yahoo!ショッピング（PayPayポイント還元）では、普段利用している経済圏のポイント込みの「実質価格」で最安が逆転することがよくあります。<br>・Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</div>
+  </article>
+
+  <div class="nav-actions">
+    <a href="./index.html" class="btn btn-teal">← お気に入りガジェット紹介 一覧へ戻る</a>
+    <a href="../index.html" class="btn btn-ghost">価格ノート 本館トップへ</a>
+    <a href="https://toai.hateblo.jp/" target="_blank" rel="noopener" class="btn btn-ghost">はてなブログ (日次更新案内)</a>
+  </div>
+
+  <section style="margin-top:40px;"><h2 style="font-family:'Shippori Mincho',serif;font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px;">あわせて読みたいお気に入りガジェット記事</h2><div class="articles"><article class="article"><div class="article-thumb"><img src="assets/2027-01-02_raspberry-pi-5-vs-2bay-nas-cost-comparison.jpg" alt="値上がりしたラズパイ5で自宅サーバーは損？2ベイNAS2機種と総額比較"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2027-01-02</span></div><h3>値上がりしたラズパイ5で自宅サーバーは損？2ベイNAS2機種と総額比較</h3><p>高騰するRaspberry Pi 5と、実売同等のUGREENやSynologyの2ベイNASを徹底比較。3年運用の総額やサポートの差から、あなたに最適な自宅サーバーの選び方を本音で解説します。</p><a class="read" href="2027-01-02_raspberry-pi-5-vs-2bay-nas-cost-comparison.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2027-01-02_docking-station-100w-160w-reality-check.jpg" alt="ドッキングステーション最大100W・160Wの盲点｜人気3機種の給電低下と現実"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2027-01-02</span></div><h3>ドッキングステーション最大100W・160Wの盲点｜人気3機種の給電低下と現実</h3><p>ドッキングステーションのカタログ値に潜む給電低下や排他仕様の現実を徹底検証。エレコム、サンワダイレクト、Ankerの人気3機種を比較し、失敗しない選び方を解説します。</p><a class="read" href="2027-01-02_docking-station-100w-160w-reality-check.html">記事を読む</a></div></article><article class="article"><div class="article-thumb"><img src="assets/2027-01-02_raspberry-pi-5-vs-jetson-smart-home-llm-reality.jpg" alt="ラズパイ5の8GB・16GB・Jetson比較｜値上げ後の総額とLLM・スマートホームの現実"></div><div class="article-in"><div class="article-meta"><span class="cat">PCパーツ・ガジェット</span><span class="date">2027-01-02</span></div><h3>ラズパイ5の8GB・16GB・Jetson比較｜値上げ後の総額とLLM・スマートホームの現実</h3><p>2026年のメモリ高騰を受けたRaspberry Pi 5やJetsonの価格と性能をガチ比較。スマートホームサーバー用途に本当に必要なモデルと初期総額、LLM運用の現実を本音で解説します。</p><a class="read" href="2027-01-02_raspberry-pi-5-vs-jetson-smart-home-llm-reality.html">記事を読む</a></div></article></div></section>
+</main>
+
+<footer class="wrap">
+  <p><strong>TOAI お気に入りガジェット紹介（価格ノート 別館）</strong> — MiniPC・ローカルLLM検証、PCパーツ相場、昇降デスク・モニター・キーボード・マウス等のデスク周辺、スマホ関連、SwitchBot・Philips Hue・Tapo・Google Nest・Alexa等のスマートホーム製品レビューを毎日アップデート。Amazonのアソシエイトとして、価格ノート（TOAI）は適格販売により収入を得ています。</p>
+  <p><a href="./index.html">TOAI記事一覧</a> ｜ <a href="../index.html">価格ノート本館</a> ｜ <a href="https://phenox-ai-alliance.github.io/TOAI_System/" target="_blank" rel="noopener">TOAI Project Hub</a></p>
+</footer>
+</body>
+</html>
